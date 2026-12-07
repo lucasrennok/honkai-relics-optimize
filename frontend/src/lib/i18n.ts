@@ -44,8 +44,6 @@ const pt = {
 
   // fontes
   'source.custom': 'Editada por você',
-  'source.prydwen': 'Prydwen',
-  'source.prydwen.hint': 'Conferida manualmente no Prydwen.gg; tem prioridade sobre o Fribbels. Veja os detalhes no link do Prydwen.',
   'source.moc': 'Uso no endgame',
   'source.moc.hint': 'Sets, ornamentos, cone de luz e atributos principais mais usados por quem limpou o endgame na fase atual (MocStats, por LvlUrArti). Atualiza a cada fase.',
   'source.live': 'Atualizada (Fribbels)',
@@ -54,7 +52,7 @@ const pt = {
   'source.custom.hint': 'Você editou esta recomendação; ela fica salva só no seu navegador.',
   'source.live.hint': 'Vem do Fribbels HSR Optimizer e se atualiza sozinha todo dia.',
   'source.score.hint': 'Pesos e atributos do StarRailScore; ainda sem sets definidos.',
-  'source.curated.hint': 'Escrita à mão no projeto com base em guias da comunidade (Prydwen e outros). Não se atualiza sozinha.',
+  'source.curated.hint': 'Escrita à mão no projeto com base em guias da comunidade. Não se atualiza sozinha.',
   'source.generic.hint': 'Estimativa pelo Caminho do personagem; nenhuma fonte cobre ele ainda.',
   'source.generic': 'Genérica (pelo Caminho)',
 
@@ -131,9 +129,6 @@ const pt = {
   'editor.weights': 'Peso dos substatus (0 = inútil, 1 = essencial)',
   'editor.targets': 'Metas de end game',
   'editor.notes': 'Observações',
-  'editor.copyJson': 'Copiar JSON para o projeto',
-  'editor.copied': '✓ Copiado',
-  'editor.copyHint': 'Conferiu esta build no Prydwen? Copie o JSON e cole em shared/recommendations.json para ela valer para todo mundo, com prioridade sobre o Fribbels.',
 
   // analisador
   'an.title': 'Analisar relíquia',
@@ -280,8 +275,6 @@ const en: Record<Key, string> = {
   'list.buildsFrom': 'Builds from {source} · updated {date}',
 
   'source.custom': 'Edited by you',
-  'source.prydwen': 'Prydwen',
-  'source.prydwen.hint': 'Checked by hand on Prydwen.gg; takes priority over Fribbels. See the Prydwen link for details.',
   'source.moc': 'Endgame usage',
   'source.moc.hint': 'Sets, ornaments, light cone and main stats most used by players who cleared the current endgame phase (MocStats, by LvlUrArti). Updates every phase.',
   'source.live': 'Up to date (Fribbels)',
@@ -290,7 +283,7 @@ const en: Record<Key, string> = {
   'source.custom.hint': 'You edited this recommendation; it is saved only in your browser.',
   'source.live.hint': 'Comes from Fribbels HSR Optimizer and updates itself every day.',
   'source.score.hint': 'Weights and main stats from StarRailScore; no sets defined yet.',
-  'source.curated.hint': 'Hand-written in the project based on community guides (Prydwen and others). Does not update itself.',
+  'source.curated.hint': 'Hand-written in the project based on community guides. Does not update itself.',
   'source.generic.hint': 'Estimated from the character Path; no source covers it yet.',
   'source.generic': 'Generic (by Path)',
 
@@ -363,9 +356,6 @@ const en: Record<Key, string> = {
   'editor.weights': 'Substat weights (0 = useless, 1 = essential)',
   'editor.targets': 'Endgame targets',
   'editor.notes': 'Notes',
-  'editor.copyJson': 'Copy JSON for the project',
-  'editor.copied': '✓ Copied',
-  'editor.copyHint': 'Checked this build on Prydwen? Copy the JSON and paste it into shared/recommendations.json so it applies to everyone, ahead of Fribbels.',
 
   'an.title': 'Relic analyzer',
   'an.subtitle': 'Build a relic with set, main stat and substats to see which characters get the most out of it — and whether it is generalist or specific.',

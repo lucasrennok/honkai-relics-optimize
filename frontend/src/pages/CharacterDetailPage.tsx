@@ -79,7 +79,7 @@ export default function CharacterDetailPage() {
       </div>
 
       {editing && (
-        <RecEditor charId={c.id} initial={rec} onCancel={() => setEditing(false)}
+        <RecEditor initial={rec} onCancel={() => setEditing(false)}
           onSave={(r) => { saveCustomRec(c.id, r); setEditing(false); bump(); }} />
       )}
 

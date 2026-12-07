@@ -1,12 +1,11 @@
 // Recomendações de build em camadas, da mais confiável para a mais básica:
 //   1. editada pelo usuário (localStorage)
-//   2. builds manuais conferidas no Prydwen.gg (shared/recommendations.json com "ref": "prydwen")
-//   3. uso real no endgame (MocStats, por LvlUrArti: shared/mocstats.json, regenerado pelo workflow)
-//   4. builds do Fribbels HSR Optimizer (shared/builds.json, regenerado todo dia pelo GitHub Actions,
+//   2. uso real no endgame (MocStats, por LvlUrArti: shared/mocstats.json, regenerado pelo workflow)
+//   3. builds do Fribbels HSR Optimizer (shared/builds.json, regenerado todo dia pelo GitHub Actions,
 //      ou ao vivo pelo backend Nest em /api/builds)
-//   5. pesos ao vivo do StarRailScore (raw.githubusercontent.com, cobre personagens novos)
-//   6. builds manuais (shared/recommendations.json: sets de suportes, metas de end game e observações)
-//   7. estimativa genérica pelo Caminho
+//   4. pesos ao vivo do StarRailScore (raw.githubusercontent.com, cobre personagens novos)
+//   5. builds manuais (shared/recommendations.json: sets de suportes, metas de end game e observações)
+//   6. estimativa genérica pelo Caminho
 import curatedJson from '@shared/recommendations.json';
 import bundledBuilds from '@shared/builds.json';
 import mocJson from '@shared/mocstats.json';
@@ -34,15 +33,13 @@ export interface Recommendation {
   targetsFromUsage?: boolean;
   /** % de uso no endgame de cada opção (mesma ordem de relics/ornaments) */
   usage?: { relics: (number | null)[]; ornaments: (number | null)[]; players: number; version: string | null };
-  /** "prydwen" = build conferida manualmente no Prydwen.gg: tem prioridade sobre o Fribbels */
-  ref?: 'prydwen';
   /** slug da página do personagem no Prydwen, quando difere do nome em inglês */
   prydwenSlug?: string;
   /** no JSON curado: campos que têm prioridade sobre o Fribbels (ex.: ["relics"]) */
   prefer?: ('relics' | 'ornaments' | 'main' | 'subs')[];
 }
 
-export type RecSource = 'custom' | 'prydwen' | 'moc' | 'live' | 'curated' | 'score' | 'generic';
+export type RecSource = 'custom' | 'moc' | 'live' | 'curated' | 'score' | 'generic';
 
 interface LiveBuild {
   relics: string[][];
@@ -286,20 +283,18 @@ export function getRec(c: Character): { rec: Recommendation; source: RecSource }
   const sc = scores?.[c.id];
   const mb = moc.characters?.[c.id];
   const gen = genericRec(c);
-  // build manual conferida no Prydwen vale mais que as outras fontes em tudo que ela definir
-  const pry = cur?.ref === 'prydwen' ? cur : undefined;
 
-  const subs = hasWeights(pry?.subs) ? pry!.subs : hasWeights(live?.subs) ? live!.subs : hasWeights(sc?.weight) ? sc!.weight : cur?.subs ?? gen.subs;
+  const subs = hasWeights(live?.subs) ? live!.subs : hasWeights(sc?.weight) ? sc!.weight : cur?.subs ?? gen.subs;
   const scoreMain = mainFromScore(sc);
   const mocMain = (slot: SlotKey) => mb?.main?.[slot]?.map((x) => x.stat);
   const main: Partial<Record<SlotKey, string[]>> = {};
   for (const slot of ['body', 'feet', 'sphere', 'rope'] as SlotKey[]) {
-    main[slot] = [pry?.main?.[slot], mocMain(slot), live?.main?.[slot], scoreMain[slot], cur?.main?.[slot], gen.main[slot]]
+    main[slot] = [mocMain(slot), live?.main?.[slot], scoreMain[slot], cur?.main?.[slot], gen.main[slot]]
       .find((l) => l && l.length) ?? [];
   }
 
-  // ordem dos sets: Prydwen (manual) → "prefer" → uso no endgame (MocStats) → Fribbels → manual
-  const prefer = (f: 'relics' | 'ornaments') => (!!pry || !!cur?.prefer?.includes(f)) && !!cur?.[f]?.length;
+  // ordem dos sets: "prefer" → uso no endgame (MocStats) → Fribbels → manual
+  const prefer = (f: 'relics' | 'ornaments') => !!cur?.prefer?.includes(f) && !!cur?.[f]?.length;
   let relics: string[][];
   let relicUsage: (number | null)[] = [];
   if (prefer('relics')) relics = cur!.relics;
@@ -322,8 +317,7 @@ export function getRec(c: Character): { rec: Recommendation; source: RecSource }
   const role = cur?.role ?? (live || sc || mb ? inferRole(c, subs, main) : gen.role);
   const curatedTargets = cur?.targets && Object.keys(cur.targets).length ? cur.targets : null;
   const mocTargets = mb ? targetsFromMoc(mb, subs, main) : null;
-  const targets = pry && curatedTargets ? curatedTargets
-    : mocTargets && Object.keys(mocTargets).length ? mocTargets
+  const targets = mocTargets && Object.keys(mocTargets).length ? mocTargets
     : curatedTargets ?? estimateTargets(role, subs);
 
   const rec: Recommendation = {
@@ -336,14 +330,13 @@ export function getRec(c: Character): { rec: Recommendation; source: RecSource }
     targetsEstimated: targets !== mocTargets && !curatedTargets,
     targetsFromUsage: targets === mocTargets,
     notes: cur?.notes,
-    priority: pry?.priority ?? live?.priority,
-    lightCone: pry?.lightCone ?? mb?.lightCones?.[0]?.id ?? live?.lightCone,
+    priority: live?.priority,
+    lightCone: mb?.lightCones?.[0]?.id ?? live?.lightCone,
     teammates: live?.teammates,
     prydwenSlug: cur?.prydwenSlug,
     usage: mb ? { relics: relicUsage, ornaments: ornUsage, players: mb.players, version: moc.version } : undefined,
   };
-  const source: RecSource = pry ? 'prydwen'
-    : prefer('relics') ? 'curated'
+  const source: RecSource = prefer('relics') ? 'curated'
     : mb?.relics?.length ? 'moc'
     : live?.relics?.length ? 'live'
     : cur ? 'curated'

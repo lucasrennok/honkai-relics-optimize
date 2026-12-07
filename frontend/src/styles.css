@@ -242,7 +242,6 @@ a.char-card:hover { border-color: var(--gold); transform: translateY(-2px); }
 .badge-new, .badge-updated { font-size: 0.68rem; padding: 1px 7px; border-radius: 999px; }
 .badge-new { background: rgba(95, 211, 154, 0.18); color: var(--good); }
 .badge-updated { background: rgba(255, 255, 255, 0.08); color: var(--muted); }
-.src-prydwen { color: var(--gold); border-color: rgba(230, 194, 122, 0.5); background: rgba(230, 194, 122, 0.08); }
 .src-moc { color: #f0a35e; border-color: rgba(240, 163, 94, 0.45); }
 .opt .usage { color: var(--muted); font-size: 0.78rem; }
 .opt.on .usage { color: var(--gold); }
