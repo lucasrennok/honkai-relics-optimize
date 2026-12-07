@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # todo dia às 06:17 UTC: puxa as builds mais novas do Fribbels e republica o site
+  schedule:
+    - cron: '17 6 * * *'
 
 # publica o build na branch gh-pages (Pages > Source: Deploy from a branch > gh-pages)
 permissions:
@@ -23,6 +26,17 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
+
+      # baixa só a pasta de personagens do Fribbels HSR Optimizer (clone parcial, rápido)
+      - name: Baixar builds do Fribbels
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/fribbels/hsr-optimizer /tmp/fribbels
+          git -C /tmp/fribbels sparse-checkout set src/lib/conditionals/character src/lib/scoring
+      - name: Atualizar shared/builds.json
+        run: node scripts/sync-builds.mjs --local /tmp/fribbels
+        # se o Fribbels mudar o formato, o site continua com o builds.json do repositório
+        continue-on-error: true
+
       - run: npm run build:web
         env:
           # opcional: defina a variável API_URL no repositório se hospedar o backend Nest
