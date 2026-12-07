@@ -159,8 +159,9 @@ function parseCharacter(src) {
   const exp = /export const (\w+): CharacterConfig = \{\s*id: '(\w+)'/.exec(src);
   if (!exp) return null;
   const scoring = fnBody(src, 'scoring');
-  // DPS usam `simulation`, suportes usam `supportSimulation`
-  const sim = fnBody(src, 'simulation') ?? fnBody(src, 'supportSimulation') ?? (scoring && block(scoring, 'simulation'));
+  // DPS usam `simulation`; suportes e sustains usam `supportSimulation`, `healSimulation` ou `shieldSimulation`
+  const simName = /const (\w*[sS]imulation) = \(\)/.exec(src)?.[1];
+  const sim = (simName && fnBody(src, simName)) ?? (scoring && block(scoring, 'simulation'));
   const relicSets = block(sim ?? '', 'relicSets');
   const ornamentSets = block(sim ?? '', 'ornamentSets');
   const teammates = block(sim ?? '', 'teammates');

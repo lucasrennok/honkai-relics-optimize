@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T03:43:35.300Z",
+ "generatedAt": "2026-12-07T06:21:10.237Z",
  "source": {
   "name": "Fribbels HSR Optimizer",
   "url": "https://github.com/fribbels/hsr-optimizer",
@@ -11,8 +11,14 @@
  },
  "characters": {
   "1001": {
-   "relics": [],
-   "ornaments": [],
+   "relics": [
+    [
+     "128"
+    ]
+   ],
+   "ornaments": [
+    "317"
+   ],
    "main": {
     "body": [
      "DefenceAddedRatio",
@@ -44,9 +50,19 @@
     "StatusResistanceBase": 0.5,
     "BreakDamageAddedRatioBase": 0
    },
-   "priority": [],
+   "priority": [
+    "DefenceAddedRatio",
+    "DefenceDelta",
+    "SpeedDelta",
+    "StatusResistanceBase",
+    "HPAddedRatio"
+   ],
    "lightCone": "21002",
-   "teammates": []
+   "teammates": [
+    "1308",
+    "1218",
+    "1406"
+   ]
   },
   "1002": {
    "relics": [
@@ -758,8 +774,14 @@
    ]
   },
   "1104": {
-   "relics": [],
-   "ornaments": [],
+   "relics": [
+    [
+     "128"
+    ]
+   ],
+   "ornaments": [
+    "317"
+   ],
    "main": {
     "body": [
      "DefenceAddedRatio"
@@ -790,13 +812,29 @@
     "StatusResistanceBase": 0.5,
     "BreakDamageAddedRatioBase": 0
    },
-   "priority": [],
+   "priority": [
+    "DefenceAddedRatio",
+    "DefenceDelta",
+    "SpeedDelta",
+    "StatusResistanceBase",
+    "HPAddedRatio"
+   ],
    "lightCone": "23005",
-   "teammates": []
+   "teammates": [
+    "1408",
+    "1412",
+    "1313"
+   ]
   },
   "1105": {
-   "relics": [],
-   "ornaments": [],
+   "relics": [
+    [
+     "125"
+    ]
+   ],
+   "ornaments": [
+    "317"
+   ],
    "main": {
     "body": [
      "HPAddedRatio",
@@ -828,9 +866,19 @@
     "StatusResistanceBase": 0.5,
     "BreakDamageAddedRatioBase": 0
    },
-   "priority": [],
+   "priority": [
+    "HPAddedRatio",
+    "HPDelta",
+    "SpeedDelta",
+    "StatusResistanceBase",
+    "DefenceAddedRatio"
+   ],
    "lightCone": "21000",
-   "teammates": []
+   "teammates": [
+    "1407",
+    "1403",
+    "1406"
+   ]
   },
   "1106": {
    "relics": [],
@@ -1041,8 +1089,14 @@
    ]
   },
   "1110": {
-   "relics": [],
-   "ornaments": [],
+   "relics": [
+    [
+     "125"
+    ]
+   ],
+   "ornaments": [
+    "317"
+   ],
    "main": {
     "body": [
      "HPAddedRatio",
@@ -1074,9 +1128,19 @@
     "StatusResistanceBase": 0.5,
     "BreakDamageAddedRatioBase": 0
    },
-   "priority": [],
+   "priority": [
+    "HPAddedRatio",
+    "HPDelta",
+    "SpeedDelta",
+    "StatusResistanceBase",
+    "DefenceAddedRatio"
+   ],
    "lightCone": "21028",
-   "teammates": []
+   "teammates": [
+    "1407",
+    "1403",
+    "1406"
+   ]
   },
   "1111": {
    "relics": [
@@ -1296,8 +1360,14 @@
    "teammates": []
   },
   "1203": {
-   "relics": [],
-   "ornaments": [],
+   "relics": [
+    [
+     "125"
+    ]
+   ],
+   "ornaments": [
+    "317"
+   ],
    "main": {
     "body": [
      "HealRatioBase",
@@ -1331,9 +1401,19 @@
     "StatusResistanceBase": 0.5,
     "BreakDamageAddedRatioBase": 0
    },
-   "priority": [],
+   "priority": [
+    "AttackAddedRatio",
+    "AttackDelta",
+    "SpeedDelta",
+    "StatusResistanceBase",
+    "DefenceAddedRatio"
+   ],
    "lightCone": "23008",
-   "teammates": []
+   "teammates": [
+    "1407",
+    "1403",
+    "1406"
+   ]
   },
   "1204": {
    "relics": [
@@ -1687,8 +1767,14 @@
    "teammates": []
   },
   "1211": {
-   "relics": [],
-   "ornaments": [],
+   "relics": [
+    [
+     "125"
+    ]
+   ],
+   "ornaments": [
+    "317"
+   ],
    "main": {
     "body": [
      "HealRatioBase"
@@ -1719,9 +1805,19 @@
     "StatusResistanceBase": 0.5,
     "BreakDamageAddedRatioBase": 0
    },
-   "priority": [],
+   "priority": [
+    "HPAddedRatio",
+    "HPDelta",
+    "SpeedDelta",
+    "StatusResistanceBase",
+    "DefenceAddedRatio"
+   ],
    "lightCone": "23013",
-   "teammates": []
+   "teammates": [
+    "1407",
+    "1403",
+    "1406"
+   ]
   },
   "1212": {
    "relics": [
@@ -1936,8 +2032,14 @@
    "teammates": []
   },
   "1217": {
-   "relics": [],
-   "ornaments": [],
+   "relics": [
+    [
+     "125"
+    ]
+   ],
+   "ornaments": [
+    "320"
+   ],
    "main": {
     "body": [
      "HPAddedRatio",
@@ -1969,9 +2071,19 @@
     "StatusResistanceBase": 0.5,
     "BreakDamageAddedRatioBase": 0
    },
-   "priority": [],
+   "priority": [
+    "HPAddedRatio",
+    "HPDelta",
+    "SpeedDelta",
+    "StatusResistanceBase",
+    "DefenceAddedRatio"
+   ],
    "lightCone": "23017",
-   "teammates": []
+   "teammates": [
+    "1408",
+    "1412",
+    "1313"
+   ]
   },
   "1218": {
    "relics": [],
@@ -2467,8 +2579,14 @@
    "teammates": []
   },
   "1304": {
-   "relics": [],
-   "ornaments": [],
+   "relics": [
+    [
+     "128"
+    ]
+   ],
+   "ornaments": [
+    "317"
+   ],
    "main": {
     "body": [
      "DefenceAddedRatio",
@@ -2502,9 +2620,19 @@
     "StatusResistanceBase": 0,
     "BreakDamageAddedRatioBase": 0
    },
-   "priority": [],
+   "priority": [
+    "DefenceAddedRatio",
+    "DefenceDelta",
+    "SpeedDelta",
+    "StatusResistanceBase",
+    "HPAddedRatio"
+   ],
    "lightCone": "23023",
-   "teammates": []
+   "teammates": [
+    "1220",
+    "1112",
+    "1403"
+   ]
   },
   "1305": {
    "relics": [
@@ -4108,8 +4236,20 @@
    ]
   },
   "1503": {
-   "relics": [],
-   "ornaments": [],
+   "relics": [
+    [
+     "101"
+    ],
+    [
+     "133"
+    ],
+    [
+     "130"
+    ]
+   ],
+   "ornaments": [
+    "317"
+   ],
    "main": {
     "body": [
      "DefenceAddedRatio",
@@ -4141,9 +4281,19 @@
     "StatusResistanceBase": 0.5,
     "BreakDamageAddedRatioBase": 0
    },
-   "priority": [],
+   "priority": [
+    "DefenceAddedRatio",
+    "DefenceDelta",
+    "SpeedDelta",
+    "HPAddedRatio",
+    "StatusResistanceBase"
+   ],
    "lightCone": "23055",
-   "teammates": []
+   "teammates": [
+    "1506",
+    "1511",
+    "1502"
+   ]
   },
   "1504": {
    "relics": [
@@ -4879,8 +5029,14 @@
    ]
   },
   "8003": {
-   "relics": [],
-   "ornaments": [],
+   "relics": [
+    [
+     "128"
+    ]
+   ],
+   "ornaments": [
+    "317"
+   ],
    "main": {
     "body": [
      "DefenceAddedRatio"
@@ -4911,9 +5067,19 @@
     "StatusResistanceBase": 0.5,
     "BreakDamageAddedRatioBase": 0
    },
-   "priority": [],
+   "priority": [
+    "DefenceAddedRatio",
+    "DefenceDelta",
+    "SpeedDelta",
+    "StatusResistanceBase",
+    "HPAddedRatio"
+   ],
    "lightCone": "21009",
-   "teammates": []
+   "teammates": [
+    "1308",
+    "1218",
+    "1406"
+   ]
   },
   "8005": {
    "relics": [
