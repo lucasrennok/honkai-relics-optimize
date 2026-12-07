@@ -80,7 +80,7 @@ export default function CharactersPage() {
                 {rec.relics[0]?.map((id) => <SetBadge key={id} id={id} />)}
                 {rec.ornaments[0] && <SetBadge id={rec.ornaments[0]} />}
               </div>
-              <span className={`src src-${source}`}>{t(`source.${source}` as Key)}</span>
+              <span className={`src src-${source}`} title={t(`source.${source}.hint` as Key)}>{t(`source.${source}` as Key)}</span>
             </div>
           </Link>
         ))}

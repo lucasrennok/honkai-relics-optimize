@@ -55,7 +55,7 @@ export default function CharacterDetailPage() {
               <PathTag path={c.path} />
               <ElementTag element={c.element} />
               <span className="tag">{roleLabel(rec.role)}</span>
-              <span className={`src src-${source}`}>{t(`source.${source}` as Key)}</span>
+              <span className={`src src-${source}`} title={t(`source.${source}.hint` as Key)}>{t(`source.${source}` as Key)}</span>
             </div>
             <div className="links">
               {characterLinks(c).map((l) => (

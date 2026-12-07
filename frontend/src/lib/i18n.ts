@@ -45,7 +45,12 @@ const pt = {
   'source.custom': 'Editada por você',
   'source.live': 'Atualizada (Fribbels)',
   'source.score': 'Pesos (StarRailScore)',
-  'source.curated': 'Curada',
+  'source.curated': 'Manual (guias)',
+  'source.custom.hint': 'Você editou esta recomendação; ela fica salva só no seu navegador.',
+  'source.live.hint': 'Vem do Fribbels HSR Optimizer e se atualiza sozinha todo dia.',
+  'source.score.hint': 'Pesos e atributos do StarRailScore; ainda sem sets definidos.',
+  'source.curated.hint': 'Escrita à mão no projeto com base em guias da comunidade (Prydwen e outros). Não se atualiza sozinha.',
+  'source.generic.hint': 'Estimativa pelo Caminho do personagem; nenhuma fonte cobre ele ainda.',
   'source.generic': 'Genérica (pelo Caminho)',
 
   // funções
@@ -265,7 +270,12 @@ const en: Record<Key, string> = {
   'source.custom': 'Edited by you',
   'source.live': 'Up to date (Fribbels)',
   'source.score': 'Weights (StarRailScore)',
-  'source.curated': 'Curated',
+  'source.curated': 'Manual (guides)',
+  'source.custom.hint': 'You edited this recommendation; it is saved only in your browser.',
+  'source.live.hint': 'Comes from Fribbels HSR Optimizer and updates itself every day.',
+  'source.score.hint': 'Weights and main stats from StarRailScore; no sets defined yet.',
+  'source.curated.hint': 'Hand-written in the project based on community guides (Prydwen and others). Does not update itself.',
+  'source.generic.hint': 'Estimated from the character Path; no source covers it yet.',
   'source.generic': 'Generic (by Path)',
 
   'role.dps': 'DPS',
