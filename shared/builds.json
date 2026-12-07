@@ -1,0 +1,5088 @@
+{
+ "generatedAt": "2026-12-07T03:43:35.300Z",
+ "source": {
+  "name": "Fribbels HSR Optimizer",
+  "url": "https://github.com/fribbels/hsr-optimizer",
+  "license": "MIT",
+  "commit": {
+   "sha": "098033cd2f4337ee40b3df0c2905d58074560187",
+   "date": "2026-12-03T20:22:09-08:00"
+  }
+ },
+ "characters": {
+  "1001": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "body": [
+     "DefenceAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "DefenceAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "DefenceAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 1,
+    "DefenceAddedRatio": 1,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 1,
+    "StatusResistanceBase": 0.5,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [],
+   "lightCone": "21002",
+   "teammates": []
+  },
+  "1002": {
+   "relics": [
+    [
+     "122"
+    ],
+    [
+     "117"
+    ]
+   ],
+   "ornaments": [
+    "309"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "WindAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "21003",
+   "teammates": [
+    "1507",
+    "1512",
+    "1217"
+   ]
+  },
+  "1003": {
+   "relics": [
+    [
+     "115"
+    ]
+   ],
+   "ornaments": [
+    "315"
+   ],
+   "main": {
+    "body": [
+     "CriticalDamageBase",
+     "CriticalChanceBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "FireAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23000",
+   "teammates": [
+    "1225",
+    "1321",
+    "1222"
+   ]
+  },
+  "1004": {
+   "relics": [
+    [
+     "117"
+    ]
+   ],
+   "ornaments": [
+    "309",
+    "311",
+    "314"
+   ],
+   "main": {
+    "body": [
+     "CriticalDamageBase",
+     "CriticalChanceBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "ImaginaryAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 1,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "StatusProbabilityBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23004",
+   "teammates": [
+    "1308",
+    "1507",
+    "1409"
+   ]
+  },
+  "1005": {
+   "relics": [
+    [
+     "116"
+    ]
+   ],
+   "ornaments": [
+    "322",
+    "311"
+   ],
+   "main": {
+    "body": [
+     "AttackAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "AttackAddedRatio"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "ThunderAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 1,
+    "AttackAddedRatio": 1,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 1,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "AttackAddedRatio",
+    "AttackDelta",
+    "StatusProbabilityBase",
+    "CriticalChanceBase",
+    "CriticalDamageBase"
+   ],
+   "lightCone": "23006",
+   "teammates": [
+    "1307",
+    "1410",
+    "1217"
+   ]
+  },
+  "1006": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "body": [
+     "CriticalDamageBase",
+     "CriticalChanceBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "QuantumAddedRatio",
+     "AttackAddedRatio",
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase",
+     "AttackAddedRatio",
+     "BreakDamageAddedRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 1,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [],
+   "lightCone": "23007",
+   "teammates": []
+  },
+  "1008": {
+   "relics": [
+    [
+     "122"
+    ]
+   ],
+   "ornaments": [
+    "309"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "ThunderAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "21012",
+   "teammates": [
+    "1403",
+    "1512",
+    "1414"
+   ]
+  },
+  "1009": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "feet": [
+     "SpeedDelta"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0.25,
+    "DefenceAddedRatio": 0.25,
+    "HPDelta": 0.25,
+    "HPAddedRatio": 0.25,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.25,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [],
+   "lightCone": "21011",
+   "teammates": []
+  },
+  "1013": {
+   "relics": [
+    [
+     "115"
+    ],
+    [
+     "122"
+    ],
+    [
+     "104"
+    ]
+   ],
+   "ornaments": [
+    "315"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "IceAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "21006",
+   "teammates": [
+    "1401",
+    "1403",
+    "1414"
+   ]
+  },
+  "1014": {
+   "relics": [
+    [
+     "126"
+    ],
+    [
+     "122"
+    ]
+   ],
+   "ornaments": [
+    "306",
+    "311"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "AttackAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "WindAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23045",
+   "teammates": [
+    "1512",
+    "1509",
+    "1217"
+   ]
+  },
+  "1015": {
+   "relics": [
+    [
+     "126"
+    ],
+    [
+     "108"
+    ]
+   ],
+   "ornaments": [
+    "309",
+    "324"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "AttackAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "QuantumAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 0,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23046",
+   "teammates": [
+    "1306",
+    "1508",
+    "1414"
+   ]
+  },
+  "1101": {
+   "relics": [
+    [
+     "121"
+    ]
+   ],
+   "ornaments": [
+    "310"
+   ],
+   "main": {
+    "body": [
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.25,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "SpeedDelta",
+    "StatusResistanceBase",
+    "HPAddedRatio",
+    "DefenceAddedRatio"
+   ],
+   "lightCone": "23003",
+   "teammates": [
+    "1408",
+    "1412",
+    "1414"
+   ]
+  },
+  "1102": {
+   "relics": [
+    [
+     "122"
+    ],
+    [
+     "108"
+    ]
+   ],
+   "ornaments": [
+    "309",
+    "324",
+    "311"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "QuantumAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 0,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23001",
+   "teammates": [
+    "1412",
+    "1512",
+    "1414"
+   ]
+  },
+  "1103": {
+   "relics": [
+    [
+     "117"
+    ],
+    [
+     "122"
+    ],
+    [
+     "109"
+    ],
+    [
+     "110"
+    ]
+   ],
+   "ornaments": [
+    "311",
+    "309",
+    "308"
+   ],
+   "main": {
+    "body": [
+     "CriticalDamageBase",
+     "CriticalChanceBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "AttackAddedRatio"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "ThunderAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "21013",
+   "teammates": [
+    "1401",
+    "1403",
+    "1414"
+   ]
+  },
+  "1104": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "body": [
+     "DefenceAddedRatio"
+    ],
+    "feet": [
+     "DefenceAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "DefenceAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 1,
+    "DefenceAddedRatio": 1,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0.75,
+    "StatusResistanceBase": 0.5,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [],
+   "lightCone": "23005",
+   "teammates": []
+  },
+  "1105": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "body": [
+     "HPAddedRatio",
+     "HealRatioBase"
+    ],
+    "feet": [
+     "HPAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio"
+    ],
+    "rope": [
+     "HPAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 1,
+    "HPAddedRatio": 1,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.5,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [],
+   "lightCone": "21000",
+   "teammates": []
+  },
+  "1106": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "body": [
+     "StatusProbabilityBase",
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "DefenceAddedRatio",
+     "IceAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0.25,
+    "DefenceAddedRatio": 0.25,
+    "HPDelta": 0.25,
+    "HPAddedRatio": 0.25,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 1,
+    "StatusResistanceBase": 0.25,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [],
+   "lightCone": "21001",
+   "teammates": []
+  },
+  "1107": {
+   "relics": [
+    [
+     "105"
+    ]
+   ],
+   "ornaments": [
+    "315"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "PhysicalAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 0,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23002",
+   "teammates": [
+    "1512",
+    "1306",
+    "1414"
+   ]
+  },
+  "1108": {
+   "relics": [
+    [
+     "116"
+    ]
+   ],
+   "ornaments": [
+    "322",
+    "311"
+   ],
+   "main": {
+    "body": [
+     "AttackAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "AttackAddedRatio"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "WindAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase",
+     "AttackAddedRatio",
+     "BreakDamageAddedRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 1,
+    "AttackAddedRatio": 1,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 1,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "AttackAddedRatio",
+    "StatusProbabilityBase",
+    "AttackDelta",
+    "CriticalChanceBase",
+    "CriticalDamageBase"
+   ],
+   "lightCone": "21008",
+   "teammates": [
+    "1005",
+    "1307",
+    "1217"
+   ]
+  },
+  "1109": {
+   "relics": [
+    [
+     "117"
+    ],
+    [
+     "122"
+    ]
+   ],
+   "ornaments": [
+    "309",
+    "311"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "FireAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "21005",
+   "teammates": [
+    "1507",
+    "1512",
+    "1414"
+   ]
+  },
+  "1110": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "body": [
+     "HPAddedRatio",
+     "HealRatioBase"
+    ],
+    "feet": [
+     "HPAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio"
+    ],
+    "rope": [
+     "HPAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 1,
+    "HPAddedRatio": 1,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.5,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [],
+   "lightCone": "21028",
+   "teammates": []
+  },
+  "1111": {
+   "relics": [
+    [
+     "116"
+    ]
+   ],
+   "ornaments": [
+    "307",
+    "311",
+    "322"
+   ],
+   "main": {
+    "body": [
+     "AttackAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "AttackAddedRatio"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "PhysicalAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "BreakDamageAddedRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 1,
+    "AttackAddedRatio": 1,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 1,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 1
+   },
+   "priority": [
+    "BreakDamageAddedRatioBase",
+    "AttackAddedRatio",
+    "AttackDelta",
+    "StatusProbabilityBase",
+    "CriticalChanceBase"
+   ],
+   "lightCone": "21015",
+   "teammates": [
+    "1225",
+    "1321",
+    "1222"
+   ]
+  },
+  "1112": {
+   "relics": [
+    [
+     "115"
+    ]
+   ],
+   "ornaments": [
+    "315",
+    "318"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "FireAddedRatio",
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23016",
+   "teammates": [
+    "1504",
+    "1507",
+    "1217"
+   ]
+  },
+  "1201": {
+   "relics": [
+    [
+     "122"
+    ],
+    [
+     "108"
+    ],
+    [
+     "124"
+    ],
+    [
+     "121"
+    ]
+   ],
+   "ornaments": [
+    "309",
+    "324"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "QuantumAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "21034",
+   "teammates": [
+    "1512",
+    "1306",
+    "1414"
+   ]
+  },
+  "1202": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "body": [
+     "AttackAddedRatio",
+     "HPAddedRatio",
+     "DefenceAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "DefenceAddedRatio",
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0.25,
+    "DefenceAddedRatio": 0.25,
+    "HPDelta": 0.25,
+    "HPAddedRatio": 0.25,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.25,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [],
+   "lightCone": "21032",
+   "teammates": []
+  },
+  "1203": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "body": [
+     "HealRatioBase",
+     "AttackAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "AttackAddedRatio"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 1,
+    "AttackAddedRatio": 1,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.5,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [],
+   "lightCone": "23008",
+   "teammates": []
+  },
+  "1204": {
+   "relics": [
+    [
+     "115"
+    ]
+   ],
+   "ornaments": [
+    "318",
+    "306"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "ThunderAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23010",
+   "teammates": [
+    "1313",
+    "1512",
+    "1217"
+   ]
+  },
+  "1205": {
+   "relics": [
+    [
+     "113"
+    ]
+   ],
+   "ornaments": [
+    "319",
+    "306"
+   ],
+   "main": {
+    "body": [
+     "CriticalDamageBase",
+     "CriticalChanceBase",
+     "HPAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "HPAddedRatio"
+    ],
+    "sphere": [
+     "WindAddedRatio",
+     "HPAddedRatio"
+    ],
+    "rope": [
+     "HPAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 1,
+    "HPAddedRatio": 1,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "HPAddedRatio",
+    "HPDelta"
+   ],
+   "lightCone": "23009",
+   "teammates": [
+    "1512",
+    "1306",
+    "1409"
+   ]
+  },
+  "1206": {
+   "relics": [
+    [
+     "122"
+    ],
+    [
+     "105"
+    ],
+    [
+     "119"
+    ]
+   ],
+   "ornaments": [
+    "311",
+    "307",
+    "309"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "PhysicalAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "BreakDamageAddedRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackAddedRatio",
+    "BreakDamageAddedRatioBase",
+    "AttackDelta"
+   ],
+   "lightCone": "21010",
+   "teammates": [
+    "1225",
+    "1321",
+    "1222"
+   ]
+  },
+  "1207": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "ImaginaryAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase",
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [],
+   "lightCone": "21025",
+   "teammates": []
+  },
+  "1208": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "body": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "feet": [
+     "HPAddedRatio",
+     "DefenceAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "HPAddedRatio",
+     "DefenceAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0.75,
+    "DefenceAddedRatio": 0.75,
+    "HPDelta": 1,
+    "HPAddedRatio": 1,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.5,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [],
+   "lightCone": "23011",
+   "teammates": []
+  },
+  "1209": {
+   "relics": [
+    [
+     "122"
+    ],
+    [
+     "104"
+    ]
+   ],
+   "ornaments": [
+    "309",
+    "311"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "AttackAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "IceAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23012",
+   "teammates": [
+    "1512",
+    "1306",
+    "1414"
+   ]
+  },
+  "1210": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "body": [
+     "AttackAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "FireAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase",
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.5,
+    "AttackAddedRatio": 0.5,
+    "DefenceDelta": 0.25,
+    "DefenceAddedRatio": 0.25,
+    "HPDelta": 0.25,
+    "HPAddedRatio": 0.25,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 1,
+    "StatusResistanceBase": 0.25,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [],
+   "lightCone": "21015",
+   "teammates": []
+  },
+  "1211": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "body": [
+     "HealRatioBase"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "HPAddedRatio"
+    ],
+    "sphere": [
+     "HPAddedRatio"
+    ],
+    "rope": [
+     "HPAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 1,
+    "HPAddedRatio": 1,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.5,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [],
+   "lightCone": "23013",
+   "teammates": []
+  },
+  "1212": {
+   "relics": [
+    [
+     "122"
+    ],
+    [
+     "108"
+    ]
+   ],
+   "ornaments": [
+    "319",
+    "309"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "HPAddedRatio"
+    ],
+    "feet": [
+     "HPAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "IceAddedRatio"
+    ],
+    "rope": [
+     "HPAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 1,
+    "HPAddedRatio": 1,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "HPAddedRatio",
+    "HPDelta"
+   ],
+   "lightCone": "23014",
+   "teammates": [
+    "1512",
+    "1507",
+    "1409"
+   ]
+  },
+  "1213": {
+   "relics": [
+    [
+     "102"
+    ],
+    [
+     "108"
+    ],
+    [
+     "112"
+    ]
+   ],
+   "ornaments": [
+    "309",
+    "324"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "ImaginaryAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 0,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23015",
+   "teammates": [
+    "1306",
+    "1512",
+    "1414"
+   ]
+  },
+  "1214": {
+   "relics": [
+    [
+     "108"
+    ],
+    [
+     "124"
+    ]
+   ],
+   "ornaments": [
+    "307",
+    "306",
+    "301",
+    "311"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "QuantumAddedRatio",
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "BreakDamageAddedRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 1
+   },
+   "priority": [
+    "BreakDamageAddedRatioBase",
+    "AttackAddedRatio",
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackDelta"
+   ],
+   "lightCone": "21019",
+   "teammates": [
+    "1321",
+    "1225",
+    "1222"
+   ]
+  },
+  "1215": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "feet": [
+     "SpeedDelta"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0.25,
+    "DefenceAddedRatio": 0.25,
+    "HPDelta": 0.25,
+    "HPAddedRatio": 0.25,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.25,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [],
+   "lightCone": "21018",
+   "teammates": []
+  },
+  "1217": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "body": [
+     "HPAddedRatio",
+     "HealRatioBase"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "HPAddedRatio"
+    ],
+    "sphere": [
+     "HPAddedRatio"
+    ],
+    "rope": [
+     "HPAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 1,
+    "HPAddedRatio": 1,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.5,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [],
+   "lightCone": "23017",
+   "teammates": []
+  },
+  "1218": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "body": [
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.5,
+    "AttackAddedRatio": 0.5,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 1,
+    "StatusResistanceBase": 0.25,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [],
+   "lightCone": "23029",
+   "teammates": []
+  },
+  "1220": {
+   "relics": [
+    [
+     "120"
+    ],
+    [
+     "115"
+    ],
+    [
+     "110"
+    ]
+   ],
+   "ornaments": [
+    "315"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "WindAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "AttackAddedRatio",
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackDelta"
+   ],
+   "lightCone": "23031",
+   "teammates": [
+    "1507",
+    "1504",
+    "1409"
+   ]
+  },
+  "1221": {
+   "relics": [
+    [
+     "120"
+    ]
+   ],
+   "ornaments": [
+    "315"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "PhysicalAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 0,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23030",
+   "teammates": [
+    "1306",
+    "1512",
+    "1217"
+   ]
+  },
+  "1222": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "body": [
+     "AttackAddedRatio",
+     "HealRatioBase",
+     "DefenceAddedRatio",
+     "HPAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "DefenceAddedRatio",
+     "HPAddedRatio",
+     "FireAddedRatio"
+    ],
+    "rope": [
+     "BreakDamageAddedRatioBase",
+     "SPRatioBase",
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 1,
+    "AttackAddedRatio": 1,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.5,
+    "BreakDamageAddedRatioBase": 1
+   },
+   "priority": [],
+   "lightCone": "23032",
+   "teammates": []
+  },
+  "1223": {
+   "relics": [
+    [
+     "117"
+    ],
+    [
+     "115"
+    ]
+   ],
+   "ornaments": [
+    "315",
+    "314"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "ThunderAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "AttackAddedRatio",
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackDelta"
+   ],
+   "lightCone": "21047",
+   "teammates": [
+    "1220",
+    "1504",
+    "1414"
+   ]
+  },
+  "1224": {
+   "relics": [
+    [
+     "119"
+    ],
+    [
+     "102"
+    ],
+    [
+     "112"
+    ]
+   ],
+   "ornaments": [
+    "307",
+    "316",
+    "309",
+    "314"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "AttackAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "AttackAddedRatio"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "ImaginaryAddedRatio"
+    ],
+    "rope": [
+     "BreakDamageAddedRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 1
+   },
+   "priority": [
+    "BreakDamageAddedRatioBase",
+    "AttackAddedRatio",
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackDelta"
+   ],
+   "lightCone": "24001",
+   "teammates": [
+    "1321",
+    "1225",
+    "1222"
+   ]
+  },
+  "1225": {
+   "relics": [
+    [
+     "111"
+    ],
+    [
+     "110"
+    ]
+   ],
+   "ornaments": [
+    "316",
+    "307"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "AttackAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "FireAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase",
+     "BreakDamageAddedRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 1,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 1
+   },
+   "priority": [
+    "BreakDamageAddedRatioBase",
+    "AttackAddedRatio",
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "lightCone": "23035",
+   "teammates": [
+    "1310",
+    "1321",
+    "1222"
+   ]
+  },
+  "1301": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "body": [
+     "HealRatioBase"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "rope": [
+     "SPRatioBase",
+     "BreakDamageAddedRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.5,
+    "BreakDamageAddedRatioBase": 1
+   },
+   "priority": [],
+   "lightCone": "21035",
+   "teammates": []
+  },
+  "1302": {
+   "relics": [
+    [
+     "122"
+    ],
+    [
+     "105"
+    ]
+   ],
+   "ornaments": [
+    "306",
+    "311"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "PhysicalAddedRatio",
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23018",
+   "teammates": [
+    "1401",
+    "1403",
+    "1414"
+   ]
+  },
+  "1303": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "rope": [
+     "SPRatioBase",
+     "BreakDamageAddedRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.25,
+    "BreakDamageAddedRatioBase": 1
+   },
+   "priority": [],
+   "lightCone": null,
+   "teammates": []
+  },
+  "1304": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "body": [
+     "DefenceAddedRatio",
+     "CriticalChanceBase",
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "DefenceAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "ImaginaryAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "DefenceAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 1,
+    "DefenceAddedRatio": 1,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0.25,
+    "CriticalDamageBase": 0.25,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [],
+   "lightCone": "23023",
+   "teammates": []
+  },
+  "1305": {
+   "relics": [
+    [
+     "117"
+    ]
+   ],
+   "ornaments": [
+    "315",
+    "314"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "ImaginaryAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23020",
+   "teammates": [
+    "1507",
+    "1306",
+    "1409"
+   ]
+  },
+  "1306": {
+   "relics": [
+    [
+     "121"
+    ]
+   ],
+   "ornaments": [
+    "310"
+   ],
+   "main": {
+    "body": [
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.25,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "SpeedDelta",
+    "StatusResistanceBase",
+    "HPAddedRatio",
+    "DefenceAddedRatio"
+   ],
+   "lightCone": "23021",
+   "teammates": [
+    "1015",
+    "1508",
+    "1217"
+   ]
+  },
+  "1307": {
+   "relics": [
+    [
+     "116"
+    ]
+   ],
+   "ornaments": [
+    "322",
+    "311",
+    "303"
+   ],
+   "main": {
+    "body": [
+     "AttackAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "AttackAddedRatio"
+    ],
+    "sphere": [
+     "WindAddedRatio",
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 1,
+    "AttackAddedRatio": 1,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 1,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "AttackAddedRatio",
+    "StatusProbabilityBase",
+    "AttackDelta",
+    "CriticalChanceBase",
+    "CriticalDamageBase"
+   ],
+   "lightCone": "23022",
+   "teammates": [
+    "1005",
+    "1410",
+    "1217"
+   ]
+  },
+  "1308": {
+   "relics": [
+    [
+     "117"
+    ],
+    [
+     "115"
+    ]
+   ],
+   "ornaments": [
+    "314"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "AttackAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "ThunderAddedRatio",
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 1,
+    "AttackAddedRatio": 1,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 0,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23024",
+   "teammates": [
+    "1406",
+    "1507",
+    "1409"
+   ]
+  },
+  "1309": {
+   "relics": [
+    [
+     "116",
+     "120"
+    ]
+   ],
+   "ornaments": [
+    "317"
+   ],
+   "main": {
+    "body": [
+     "AttackAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "PhysicalAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 1,
+    "AttackAddedRatio": 1,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.25,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "AttackAddedRatio",
+    "AttackDelta",
+    "SpeedDelta",
+    "StatusResistanceBase",
+    "HPAddedRatio"
+   ],
+   "lightCone": "23026",
+   "teammates": [
+    "1402",
+    "1313",
+    "1414"
+   ]
+  },
+  "1310": {
+   "relics": [
+    [
+     "119"
+    ]
+   ],
+   "ornaments": [
+    "316"
+   ],
+   "main": {
+    "body": [
+     "AttackAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "BreakDamageAddedRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.5,
+    "AttackAddedRatio": 0.5,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 1
+   },
+   "priority": [
+    "BreakDamageAddedRatioBase",
+    "AttackAddedRatio",
+    "AttackDelta",
+    "CriticalChanceBase",
+    "CriticalDamageBase"
+   ],
+   "lightCone": "23025",
+   "teammates": [
+    "1225",
+    "1321",
+    "1222"
+   ]
+  },
+  "1312": {
+   "relics": [
+    [
+     "122"
+    ],
+    [
+     "117"
+    ]
+   ],
+   "ornaments": [
+    "309",
+    "311",
+    "306"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "IceAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "21042",
+   "teammates": [
+    "1303",
+    "1512",
+    "1217"
+   ]
+  },
+  "1313": {
+   "relics": [
+    [
+     "121"
+    ]
+   ],
+   "ornaments": [
+    "310"
+   ],
+   "main": {
+    "body": [
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.25,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "SpeedDelta",
+    "StatusResistanceBase",
+    "HPAddedRatio",
+    "DefenceAddedRatio"
+   ],
+   "lightCone": "23034",
+   "teammates": [
+    "1408",
+    "1412",
+    "1414"
+   ]
+  },
+  "1314": {
+   "relics": [
+    [
+     "115"
+    ],
+    [
+     "108"
+    ],
+    [
+     "124"
+    ],
+    [
+     "121"
+    ]
+   ],
+   "ornaments": [
+    "315",
+    "314"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "QuantumAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 0,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23028",
+   "teammates": [
+    "1401",
+    "1403",
+    "1222"
+   ]
+  },
+  "1315": {
+   "relics": [
+    [
+     "111",
+     "118"
+    ],
+    [
+     "119"
+    ]
+   ],
+   "ornaments": [
+    "307"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "AttackAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "PhysicalAddedRatio",
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "BreakDamageAddedRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.25,
+    "AttackAddedRatio": 0.25,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0.25,
+    "CriticalDamageBase": 0.25,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 1
+   },
+   "priority": [
+    "BreakDamageAddedRatioBase",
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23027",
+   "teammates": [
+    "1225",
+    "1321",
+    "1222"
+   ]
+  },
+  "1317": {
+   "relics": [
+    [
+     "119"
+    ],
+    [
+     "110"
+    ]
+   ],
+   "ornaments": [
+    "307"
+   ],
+   "main": {
+    "body": [
+     "AttackAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "ImaginaryAddedRatio",
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "BreakDamageAddedRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.5,
+    "AttackAddedRatio": 0.5,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 1
+   },
+   "priority": [
+    "BreakDamageAddedRatioBase",
+    "AttackAddedRatio",
+    "AttackDelta",
+    "CriticalDamageBase",
+    "CriticalChanceBase"
+   ],
+   "lightCone": "23033",
+   "teammates": [
+    "1225",
+    "1321",
+    "1222"
+   ]
+  },
+  "1321": {
+   "relics": [
+    [
+     "119"
+    ],
+    [
+     "111"
+    ]
+   ],
+   "ornaments": [
+    "316"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "AttackAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "FireAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase",
+     "BreakDamageAddedRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 1
+   },
+   "priority": [
+    "BreakDamageAddedRatioBase",
+    "AttackAddedRatio",
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackDelta"
+   ],
+   "lightCone": "23050",
+   "teammates": [
+    "1310",
+    "1225",
+    "1222"
+   ]
+  },
+  "1401": {
+   "relics": [
+    [
+     "122"
+    ]
+   ],
+   "ornaments": [
+    "314",
+    "309"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "IceAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 0,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23037",
+   "teammates": [
+    "1405",
+    "1403",
+    "1414"
+   ]
+  },
+  "1402": {
+   "relics": [
+    [
+     "123"
+    ]
+   ],
+   "ornaments": [
+    "318",
+    "309"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "ThunderAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.5,
+    "AttackAddedRatio": 0.5,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23036",
+   "teammates": [
+    "1512",
+    "1415",
+    "1414"
+   ]
+  },
+  "1403": {
+   "relics": [
+    [
+     "108"
+    ],
+    [
+     "113"
+    ],
+    [
+     "124"
+    ]
+   ],
+   "ornaments": [
+    "319"
+   ],
+   "main": {
+    "body": [
+     "CriticalDamageBase",
+     "CriticalChanceBase",
+     "HPAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "HPAddedRatio"
+    ],
+    "sphere": [
+     "QuantumAddedRatio",
+     "HPAddedRatio"
+    ],
+    "rope": [
+     "HPAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 1,
+    "HPAddedRatio": 1,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "HPAddedRatio",
+    "HPDelta"
+   ],
+   "lightCone": "23038",
+   "teammates": [
+    "1401",
+    "1405",
+    "1414"
+   ]
+  },
+  "1404": {
+   "relics": [
+    [
+     "122"
+    ]
+   ],
+   "ornaments": [
+    "319",
+    "309"
+   ],
+   "main": {
+    "body": [
+     "CriticalDamageBase",
+     "CriticalChanceBase",
+     "HPAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "HPAddedRatio"
+    ],
+    "sphere": [
+     "ImaginaryAddedRatio",
+     "HPAddedRatio"
+    ],
+    "rope": [
+     "HPAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 1,
+    "HPAddedRatio": 1,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "HPAddedRatio",
+    "HPDelta"
+   ],
+   "lightCone": "23039",
+   "teammates": [
+    "1415",
+    "1512",
+    "1409"
+   ]
+  },
+  "1405": {
+   "relics": [
+    [
+     "122"
+    ],
+    [
+     "108"
+    ],
+    [
+     "117"
+    ]
+   ],
+   "ornaments": [
+    "309",
+    "311",
+    "314",
+    "301"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "AttackAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "WindAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 1,
+    "AttackAddedRatio": 1,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23041",
+   "teammates": [
+    "1415",
+    "1412",
+    "1414"
+   ]
+  },
+  "1406": {
+   "relics": [
+    [
+     "117"
+    ],
+    [
+     "108"
+    ]
+   ],
+   "ornaments": [
+    "306",
+    "315",
+    "311"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "QuantumAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0.5,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "AttackAddedRatio",
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackDelta",
+    "StatusProbabilityBase"
+   ],
+   "lightCone": null,
+   "teammates": [
+    "1220",
+    "1504",
+    "1414"
+   ]
+  },
+  "1407": {
+   "relics": [
+    [
+     "124"
+    ]
+   ],
+   "ornaments": [
+    "319"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "HPAddedRatio"
+    ],
+    "feet": [
+     "HPAddedRatio"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "QuantumAddedRatio"
+    ],
+    "rope": [
+     "HPAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 1,
+    "HPAddedRatio": 1,
+    "SpeedDelta": 0,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "HPAddedRatio",
+    "HPDelta"
+   ],
+   "lightCone": "23040",
+   "teammates": [
+    "1512",
+    "1413",
+    "1409"
+   ]
+  },
+  "1408": {
+   "relics": [
+    [
+     "126"
+    ]
+   ],
+   "ornaments": [
+    "309"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "AttackAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "PhysicalAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 0,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23044",
+   "teammates": [
+    "1415",
+    "1512",
+    "1412"
+   ]
+  },
+  "1409": {
+   "relics": [
+    [
+     "125"
+    ],
+    [
+     "127"
+    ],
+    [
+     "123"
+    ],
+    [
+     "110"
+    ],
+    [
+     "114"
+    ]
+   ],
+   "ornaments": [
+    "320",
+    "319",
+    "321"
+   ],
+   "main": {
+    "body": [
+     "CriticalDamageBase",
+     "HPAddedRatio",
+     "HealRatioBase"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "HPAddedRatio"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "WindAddedRatio"
+    ],
+    "rope": [
+     "HPAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 1,
+    "HPAddedRatio": 1,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.5,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "HPAddedRatio",
+    "HPDelta",
+    "SpeedDelta"
+   ],
+   "lightCone": null,
+   "teammates": [
+    "1407",
+    "1413",
+    "1512"
+   ]
+  },
+  "1410": {
+   "relics": [
+    [
+     "116"
+    ]
+   ],
+   "ornaments": [
+    "322",
+    "303"
+   ],
+   "main": {
+    "body": [
+     "AttackAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "AttackAddedRatio"
+    ],
+    "sphere": [
+     "PhysicalAddedRatio",
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 1,
+    "AttackAddedRatio": 1,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 1,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "AttackAddedRatio",
+    "StatusProbabilityBase",
+    "AttackDelta",
+    "CriticalChanceBase",
+    "CriticalDamageBase"
+   ],
+   "lightCone": "23047",
+   "teammates": [
+    "1005",
+    "1307",
+    "1217"
+   ]
+  },
+  "1412": {
+   "relics": [
+    [
+     "121"
+    ]
+   ],
+   "ornaments": [
+    "317"
+   ],
+   "main": {
+    "body": [
+     "AttackAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "AttackAddedRatio"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "WindAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 1,
+    "AttackAddedRatio": 1,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0.75,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.25,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "AttackAddedRatio",
+    "AttackDelta",
+    "SpeedDelta",
+    "StatusResistanceBase",
+    "HPAddedRatio"
+   ],
+   "lightCone": "23048",
+   "teammates": [
+    "1408",
+    "1313",
+    "1414"
+   ]
+  },
+  "1413": {
+   "relics": [
+    [
+     "127"
+    ],
+    [
+     "124"
+    ]
+   ],
+   "ornaments": [
+    "319",
+    "321"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "HPAddedRatio"
+    ],
+    "feet": [
+     "HPAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "IceAddedRatio"
+    ],
+    "rope": [
+     "HPAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 1,
+    "HPAddedRatio": 1,
+    "SpeedDelta": 0,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "HPAddedRatio",
+    "HPDelta"
+   ],
+   "lightCone": "23049",
+   "teammates": [
+    "1415",
+    "1512",
+    "1409"
+   ]
+  },
+  "1414": {
+   "relics": [
+    [
+     "128"
+    ]
+   ],
+   "ornaments": [
+    "317"
+   ],
+   "main": {
+    "body": [
+     "AttackAddedRatio",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "AttackAddedRatio"
+    ],
+    "sphere": [
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase",
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 1,
+    "AttackAddedRatio": 1,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.25,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "AttackAddedRatio",
+    "AttackDelta",
+    "SpeedDelta",
+    "HPAddedRatio",
+    "DefenceAddedRatio"
+   ],
+   "lightCone": "23051",
+   "teammates": [
+    "1408",
+    "1313",
+    "1403"
+   ]
+  },
+  "1415": {
+   "relics": [
+    [
+     "127"
+    ]
+   ],
+   "ornaments": [
+    "319",
+    "323",
+    "321"
+   ],
+   "main": {
+    "body": [
+     "HPAddedRatio",
+     "CriticalChanceBase",
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "HPAddedRatio"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "IceAddedRatio"
+    ],
+    "rope": [
+     "HPAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 1,
+    "HPAddedRatio": 1,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "HPAddedRatio",
+    "HPDelta",
+    "SpeedDelta"
+   ],
+   "lightCone": "23052",
+   "teammates": [
+    "1413",
+    "1512",
+    "1409"
+   ]
+  },
+  "1501": {
+   "relics": [
+    [
+     "129"
+    ]
+   ],
+   "ornaments": [
+    "324",
+    "325",
+    "309",
+    "314"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "AttackAddedRatio"
+    ],
+    "sphere": [
+     "FireAddedRatio",
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 0,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23053",
+   "teammates": [
+    "1511",
+    "1502",
+    "1503"
+   ]
+  },
+  "1502": {
+   "relics": [
+    [
+     "129"
+    ],
+    [
+     "130"
+    ]
+   ],
+   "ornaments": [
+    "324",
+    "325"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "PhysicalAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta",
+    "SpeedDelta"
+   ],
+   "lightCone": "23054",
+   "teammates": [
+    "1505",
+    "1511",
+    "1503"
+   ]
+  },
+  "1503": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "body": [
+     "DefenceAddedRatio",
+     "HealRatioBase"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "DefenceAddedRatio"
+    ],
+    "sphere": [
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase",
+     "DefenceAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 1,
+    "DefenceAddedRatio": 1,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.5,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [],
+   "lightCone": "23055",
+   "teammates": []
+  },
+  "1504": {
+   "relics": [
+    [
+     "115"
+    ],
+    [
+     "117"
+    ]
+   ],
+   "ornaments": [
+    "326",
+    "315",
+    "314"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "ThunderAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 0,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23056",
+   "teammates": [
+    "1507",
+    "1513",
+    "1409"
+   ]
+  },
+  "1505": {
+   "relics": [
+    [
+     "129"
+    ]
+   ],
+   "ornaments": [
+    "325",
+    "324"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "AttackAddedRatio"
+    ],
+    "sphere": [
+     "PhysicalAddedRatio",
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.25,
+    "AttackAddedRatio": 0.25,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 0,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23058",
+   "teammates": [
+    "1502",
+    "1511",
+    "1503"
+   ]
+  },
+  "1506": {
+   "relics": [
+    [
+     "129"
+    ]
+   ],
+   "ornaments": [
+    "325"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio"
+    ],
+    "rope": [
+     "HPAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "SpeedDelta",
+    "DefenceAddedRatio",
+    "HPAddedRatio"
+   ],
+   "lightCone": "23057",
+   "teammates": [
+    "1511",
+    "1502",
+    "1503"
+   ]
+  },
+  "1507": {
+   "relics": [
+    [
+     "132"
+    ],
+    [
+     "106"
+    ]
+   ],
+   "ornaments": [
+    "319"
+   ],
+   "main": {
+    "body": [
+     "CriticalDamageBase",
+     "CriticalChanceBase",
+     "HPAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "HPAddedRatio"
+    ],
+    "sphere": [
+     "FireAddedRatio",
+     "HPAddedRatio"
+    ],
+    "rope": [
+     "HPAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 1,
+    "HPAddedRatio": 1,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "HPAddedRatio",
+    "HPDelta",
+    "SpeedDelta"
+   ],
+   "lightCone": "23059",
+   "teammates": [
+    "1504",
+    "1513",
+    "1409"
+   ]
+  },
+  "1508": {
+   "relics": [
+    [
+     "108"
+    ]
+   ],
+   "ornaments": [
+    "324"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "AttackAddedRatio"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "QuantumAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23061",
+   "teammates": [
+    "1015",
+    "1306",
+    "1217"
+   ]
+  },
+  "1509": {
+   "relics": [
+    [
+     "122"
+    ]
+   ],
+   "ornaments": [
+    "328"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "AttackAddedRatio"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "ThunderAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23062",
+   "teammates": [
+    "1014",
+    "1507",
+    "1217"
+   ]
+  },
+  "1510": {
+   "relics": [
+    [
+     "131"
+    ]
+   ],
+   "ornaments": [
+    "327"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "AttackAddedRatio"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "FireAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 0,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23060",
+   "teammates": [
+    "1004",
+    "1512",
+    "1414"
+   ]
+  },
+  "1511": {
+   "relics": [
+    [
+     "129"
+    ],
+    [
+     "133"
+    ],
+    [
+     "130"
+    ],
+    [
+     "121"
+    ]
+   ],
+   "ornaments": [
+    "325",
+    "329"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "DefenceAddedRatio",
+     "HPAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "SpeedDelta",
+    "HPAddedRatio",
+    "DefenceAddedRatio",
+    "HPDelta"
+   ],
+   "lightCone": "23065",
+   "teammates": [
+    "1506",
+    "1502",
+    "1503"
+   ]
+  },
+  "1512": {
+   "relics": [
+    [
+     "127"
+    ]
+   ],
+   "ornaments": [
+    "323"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "HPAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "HPAddedRatio"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "WindAddedRatio"
+    ],
+    "rope": [
+     "HPAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 1,
+    "HPAddedRatio": 1,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "HPAddedRatio",
+    "HPDelta",
+    "SpeedDelta"
+   ],
+   "lightCone": "23063",
+   "teammates": [
+    "1402",
+    "1415",
+    "1409"
+   ]
+  },
+  "1513": {
+   "relics": [
+    [
+     "129"
+    ]
+   ],
+   "ornaments": [
+    "325"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "QuantumAddedRatio",
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.25,
+    "AttackAddedRatio": 0.25,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "SpeedDelta",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "23064",
+   "teammates": [
+    "1504",
+    "1511",
+    "1409"
+   ]
+  },
+  "1514": {
+   "relics": [
+    [
+     "134"
+    ]
+   ],
+   "ornaments": [
+    "309"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "AttackAddedRatio"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "IceAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 1,
+    "AttackAddedRatio": 1,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": null,
+   "teammates": [
+    "1515",
+    "1512",
+    "1217"
+   ]
+  },
+  "1515": {
+   "relics": [
+    [
+     "134"
+    ]
+   ],
+   "ornaments": [
+    "309"
+   ],
+   "main": {
+    "body": [
+     "AttackAddedRatio",
+     "CriticalChanceBase",
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "QuantumAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 1,
+    "AttackAddedRatio": 1,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "AttackAddedRatio",
+    "AttackDelta",
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "HPAddedRatio"
+   ],
+   "lightCone": null,
+   "teammates": [
+    "1514",
+    "1512",
+    "1217"
+   ]
+  },
+  "8001": {
+   "relics": [
+    [
+     "122"
+    ]
+   ],
+   "ornaments": [
+    "309",
+    "311"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase",
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio",
+     "PhysicalAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "BreakDamageAddedRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.75,
+    "AttackAddedRatio": 0.75,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "24000",
+   "teammates": [
+    "1512",
+    "1507",
+    "1217"
+   ]
+  },
+  "8003": {
+   "relics": [],
+   "ornaments": [],
+   "main": {
+    "body": [
+     "DefenceAddedRatio"
+    ],
+    "feet": [
+     "DefenceAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "DefenceAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 1,
+    "DefenceAddedRatio": 1,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0.75,
+    "StatusResistanceBase": 0.5,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [],
+   "lightCone": "21009",
+   "teammates": []
+  },
+  "8005": {
+   "relics": [
+    [
+     "118"
+    ]
+   ],
+   "ornaments": [
+    "316"
+   ],
+   "main": {
+    "body": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "BreakDamageAddedRatioBase",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 0,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.25,
+    "BreakDamageAddedRatioBase": 1
+   },
+   "priority": [
+    "BreakDamageAddedRatioBase",
+    "SpeedDelta",
+    "StatusResistanceBase",
+    "HPAddedRatio",
+    "DefenceAddedRatio"
+   ],
+   "lightCone": "21004",
+   "teammates": [
+    "1310",
+    "1225",
+    "1222"
+   ]
+  },
+  "8007": {
+   "relics": [
+    [
+     "123"
+    ],
+    [
+     "127"
+    ]
+   ],
+   "ornaments": [
+    "310"
+   ],
+   "main": {
+    "body": [
+     "CriticalDamageBase",
+     "HealRatioBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0,
+    "AttackAddedRatio": 0,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 0,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0.25,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "SpeedDelta",
+    "StatusResistanceBase",
+    "HPAddedRatio",
+    "DefenceAddedRatio"
+   ],
+   "lightCone": "22006",
+   "teammates": [
+    "1413",
+    "1415",
+    "1409"
+   ]
+  },
+  "8009": {
+   "relics": [
+    [
+     "129"
+    ],
+    [
+     "130"
+    ]
+   ],
+   "ornaments": [
+    "325"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "AttackAddedRatio"
+    ],
+    "sphere": [
+     "ThunderAddedRatio",
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackDelta": 0.25,
+    "AttackAddedRatio": 0.25,
+    "DefenceDelta": 0,
+    "DefenceAddedRatio": 0,
+    "HPDelta": 0,
+    "HPAddedRatio": 0,
+    "SpeedDelta": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "StatusProbabilityBase": 0,
+    "StatusResistanceBase": 0,
+    "BreakDamageAddedRatioBase": 0
+   },
+   "priority": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "AttackDelta"
+   ],
+   "lightCone": "24006",
+   "teammates": [
+    "1502",
+    "1511",
+    "1503"
+   ]
+  }
+ }
+}
