@@ -17,29 +17,40 @@ export default function MyCharactersPage() {
   const [uid, setUid] = useState(() => load('lastUid', ''));
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<string | null>(null);
-  const [preview, setPreview] = useState<ImportResult | null>(null);
+  const [preview, setPreview] = useState<(ImportResult & { status: Record<string, 'new' | 'updated'> }) | null>(null);
   const [pick, setPick] = useState('');
   const mine = useMemo(() => Object.values(getMyChars()).sort((a, b) => b.updatedAt - a.updatedAt), [rev]);
 
+  // Importa e já salva: quem estava salvo continua, quem veio na vitrine é adicionado ou atualizado.
   async function doImport() {
     setBusy(true); setMsg(null); setPreview(null);
     try {
       const res = await importByUid(uid.trim());
       save('lastUid', uid.trim());
-      setPreview(res);
-      if (!res.characters.length) setMsg(t('mine.emptyShowcase'));
+      if (!res.characters.length) {
+        setMsg(t('mine.emptyShowcase'));
+        return;
+      }
+      const before = getMyChars();
+      const status: Record<string, 'new' | 'updated'> = {};
+      res.characters.forEach((c) => {
+        status[c.charId] = before[c.charId] ? 'updated' : 'new';
+        saveMyChar(c);
+      });
+      setPreview({ ...res, status });
+      const added = Object.values(status).filter((x) => x === 'new').length;
+      setMsg(t('mine.importSummary', {
+        name: res.player.nickname,
+        added,
+        updated: res.characters.length - added,
+        total: Object.keys(getMyChars()).length,
+      }));
+      bump();
     } catch (e) {
       setMsg(e instanceof UidError ? (e.code === 'invalid' ? t('uid.invalid') : t('uid.failed', { error: e.detail })) : String(e));
     } finally {
       setBusy(false);
     }
-  }
-
-  function confirmImport() {
-    preview?.characters.forEach((c) => saveMyChar(c));
-    setMsg(t('mine.imported', { n: preview?.characters.length ?? 0, name: preview?.player.nickname ?? '' }));
-    setPreview(null);
-    bump();
   }
 
   return (
@@ -53,6 +64,7 @@ export default function MyCharactersPage() {
         <section className="panel">
           <h2>{t('mine.import')}</h2>
           <p className="muted small">{t('mine.importInfo')}</p>
+          <p className="muted small">{t('mine.importAccumulates')}</p>
           <div className="row">
             <input placeholder="Ex.: 700000000" value={uid} onChange={(e) => setUid(e.target.value.replace(/\D/g, ''))} maxLength={10} />
             <button disabled={busy || uid.length < 9} onClick={doImport}>{busy ? t('mine.searching') : t('mine.search')}</button>
@@ -63,10 +75,15 @@ export default function MyCharactersPage() {
               <div className="chips">
                 {preview.characters.map((c) => {
                   const ch = charById.get(c.charId);
-                  return ch ? <span key={c.charId} className="chip"><CharAvatar c={ch} size={36} /> {ch.name}</span> : null;
+                  const st = preview.status[c.charId];
+                  return ch ? (
+                    <Link key={c.charId} to={`/meus/${c.charId}`} className="chip">
+                      <CharAvatar c={ch} size={36} /> {ch.name}
+                      <span className={`badge-${st}`}>{st === 'new' ? t('mine.new') : t('mine.updated')}</span>
+                    </Link>
+                  ) : null;
                 })}
               </div>
-              <button onClick={confirmImport}>{t('mine.saveThese')}</button>
             </div>
           )}
           {msg && <p className="notice">{msg}</p>}
