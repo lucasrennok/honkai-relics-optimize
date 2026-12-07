@@ -1131,14 +1131,22 @@
    "role": "sustain_break",
    "relics": [
     [
+     "119"
+    ],
+    [
+     "125"
+    ],
+    [
      "111"
     ],
     [
-     "119"
+     "119",
+     "118"
     ]
    ],
    "ornaments": [
     "316",
+    "307",
     "308"
    ],
    "main": {
@@ -1170,12 +1178,19 @@
    "role": "support_break",
    "relics": [
     [
+     "119"
+    ],
+    [
      "111"
+    ],
+    [
+     "118"
     ]
    ],
    "ornaments": [
     "307",
-    "308"
+    "316",
+    "317"
    ],
    "main": {
     "body": [
@@ -1202,18 +1217,28 @@
    "targets": {
     "spd": 145,
     "break_effect": 180
-   }
+   },
+   "prefer": [
+    "relics",
+    "ornaments"
+   ]
   },
   "1301": {
    "role": "sustain_break",
    "relics": [
     [
+     "125"
+    ],
+    [
      "111"
+    ],
+    [
+     "119"
     ]
    ],
    "ornaments": [
     "316",
-    "308"
+    "307"
    ],
    "main": {
     "body": [
@@ -1238,6 +1263,10 @@
    "targets": {
     "spd": 134,
     "break_effect": 150
+   },
+   "notes": {
+    "pt": "Deusa Guerreira do Sol e do Trovão 4pç virou a melhor opção (VEL e Dano CRIT para o time). Ladrão 4pç continua bom para gerar energia.",
+    "en": "Warrior Goddess of Sun and Thunder 4pc became the best option (SPD and CRIT DMG for the team). Thief 4pc is still good for energy."
    }
   },
   "1302": {
@@ -1288,12 +1317,19 @@
    "role": "support_break",
    "relics": [
     [
+     "118"
+    ],
+    [
      "111"
+    ],
+    [
+     "119"
     ]
    ],
    "ornaments": [
     "308",
-    "302"
+    "312",
+    "307"
    ],
    "main": {
     "body": [
@@ -1324,8 +1360,8 @@
     "break_effect": 180
    },
    "notes": {
-    "pt": "Efeito de Quebra acima de 120% aumenta o dano extra dela.",
-    "en": "Break Effect above 120% boosts her extra damage."
+    "pt": "Relojoeiro 4pç dá +30% de Efeito de Quebra para o time todo quando ela usa a ultimate. Efeito de Quebra acima de 120% aumenta o dano extra dela; mire em 180%.",
+    "en": "Watchmaker 4pc gives the whole team +30% Break Effect when she uses her Ultimate. Break Effect above 120% boosts her extra damage; aim for 180%."
    }
   },
   "1304": {
@@ -1717,6 +1753,10 @@
    "relics": [
     [
      "119"
+    ],
+    [
+     "111",
+     "118"
     ]
    ],
    "ornaments": [
@@ -1751,7 +1791,10 @@
    "notes": {
     "pt": "Converte Efeito de Quebra em Chance/Dano CRIT pelos traços.",
     "en": "Converts Break Effect into CRIT Rate/DMG through traces."
-   }
+   },
+   "prefer": [
+    "relics"
+   ]
   },
   "1317": {
    "role": "dps_break",
