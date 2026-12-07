@@ -24,12 +24,13 @@ export class GameDataService {
   async getAll(lang = 'pt') {
     const l = LANGS.has(lang) ? lang : 'en';
     this.log.log(`game-data lang=${l}`);
-    const [characters, charactersEn, relicSets, relicSetsEn] = await Promise.all([
+    const [characters, charactersEn, relicSets, relicSetsEn, lightCones] = await Promise.all([
       this.get(l, 'characters'),
       this.get('en', 'characters'),
       this.get(l, 'relic_sets'),
       this.get('en', 'relic_sets'),
+      this.get(l, 'light_cones'),
     ]);
-    return { characters, charactersEn, relicSets, relicSetsEn };
+    return { characters, charactersEn, relicSets, relicSetsEn, lightCones };
   }
 }
