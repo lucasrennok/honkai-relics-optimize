@@ -170,7 +170,9 @@ export function genericRec(c: Character): Recommendation {
 
 const w = (subs: Record<string, number>, k: string) => subs[k] ?? 0;
 
-function inferRole(c: Character, subs: Record<string, number>): string {
+function inferRole(c: Character, subs: Record<string, number>, main: Partial<Record<SlotKey, string[]>>): string {
+  // corpo com Bônus de Cura indica healer, em qualquer Caminho
+  if ((main.body ?? []).includes(HEAL)) return w(subs, BE) >= 0.75 ? 'sustain_break' : 'sustain_heal';
   const crit = w(subs, CR) >= 0.75 || w(subs, CD) >= 0.75;
   switch (c.path) {
     case 'Priest':
@@ -245,7 +247,7 @@ export function getRec(c: Character): { rec: Recommendation; source: RecSource }
   }
   const relics = live?.relics?.length ? live.relics : cur?.relics ?? [];
   const ornaments = live?.ornaments?.length ? live.ornaments : cur?.ornaments ?? [];
-  const role = cur?.role ?? (live || sc ? inferRole(c, subs) : gen.role);
+  const role = cur?.role ?? (live || sc ? inferRole(c, subs, main) : gen.role);
   const curatedTargets = cur?.targets && Object.keys(cur.targets).length ? cur.targets : null;
 
   const rec: Recommendation = {
