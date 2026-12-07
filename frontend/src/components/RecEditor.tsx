@@ -7,7 +7,8 @@ import { MAIN_STATS, statLabel, SUB_STATS, TARGETS, VARIABLE_SLOTS, type SlotKey
 import { SetSelect, useRoleLabel } from './ui';
 
 /** Editor da recomendação de um personagem (salvo no navegador). */
-export default function RecEditor({ initial, onSave, onCancel }: {
+export default function RecEditor({ charId, initial, onSave, onCancel }: {
+  charId: string;
   initial: Recommendation;
   onSave: (r: Recommendation) => void;
   onCancel: () => void;
@@ -20,6 +21,24 @@ export default function RecEditor({ initial, onSave, onCancel }: {
     targetsEstimated: false,
   }));
   const up = (patch: Partial<Recommendation>) => setR({ ...r, ...patch });
+  const [copied, setCopied] = useState(false);
+
+  // gera a entrada pronta para colar em shared/recommendations.json (marcada como conferida no Prydwen)
+  const copyJson = async () => {
+    const clean = {
+      ref: 'prydwen',
+      role: r.role,
+      relics: r.relics.map((o) => o.filter(Boolean)).filter((o) => o.length),
+      ornaments: r.ornaments.filter(Boolean),
+      main: r.main,
+      subs: Object.fromEntries(Object.entries(r.subs).filter(([, v]) => v > 0)),
+      targets: Object.fromEntries(Object.entries(r.targets).filter(([, v]) => v != null)),
+      ...(typeof r.notes === 'string' && r.notes ? { notes: { pt: r.notes, en: r.notes } } : {}),
+    };
+    await navigator.clipboard.writeText(`"${charId}": ${JSON.stringify(clean, null, 1)}`);
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2000);
+  };
 
   const toggleMain = (slot: SlotKey, k: string) => {
     const cur = r.main[slot] ?? [];
@@ -94,7 +113,9 @@ export default function RecEditor({ initial, onSave, onCancel }: {
         <textarea rows={2} value={typeof r.notes === 'string' ? r.notes : ''} onChange={(e) => up({ notes: e.target.value })} />
       </label>
 
+      <p className="muted small">{t('editor.copyHint')}</p>
       <div className="row end">
+        <button className="ghost" onClick={copyJson}>{copied ? t('editor.copied') : t('editor.copyJson')}</button>
         <button className="ghost" onClick={onCancel}>{t('common.cancel')}</button>
         <button onClick={() => onSave({
           ...r,

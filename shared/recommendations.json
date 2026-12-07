@@ -2037,9 +2037,6 @@
    }
   },
   "1503": {
-   "prefer": [
-    "relics"
-   ],
    "relics": [
     [
      "133"
@@ -2057,7 +2054,8 @@
    "notes": {
     "pt": "Ator Onírico 4pç é o ideal se a Pearl usa a ultimate no DPS principal (+16% de Euforia nele). Se não usa, prefira Deusa Guerreira do Sol e do Trovão 4pç. Profeta de Alcance Distante 4pç só se nenhum outro aliado for usar (é melhor na Yao Guang). Águia da Linha do Crepúsculo 4pç é opção de nicho para acelerar os turnos.",
     "en": "Dreamlit Actor 4pc is ideal when Pearl uses her Ultimate on the main DPS (+16% Elation for them). Otherwise, prefer Warrior Goddess 4pc. Use Diviner 4pc only if no other ally will hold it (it is better on Yao Guang). Eagle 4pc is a niche option to speed up her turns."
-   }
+   },
+   "ref": "prydwen"
   },
   "8003": {
    "role": "sustain_shield",
