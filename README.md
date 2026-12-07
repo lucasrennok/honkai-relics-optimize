@@ -5,22 +5,33 @@ Site de fã para **Honkai: Star Rail** que ajuda a montar e avaliar relíquias:
 - **Personagens**: todos os personagens do jogo (dados atualizados automaticamente), com sets de Caverna e Ornamentos recomendados (BiS + alternativas), atributos principais por peça, prioridade de substatus, cone de luz e equipe sugeridos e **metas de end game** (VEL, Chance/Dano CRIT, Efeito de Quebra…). Links para Prydwen, Mobalytics, Fandom, HoYoLAB e Fribbels Optimizer.
 - **Analisar relíquia**: escolha set, peça, atributo principal e substatus para ver o ranking de personagens que mais aproveitam a relíquia e se ela é **Generalista**, **Versátil**, **Específica** ou **Fraca**.
 - **Meus personagens**: importe a vitrine do perfil pela **UID** (Mihomo API) ou cadastre à mão. Compare atributos com as metas e veja a nota de cada relíquia. Tudo fica salvo no **localStorage** do navegador, com backup em JSON.
-- **Builds sempre atualizadas**: vêm do [Fribbels HSR Optimizer](https://github.com/fribbels/hsr-optimizer) (MIT), sincronizadas todo dia pelo GitHub Actions, com pesos ao vivo do [StarRailScore](https://github.com/Mar-7th/StarRailScore). Qualquer recomendação pode ser editada e fica salva no navegador.
+- **Builds sempre atualizadas**: vêm do [Fribbels HSR Optimizer](https://github.com/fribbels/hsr-optimizer) (MIT), sincronizadas todo dia pelo GitHub Actions, com pesos ao vivo do [StarRailScore](https://github.com/Mar-7th/StarRailScore). Builds conferidas manualmente no [Prydwen.gg](https://www.prydwen.gg/star-rail/characters) têm prioridade. Qualquer recomendação pode ser editada e fica salva no navegador.
 - **Português e inglês**: o idioma é escolhido pela região do visitante (IP) e pode ser trocado no botão PT/EN do topo.
 
 ## De onde vêm as builds
 
-O site combina várias fontes, da mais atual para a mais básica; se uma falhar, a próxima assume:
+O site combina várias fontes, da mais confiável para a mais básica; se uma não cobre o personagem, a próxima assume:
 
 1. **Editada pelo usuário** (localStorage).
-2. **Fribbels HSR Optimizer** → `shared/builds.json`: sets, atributos principais, pesos, cone de luz e equipe. O workflow roda `scripts/sync-builds.mjs` todo dia e republica o site. Com o backend Nest configurado, o site busca ao vivo em `/api/builds`.
-3. **StarRailScore** (ao vivo, direto do navegador): pesos e atributos principais para personagens que o Fribbels ainda não cobre.
-4. **Curadas** → `shared/recommendations.json`: sets de suportes antigos, metas de end game e observações em PT/EN.
-5. **Estimativa genérica** pelo Caminho.
+2. **Conferidas no [Prydwen.gg](https://www.prydwen.gg/star-rail/characters)** → entradas de `shared/recommendations.json` com `"ref": "prydwen"`. Têm prioridade sobre o Fribbels em tudo que definirem.
+3. **Uso no endgame: [MocStats](https://github.com/LvlUrArti/MocStats)** (por LvlUrArti, licença MIT) → `shared/mocstats.json`: sets, ornamentos, cone de luz e atributos principais mais usados por quem limpou Memória do Caos, Ficção Pura e Sombra Apocalíptica na fase mais recente, com a % de uso, e as metas de end game pela média desses jogadores. Personagens com menos de 30 jogadores na amostra ficam com a próxima fonte. O workflow roda `scripts/sync-mocstats.mjs` todo dia.
+4. **Fribbels HSR Optimizer** → `shared/builds.json`: sets, atributos principais, pesos, cone de luz e equipe. O workflow roda `scripts/sync-builds.mjs` todo dia. Com o backend Nest configurado, o site busca ao vivo em `/api/builds`.
+5. **StarRailScore** (ao vivo, direto do navegador): pesos e atributos principais para personagens novos.
+6. **Manuais** → demais entradas de `shared/recommendations.json`: sets de suportes antigos, metas de end game e observações em PT/EN.
+7. **Estimativa genérica** pelo Caminho.
 
-Para atualizar o JSON manualmente:
+### Por que o Prydwen não é automático
+
+Os [termos de uso do Prydwen](https://www.prydwen.gg/terms) proíbem extrair dados do site em massa (scraping/crawling) e ele não tem API pública. Por isso as builds dele entram à mão, personagem por personagem:
+
+1. Abra a build do personagem no Prydwen (o botão "Prydwen" na página do personagem leva direto).
+2. No site, clique em **Editar recomendação**, ajuste sets, atributos e metas, e use **Copiar JSON para o projeto**.
+3. Cole a entrada em `shared/recommendations.json` (ela já vem com `"ref": "prydwen"`) e faça o commit.
+
+### Atualizando manualmente
 
 ```bash
+npm run sync:usage           # uso no endgame (MocStats, Hugging Face)
 npm run sync:builds          # usa a API do GitHub
 node scripts/sync-builds.mjs --local ../hsr-optimizer   # a partir de um clone local
 ```
@@ -77,7 +88,9 @@ O GitHub Pages só hospeda arquivos estáticos, então o **backend Nest não rod
 
 As builds principais se atualizam sozinhas. Para metas de end game, observações ou suportes sem sets no Fribbels, edite `shared/recommendations.json`.
 
-Quando a simulação do Fribbels não reflete o uso real do personagem (ex.: Pearl, que ele simula só como healer), adicione `"prefer": ["relics"]` (ou `"ornaments"`) na entrada curada: esses campos passam a ter prioridade sobre o Fribbels. Cada personagem é indexado pelo ID do jogo (ex.: `1102` = Seele):
+Quando a simulação do Fribbels não reflete o uso real do personagem (ex.: Pearl, que ele simula só como healer), adicione `"prefer": ["relics"]` (ou `"ornaments"`) na entrada curada: esses campos passam a ter prioridade sobre o Fribbels (entradas com `"ref": "prydwen"` já fazem isso em todos os campos).
+
+Cada personagem é indexado pelo ID do jogo (ex.: `1102` = Seele):
 
 ```json
 "1102": {
