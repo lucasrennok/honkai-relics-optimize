@@ -1,4 +1,5 @@
-import { getSettings, load, save } from './storage';
+import type { Lang, Localized } from './i18n';
+import { load, save } from './storage';
 
 export const RES_BASE = 'https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/';
 export const img = (path?: string) => (path ? RES_BASE + path : '');
@@ -24,29 +25,46 @@ export interface RelicSet {
   planar: boolean;
 }
 
+export interface LightCone {
+  id: string;
+  name: string;
+  rarity: number;
+  path: string;
+  icon: string;
+}
+
 export interface GameData {
+  lang: Lang;
   characters: Character[];
   relicSets: RelicSet[];
+  lightCones: LightCone[];
   fetchedAt: number;
   origin: 'github' | 'api';
 }
 
-export const PATHS: Record<string, string> = {
-  Warrior: 'Destruição', Rogue: 'Caça', Mage: 'Erudição', Shaman: 'Harmonia', Warlock: 'Inexistência',
-  Knight: 'Preservação', Priest: 'Abundância', Memory: 'Lembrança', Elation: 'Euforia',
+export const PATHS: Record<string, Localized> = {
+  Warrior: { pt: 'Destruição', en: 'Destruction' },
+  Rogue: { pt: 'Caça', en: 'The Hunt' },
+  Mage: { pt: 'Erudição', en: 'Erudition' },
+  Shaman: { pt: 'Harmonia', en: 'Harmony' },
+  Warlock: { pt: 'Inexistência', en: 'Nihility' },
+  Knight: { pt: 'Preservação', en: 'Preservation' },
+  Priest: { pt: 'Abundância', en: 'Abundance' },
+  Memory: { pt: 'Lembrança', en: 'Remembrance' },
+  Elation: { pt: 'Euforia', en: 'Elation' },
 };
 export const PATH_ICON: Record<string, string> = {
   Warrior: 'Destruction', Rogue: 'Hunt', Mage: 'Erudition', Shaman: 'Harmony', Warlock: 'Nihility',
   Knight: 'Preservation', Priest: 'Abundance', Memory: 'Remembrance', Elation: 'Elation',
 };
-export const ELEMENTS: Record<string, { label: string; color: string }> = {
-  Physical: { label: 'Físico', color: '#d9d9d9' },
-  Fire: { label: 'Fogo', color: '#f84f36' },
-  Ice: { label: 'Gelo', color: '#47c7fd' },
-  Thunder: { label: 'Raio', color: '#b19cff' },
-  Wind: { label: 'Vento', color: '#00e08c' },
-  Quantum: { label: 'Quântico', color: '#7b84ff' },
-  Imaginary: { label: 'Imaginário', color: '#f4d258' },
+export const ELEMENTS: Record<string, { label: Localized; color: string }> = {
+  Physical: { label: { pt: 'Físico', en: 'Physical' }, color: '#d9d9d9' },
+  Fire: { label: { pt: 'Fogo', en: 'Fire' }, color: '#f84f36' },
+  Ice: { label: { pt: 'Gelo', en: 'Ice' }, color: '#47c7fd' },
+  Thunder: { label: { pt: 'Raio', en: 'Lightning' }, color: '#b19cff' },
+  Wind: { label: { pt: 'Vento', en: 'Wind' }, color: '#00e08c' },
+  Quantum: { label: { pt: 'Quântico', en: 'Quantum' }, color: '#7b84ff' },
+  Imaginary: { label: { pt: 'Imaginário', en: 'Imaginary' }, color: '#f4d258' },
 };
 
 const TTL = 1000 * 60 * 60 * 12; // 12h de cache
@@ -59,17 +77,22 @@ async function getJson(url: string): Promise<any> {
   return r.json();
 }
 
-function build(charsLang: RawMap, charsEn: RawMap, setsLang: RawMap, setsEn: RawMap, origin: GameData['origin']): GameData {
-  const characters: Character[] = Object.values(charsEn)
+interface Raw {
+  characters: RawMap; charactersEn: RawMap; relicSets: RawMap; relicSetsEn: RawMap; lightCones?: RawMap;
+}
+
+function build(raw: Raw, lang: Lang, origin: GameData['origin']): GameData {
+  const tb = lang === 'pt' ? 'Desbravador(a)' : 'Trailblazer';
+  const pathName = (p: string) => PATHS[p]?.[lang] ?? p;
+  const characters: Character[] = Object.values(raw.charactersEn)
     .filter((c: any) => !(c.id.startsWith('80') && Number(c.id) % 2 === 0)) // um Desbravador por caminho
     .map((c: any) => {
-      const loc = charsLang[c.id] ?? c;
+      const loc = raw.characters[c.id] ?? c;
       const isTb = String(c.name).includes('{NICKNAME}');
-      const tbName = `Desbravador(a) • ${PATHS[c.path] ?? c.path}`;
       return {
         id: c.id,
-        name: isTb ? tbName : loc.name,
-        nameEn: isTb ? `Trailblazer ${c.path}` : c.name,
+        name: isTb ? `${tb} • ${pathName(c.path)}` : loc.name,
+        nameEn: isTb ? `Trailblazer ${PATHS[c.path]?.en ?? c.path}` : c.name,
         rarity: c.rarity,
         path: c.path,
         element: c.element,
@@ -79,43 +102,42 @@ function build(charsLang: RawMap, charsEn: RawMap, setsLang: RawMap, setsEn: Raw
       };
     })
     .sort((a, b) => {
-      const tb = (c: Character) => (c.id.startsWith('80') ? 1 : 0); // Desbravador por último
-      return tb(a) - tb(b) || Number(b.id) - Number(a.id);
+      const isTb = (c: Character) => (c.id.startsWith('80') ? 1 : 0); // Desbravador por último
+      return isTb(a) - isTb(b) || Number(b.id) - Number(a.id);
     });
 
-  const relicSets: RelicSet[] = Object.values(setsEn).map((s: any) => {
-    const loc = setsLang[s.id] ?? s;
-    return {
-      id: s.id,
-      name: loc.name,
-      nameEn: s.name,
-      desc: loc.desc ?? s.desc ?? [],
-      icon: s.icon,
-      planar: Number(s.id) >= 300,
-    };
+  const relicSets: RelicSet[] = Object.values(raw.relicSetsEn).map((s: any) => {
+    const loc = raw.relicSets[s.id] ?? s;
+    return { id: s.id, name: loc.name, nameEn: s.name, desc: loc.desc ?? s.desc ?? [], icon: s.icon, planar: Number(s.id) >= 300 };
   });
-  return { characters, relicSets, fetchedAt: Date.now(), origin };
+
+  const lightCones: LightCone[] = Object.values(raw.lightCones ?? {}).map((l: any) => ({
+    id: l.id, name: l.name, rarity: l.rarity, path: l.path, icon: l.icon,
+  }));
+  return { lang, characters, relicSets, lightCones, fetchedAt: Date.now(), origin };
 }
 
-async function fromGithub(lang: string): Promise<GameData> {
+async function fromGithub(lang: Lang): Promise<GameData> {
   const base = `${RES_BASE}index_new/`;
-  const [cl, ce, sl, se] = await Promise.all([
+  const [characters, charactersEn, relicSets, relicSetsEn, lightCones] = await Promise.all([
     getJson(`${base}${lang}/characters.json`),
-    lang === 'en' ? Promise.resolve(null) : getJson(`${base}en/characters.json`),
+    lang === 'en' ? null : getJson(`${base}en/characters.json`),
     getJson(`${base}${lang}/relic_sets.json`),
-    lang === 'en' ? Promise.resolve(null) : getJson(`${base}en/relic_sets.json`),
+    lang === 'en' ? null : getJson(`${base}en/relic_sets.json`),
+    getJson(`${base}${lang}/light_cones.json`).catch(() => ({})),
   ]);
-  return build(cl, ce ?? cl, sl, se ?? sl, 'github');
+  return build({
+    characters, charactersEn: charactersEn ?? characters, relicSets, relicSetsEn: relicSetsEn ?? relicSets, lightCones,
+  }, lang, 'github');
 }
 
-async function fromApi(apiUrl: string, lang: string): Promise<GameData> {
+async function fromApi(apiUrl: string, lang: Lang): Promise<GameData> {
   const d = await getJson(`${apiUrl.replace(/\/$/, '')}/api/game-data?lang=${lang}`);
-  return build(d.characters, d.charactersEn, d.relicSets, d.relicSetsEn, 'api');
+  return build(d, lang, 'api');
 }
 
-export async function loadGameData(force = false): Promise<GameData> {
-  const { apiUrl, lang } = getSettings();
-  const key = `gamedata.${lang}`;
+export async function loadGameData(lang: Lang, apiUrl: string, force = false): Promise<GameData> {
+  const key = `gamedata.v2.${lang}`;
   const cached = load<GameData | null>(key, null);
   if (!force && cached && Date.now() - cached.fetchedAt < TTL) return cached;
   try {

@@ -13,7 +13,8 @@ const FLAT_OF: Record<string, string> = { HPDelta: 'HPAddedRatio', AttackDelta: 
 
 /** Peso efetivo de um substatus para o personagem (flat vale ~40% do percentual). */
 export function weight(rec: Recommendation, key: string): number {
-  if (FLAT_OF[key]) return rec.subs[key] ?? (rec.subs[FLAT_OF[key]] ?? 0) * 0.4;
+  // substatus fixo vale ~40% do percentual (ignora pesos fixos explícitos das fontes, que variam de escala)
+  if (FLAT_OF[key]) return (rec.subs[FLAT_OF[key]] ?? 0) * 0.4;
   return rec.subs[key] ?? 0;
 }
 
@@ -76,11 +77,11 @@ export function relicFit(rec: Recommendation, relic: Relic, planar: boolean, has
   return { sub, main, set, total };
 }
 
-export type Verdict = { kind: 'generalista' | 'versatil' | 'especifica' | 'fraca'; label: string; text: string };
+export type VerdictKind = 'generalista' | 'versatil' | 'especifica' | 'fraca';
 
-export function classify(goodCount: number, topName?: string): Verdict {
-  if (goodCount >= 6) return { kind: 'generalista', label: 'Generalista', text: `Serve bem para ${goodCount} personagens.` };
-  if (goodCount >= 2) return { kind: 'versatil', label: 'Versátil', text: `Boa para ${goodCount} personagens.` };
-  if (goodCount === 1) return { kind: 'especifica', label: 'Específica', text: `Feita sob medida para ${topName}.` };
-  return { kind: 'fraca', label: 'Fraca', text: 'Nenhum personagem aproveita bem. Boa candidata a virar EXP.' };
+export function classify(goodCount: number): VerdictKind {
+  if (goodCount >= 6) return 'generalista';
+  if (goodCount >= 2) return 'versatil';
+  if (goodCount === 1) return 'especifica';
+  return 'fraca';
 }
