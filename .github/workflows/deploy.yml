@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  # todo dia às 06:17 UTC: puxa as builds mais novas do Fribbels e republica o site
+  # todo dia às 06:17 UTC: puxa as builds do Fribbels e o uso do endgame do MocStats e republica o site
   schedule:
     - cron: '17 6 * * *'
 
@@ -35,6 +35,11 @@ jobs:
       - name: Atualizar shared/builds.json
         run: node scripts/sync-builds.mjs --local /tmp/fribbels
         # se o Fribbels mudar o formato, o site continua com o builds.json do repositório
+        continue-on-error: true
+
+      # estatísticas de uso do endgame (MocStats, por LvlUrArti, licença MIT): fase mais recente
+      - name: Atualizar shared/mocstats.json
+        run: node scripts/sync-mocstats.mjs
         continue-on-error: true
 
       - run: npm run build:web
