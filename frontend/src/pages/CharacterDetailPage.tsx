@@ -58,7 +58,7 @@ export default function CharacterDetailPage() {
               <span className={`src src-${source}`} title={t(`source.${source}.hint` as Key)}>{t(`source.${source}` as Key)}</span>
             </div>
             <div className="links">
-              {characterLinks(c).map((l) => (
+              {characterLinks(c, rec.prydwenSlug).map((l) => (
                 <a key={l.label} href={l.url} target="_blank" rel="noreferrer" className="link-btn">{l.label} ↗</a>
               ))}
             </div>
@@ -79,7 +79,7 @@ export default function CharacterDetailPage() {
       </div>
 
       {editing && (
-        <RecEditor initial={rec} onCancel={() => setEditing(false)}
+        <RecEditor charId={c.id} initial={rec} onCancel={() => setEditing(false)}
           onSave={(r) => { saveCustomRec(c.id, r); setEditing(false); bump(); }} />
       )}
 
@@ -93,6 +93,7 @@ export default function CharacterDetailPage() {
                 {rec.relics.map((opt, i) => (
                   <button key={i} className={`opt ${i === relicOpt ? 'on' : ''}`} onClick={() => setRelicOpt(i)}>
                     {i === 0 ? t('detail.best') : t('detail.alt', { n: i })} · {opt.length === 1 ? t('detail.4pc') : '2+2'}
+                    {rec.usage?.relics[i] != null && <span className="usage"> · {t('detail.usage', { n: rec.usage.relics[i]! })}</span>}
                   </button>
                 ))}
               </div>
@@ -107,11 +108,18 @@ export default function CharacterDetailPage() {
                 {rec.ornaments.map((_, i) => (
                   <button key={i} className={`opt ${i === ornOpt ? 'on' : ''}`} onClick={() => setOrnOpt(i)}>
                     {i === 0 ? t('detail.best') : t('detail.alt', { n: i })}
+                    {rec.usage?.ornaments[i] != null && <span className="usage"> · {t('detail.usage', { n: rec.usage.ornaments[i]! })}</span>}
                   </button>
                 ))}
               </div>
               {chosenOrn && <SetBadge id={chosenOrn} pieces={2} showDesc />}
             </>
+          )}
+          {rec.usage && (
+            <p className="small muted">
+              📊 {t('detail.usageInfo', { players: rec.usage.players.toLocaleString(lang === 'pt' ? 'pt-BR' : 'en-US'), version: rec.usage.version ?? '?' })}{' '}
+              <a href="https://github.com/LvlUrArti/MocStats" target="_blank" rel="noreferrer">MocStats</a>
+            </p>
           )}
           {notes && <p className="notes">💡 {notes}</p>}
 
@@ -171,7 +179,10 @@ export default function CharacterDetailPage() {
       <section className="panel">
         <h2>{t('detail.targets')}</h2>
         <p className="muted small">
-          {t('detail.targetsInfo')} {rec.targetsEstimated && t('detail.targetsEstimated')}{' '}
+          {rec.targetsFromUsage && rec.usage
+            ? t('detail.targetsUsage', { players: rec.usage.players.toLocaleString(lang === 'pt' ? 'pt-BR' : 'en-US'), version: rec.usage.version ?? '?' })
+            : t('detail.targetsInfo')}{' '}
+          {rec.targetsEstimated && t('detail.targetsEstimated')}{' '}
           {mine ? t('detail.comparing') : t('detail.saveToCompare')}
         </p>
         <TargetsTable rec={rec} mine={mine} />

@@ -51,6 +51,7 @@ export default function App() {
         {t('footer.data')}: <a href="https://github.com/Mar-7th/StarRailRes" target="_blank" rel="noreferrer">StarRailRes</a> ·{' '}
         {t('footer.builds')}: <a href={builds.url} target="_blank" rel="noreferrer">{builds.source}</a> +{' '}
         <a href="https://github.com/Mar-7th/StarRailScore" target="_blank" rel="noreferrer">StarRailScore</a> ·{' '}
+        {t('footer.usage')}: <a href="https://github.com/LvlUrArti/MocStats" target="_blank" rel="noreferrer">MocStats (LvlUrArti)</a> ·{' '}
         {t('footer.uid')}: <a href="https://march7th.xiaohei.moe/en/" target="_blank" rel="noreferrer">Mihomo API</a> ·{' '}
         {t('footer.disclaimer')}
       </footer>
