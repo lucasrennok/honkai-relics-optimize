@@ -1,9 +1,222 @@
 {
  "version": "2026-12",
- "source": "Base inicial curada (guias da comunidade como Prydwen); edite no site para ajustar ao meta atual.",
+ "source": "Builds curadas (fallback e metas de end game). As builds principais vêm do Fribbels HSR Optimizer via scripts/sync-builds.mjs.",
  "characters": {
+  "1001": {
+   "role": "sustain_shield",
+   "relics": [
+    [
+     "103"
+    ],
+    [
+     "106"
+    ]
+   ],
+   "ornaments": [
+    "304",
+    "310"
+   ],
+   "main": {
+    "body": [
+     "DefenceAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "DefenceAddedRatio"
+    ],
+    "sphere": [
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase",
+     "DefenceAddedRatio"
+    ]
+   },
+   "subs": {
+    "DefenceAddedRatio": 1,
+    "SpeedDelta": 1,
+    "StatusResistanceBase": 0.5
+   },
+   "targets": {
+    "defense": 3000,
+    "spd": 134,
+    "effect_res": 30
+   }
+  },
+  "1005": {
+   "role": "dps_dot",
+   "relics": [
+    [
+     "116"
+    ]
+   ],
+   "ornaments": [
+    "311",
+    "322"
+   ],
+   "main": {
+    "body": [
+     "AttackAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "AttackAddedRatio"
+    ],
+    "sphere": [
+     "ThunderAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackAddedRatio": 1,
+    "SpeedDelta": 1,
+    "StatusProbabilityBase": 0.5
+   },
+   "targets": {
+    "spd": 145,
+    "atk": 3500,
+    "effect_hit": 75
+   },
+   "notes": {
+    "pt": "DoT de Raio; Glamoth precisa de VEL >= 135 ou 160.",
+    "en": "Lightning DoT. Glamoth needs SPD >= 135 or 160."
+   }
+  },
+  "1006": {
+   "role": "support_nihility",
+   "relics": [
+    [
+     "108"
+    ],
+    [
+     "114",
+     "108"
+    ]
+   ],
+   "ornaments": [
+    "303",
+    "301"
+   ],
+   "main": {
+    "body": [
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "QuantumAddedRatio",
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "SpeedDelta": 1,
+    "StatusProbabilityBase": 1,
+    "AttackAddedRatio": 0.5,
+    "StatusResistanceBase": 0.25
+   },
+   "targets": {
+    "spd": 134,
+    "effect_hit": 67
+   },
+   "notes": {
+    "pt": "Precisa de Taxa de Acerto de Efeito para aplicar fraquezas/debuffs.",
+    "en": "Needs Effect Hit Rate to land weakness implants and debuffs."
+   }
+  },
+  "1009": {
+   "role": "support_advance",
+   "relics": [
+    [
+     "114"
+    ]
+   ],
+   "ornaments": [
+    "312",
+    "302",
+    "310"
+   ],
+   "main": {
+    "body": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "SpeedDelta": 1,
+    "HPAddedRatio": 0.5,
+    "DefenceAddedRatio": 0.5,
+    "StatusResistanceBase": 0.5
+   },
+   "targets": {
+    "spd": 160
+   },
+   "notes": {
+    "pt": "Quanto mais rápida, mais cedo o time recebe o buff de VEL.",
+    "en": "The faster she is, the sooner the team gets her SPD buff."
+   }
+  },
+  "1101": {
+   "role": "support_advance",
+   "relics": [
+    [
+     "121"
+    ],
+    [
+     "114"
+    ]
+   ],
+   "ornaments": [
+    "310",
+    "308"
+   ],
+   "main": {
+    "body": [
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "CriticalDamageBase": 1,
+    "SpeedDelta": 1,
+    "HPAddedRatio": 0.25,
+    "DefenceAddedRatio": 0.25
+   },
+   "targets": {
+    "crit_dmg": 200,
+    "spd": 134
+   },
+   "notes": {
+    "pt": "Ajuste a VEL de acordo com o DPS (speed tuning).",
+    "en": "Speed-tune to your DPS."
+   }
+  },
   "1102": {
-   "role": "DPS",
+   "role": "dps",
    "relics": [
     [
      "108"
@@ -41,10 +254,379 @@
     "crit_dmg": 150,
     "atk": 3200
    },
-   "notes": "Hunt single-target. Genius 4pc ignora DEF de alvos com fraqueza Quântica."
+   "notes": {
+    "pt": "Hunt single-target. Genius 4pc ignora DEF de alvos com fraqueza Quântica.",
+    "en": "Single-target Hunt DPS. Genius 4pc ignores DEF on Quantum-weak targets."
+   }
+  },
+  "1104": {
+   "role": "sustain_shield",
+   "relics": [
+    [
+     "103"
+    ]
+   ],
+   "ornaments": [
+    "304",
+    "310"
+   ],
+   "main": {
+    "body": [
+     "DefenceAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "DefenceAddedRatio"
+    ],
+    "sphere": [
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase",
+     "DefenceAddedRatio"
+    ]
+   },
+   "subs": {
+    "DefenceAddedRatio": 1,
+    "SpeedDelta": 1,
+    "StatusResistanceBase": 0.5
+   },
+   "targets": {
+    "defense": 3500,
+    "spd": 120,
+    "effect_res": 30
+   }
+  },
+  "1105": {
+   "role": "sustain_heal",
+   "relics": [
+    [
+     "101"
+    ],
+    [
+     "113",
+     "101"
+    ]
+   ],
+   "ornaments": [
+    "302",
+    "310"
+   ],
+   "main": {
+    "body": [
+     "HealRatioBase",
+     "HPAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "SpeedDelta": 1,
+    "HPAddedRatio": 1,
+    "StatusResistanceBase": 0.5
+   },
+   "targets": {
+    "spd": 134,
+    "hp": 4000
+   }
+  },
+  "1106": {
+   "role": "support_nihility",
+   "relics": [
+    [
+     "114"
+    ],
+    [
+     "113",
+     "114"
+    ]
+   ],
+   "ornaments": [
+    "317",
+    "303",
+    "302"
+   ],
+   "main": {
+    "body": [
+     "StatusProbabilityBase"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "SpeedDelta": 1,
+    "StatusProbabilityBase": 0.75,
+    "StatusResistanceBase": 0.5,
+    "HPAddedRatio": 0.25
+   },
+   "targets": {
+    "spd": 134,
+    "effect_hit": 67
+   }
+  },
+  "1107": {
+   "role": "dps_counter",
+   "relics": [
+    [
+     "105"
+    ],
+    [
+     "115"
+    ]
+   ],
+   "ornaments": [
+    "315",
+    "306"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "AttackAddedRatio"
+    ],
+    "sphere": [
+     "PhysicalAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "AttackAddedRatio": 0.75,
+    "SpeedDelta": 0.25
+   },
+   "targets": {
+    "crit_rate": 70,
+    "crit_dmg": 150,
+    "atk": 3000
+   }
+  },
+  "1110": {
+   "role": "sustain_heal",
+   "relics": [
+    [
+     "114"
+    ],
+    [
+     "101",
+     "113"
+    ]
+   ],
+   "ornaments": [
+    "310",
+    "302"
+   ],
+   "main": {
+    "body": [
+     "HealRatioBase",
+     "HPAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "SpeedDelta": 1,
+    "HPAddedRatio": 1,
+    "StatusResistanceBase": 0.5
+   },
+   "targets": {
+    "spd": 134,
+    "hp": 5000
+   }
+  },
+  "1112": {
+   "role": "dps_fua",
+   "relics": [
+    [
+     "115"
+    ],
+    [
+     "107",
+     "102"
+    ]
+   ],
+   "ornaments": [
+    "315",
+    "306"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "AttackAddedRatio"
+    ],
+    "sphere": [
+     "FireAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "AttackAddedRatio": 0.75,
+    "SpeedDelta": 0.75
+   },
+   "targets": {
+    "spd": 134,
+    "crit_rate": 70,
+    "crit_dmg": 160,
+    "atk": 3000
+   }
+  },
+  "1202": {
+   "role": "support_atk",
+   "relics": [
+    [
+     "114",
+     "102"
+    ]
+   ],
+   "ornaments": [
+    "302",
+    "312"
+   ],
+   "main": {
+    "body": [
+     "AttackAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "SpeedDelta": 1,
+    "AttackAddedRatio": 0.75,
+    "HPAddedRatio": 0.25
+   },
+   "targets": {
+    "spd": 145,
+    "atk": 2500
+   }
+  },
+  "1203": {
+   "role": "sustain_heal",
+   "relics": [
+    [
+     "114",
+     "101"
+    ],
+    [
+     "114"
+    ]
+   ],
+   "ornaments": [
+    "310",
+    "302"
+   ],
+   "main": {
+    "body": [
+     "HealRatioBase",
+     "AttackAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase",
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "AttackAddedRatio": 1,
+    "SpeedDelta": 1,
+    "StatusResistanceBase": 0.5
+   },
+   "targets": {
+    "spd": 134,
+    "atk": 3000
+   }
+  },
+  "1204": {
+   "role": "dps_fua",
+   "relics": [
+    [
+     "115"
+    ],
+    [
+     "109",
+     "102"
+    ]
+   ],
+   "ornaments": [
+    "315",
+    "306"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "AttackAddedRatio"
+    ],
+    "sphere": [
+     "ThunderAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "AttackAddedRatio": 0.75,
+    "SpeedDelta": 0.75
+   },
+   "targets": {
+    "spd": 134,
+    "crit_rate": 70,
+    "crit_dmg": 150,
+    "atk": 3000
+   }
   },
   "1205": {
-   "role": "DPS",
+   "role": "dps",
    "relics": [
     [
      "113"
@@ -83,10 +665,177 @@
     "crit_rate": 70,
     "crit_dmg": 150
    },
-   "notes": "Escala com PV máximo. Crit Rate considera o bônus do próprio kit."
+   "notes": {
+    "pt": "Escala com PV máximo. Crit Rate considera o bônus do próprio kit.",
+    "en": "Scales with Max HP. CRIT Rate target already counts his kit bonus."
+   }
+  },
+  "1207": {
+   "role": "support_atk",
+   "relics": [
+    [
+     "114"
+    ],
+    [
+     "102",
+     "114"
+    ]
+   ],
+   "ornaments": [
+    "312",
+    "302"
+   ],
+   "main": {
+    "body": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "SpeedDelta": 1,
+    "HPAddedRatio": 0.5,
+    "DefenceAddedRatio": 0.5,
+    "StatusResistanceBase": 0.5
+   },
+   "targets": {
+    "spd": 134
+   },
+   "notes": {
+    "pt": "Ajuste a VEL para agir logo antes do DPS.",
+    "en": "Tune her SPD to act right before your DPS."
+   }
+  },
+  "1208": {
+   "role": "sustain_mitigation",
+   "relics": [
+    [
+     "113",
+     "114"
+    ],
+    [
+     "114"
+    ]
+   ],
+   "ornaments": [
+    "310",
+    "302"
+   ],
+   "main": {
+    "body": [
+     "HPAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "HPAddedRatio"
+    ],
+    "sphere": [
+     "HPAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase",
+     "HPAddedRatio"
+    ]
+   },
+   "subs": {
+    "HPAddedRatio": 1,
+    "SpeedDelta": 1,
+    "StatusResistanceBase": 0.5
+   },
+   "targets": {
+    "hp": 7500,
+    "spd": 134,
+    "effect_res": 30
+   }
+  },
+  "1210": {
+   "role": "support_nihility",
+   "relics": [
+    [
+     "116"
+    ]
+   ],
+   "ornaments": [
+    "322",
+    "311"
+   ],
+   "main": {
+    "body": [
+     "StatusProbabilityBase",
+     "AttackAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "FireAddedRatio",
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "SpeedDelta": 1,
+    "StatusProbabilityBase": 1,
+    "AttackAddedRatio": 0.75
+   },
+   "targets": {
+    "spd": 134,
+    "effect_hit": 67
+   }
+  },
+  "1211": {
+   "role": "sustain_heal",
+   "relics": [
+    [
+     "101"
+    ],
+    [
+     "114"
+    ]
+   ],
+   "ornaments": [
+    "310",
+    "302"
+   ],
+   "main": {
+    "body": [
+     "HealRatioBase",
+     "HPAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "SpeedDelta": 1,
+    "HPAddedRatio": 1,
+    "StatusResistanceBase": 0.5
+   },
+   "targets": {
+    "spd": 134,
+    "hp": 5000
+   }
   },
   "1212": {
-   "role": "DPS",
+   "role": "dps",
    "relics": [
     [
      "104"
@@ -124,10 +873,13 @@
     "crit_dmg": 180,
     "atk": 3000
    },
-   "notes": "O kit da Jingliu dá muita Chance de CRIT: priorize Dano CRIT."
+   "notes": {
+    "pt": "O kit da Jingliu dá muita Chance de CRIT: priorize Dano CRIT.",
+    "en": "Jingliu's kit gives lots of CRIT Rate: prioritize CRIT DMG."
+   }
   },
   "1213": {
-   "role": "DPS",
+   "role": "dps",
    "relics": [
     [
      "112"
@@ -169,22 +921,102 @@
     "crit_dmg": 160,
     "atk": 3200
    },
-   "notes": "Consome muitos SP; prefira suportes que geram SP."
+   "notes": {
+    "pt": "Consome muitos SP; prefira suportes que geram SP.",
+    "en": "Very Skill Point hungry; pair with SP-positive supports."
+   }
   },
-  "1006": {
-   "role": "Suporte (Nihility)",
+  "1215": {
+   "role": "support_advance",
    "relics": [
     [
-     "108"
-    ],
-    [
-     "114",
-     "108"
+     "114"
     ]
    ],
    "ornaments": [
-    "303",
-    "301"
+    "312",
+    "310",
+    "302"
+   ],
+   "main": {
+    "body": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "SpeedDelta": 1,
+    "HPAddedRatio": 0.5,
+    "DefenceAddedRatio": 0.5,
+    "StatusResistanceBase": 0.5
+   },
+   "targets": {
+    "spd": 160
+   }
+  },
+  "1217": {
+   "role": "sustain_heal",
+   "relics": [
+    [
+     "114",
+     "101"
+    ],
+    [
+     "101"
+    ]
+   ],
+   "ornaments": [
+    "310",
+    "302"
+   ],
+   "main": {
+    "body": [
+     "HealRatioBase",
+     "HPAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "SpeedDelta": 1,
+    "HPAddedRatio": 1,
+    "StatusResistanceBase": 0.5
+   },
+   "targets": {
+    "spd": 134,
+    "hp": 4500
+   }
+  },
+  "1218": {
+   "role": "support_nihility",
+   "relics": [
+    [
+     "110"
+    ],
+    [
+     "114"
+    ]
+   ],
+   "ornaments": [
+    "317",
+    "303"
    ],
    "main": {
     "body": [
@@ -194,7 +1026,7 @@
      "SpeedDelta"
     ],
     "sphere": [
-     "QuantumAddedRatio",
+     "FireAddedRatio",
      "AttackAddedRatio"
     ],
     "rope": [
@@ -202,77 +1034,81 @@
     ]
    },
    "subs": {
-    "SpeedDelta": 1,
     "StatusProbabilityBase": 1,
-    "AttackAddedRatio": 0.5,
-    "StatusResistanceBase": 0.25
+    "SpeedDelta": 1,
+    "AttackAddedRatio": 0.5
    },
    "targets": {
     "spd": 134,
-    "effect_hit": 67
+    "effect_hit": 140
    },
-   "notes": "Precisa de Taxa de Acerto de Efeito para aplicar fraquezas/debuffs."
+   "notes": {
+    "pt": "Acerto de Efeito acima de 80% vira ATQ pelos traços.",
+    "en": "Effect Hit Rate above 80% turns into ATK through his traces."
+   }
   },
-  "1005": {
-   "role": "DPS (DoT)",
+  "1220": {
+   "role": "dps_fua",
    "relics": [
     [
-     "116"
+     "120"
     ]
    ],
    "ornaments": [
-    "311",
-    "322"
+    "315",
+    "314"
    ],
    "main": {
     "body": [
-     "AttackAddedRatio"
+     "CriticalChanceBase",
+     "CriticalDamageBase"
     ],
     "feet": [
-     "SpeedDelta",
-     "AttackAddedRatio"
+     "AttackAddedRatio",
+     "SpeedDelta"
     ],
     "sphere": [
-     "ThunderAddedRatio"
+     "WindAddedRatio"
     ],
     "rope": [
      "AttackAddedRatio"
     ]
    },
    "subs": {
-    "AttackAddedRatio": 1,
-    "SpeedDelta": 1,
-    "StatusProbabilityBase": 0.5
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "AttackAddedRatio": 0.75,
+    "SpeedDelta": 0.5
    },
    "targets": {
-    "spd": 145,
-    "atk": 3500,
-    "effect_hit": 75
-   },
-   "notes": "DoT de Raio; Glamoth precisa de VEL >= 135 ou 160."
+    "spd": 134,
+    "crit_rate": 70,
+    "crit_dmg": 150,
+    "atk": 3000
+   }
   },
-  "1307": {
-   "role": "DPS (DoT)",
+  "1221": {
+   "role": "dps_counter",
    "relics": [
     [
-     "116"
+     "120"
     ]
    ],
    "ornaments": [
-    "322",
-    "303"
+    "315",
+    "314"
    ],
    "main": {
     "body": [
-     "StatusProbabilityBase",
-     "AttackAddedRatio"
+     "CriticalChanceBase",
+     "CriticalDamageBase"
     ],
     "feet": [
-     "SpeedDelta",
-     "AttackAddedRatio"
+     "AttackAddedRatio",
+     "SpeedDelta"
     ],
     "sphere": [
-     "WindAddedRatio"
+     "PhysicalAddedRatio"
     ],
     "rope": [
      "AttackAddedRatio",
@@ -280,19 +1116,176 @@
     ]
    },
    "subs": {
-    "AttackAddedRatio": 1,
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "AttackAddedRatio": 0.75,
+    "SpeedDelta": 0.3
+   },
+   "targets": {
+    "crit_rate": 70,
+    "crit_dmg": 150,
+    "atk": 3200
+   }
+  },
+  "1222": {
+   "role": "sustain_break",
+   "relics": [
+    [
+     "111"
+    ],
+    [
+     "119"
+    ]
+   ],
+   "ornaments": [
+    "316",
+    "308"
+   ],
+   "main": {
+    "body": [
+     "HealRatioBase",
+     "AttackAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "BreakDamageAddedRatioBase"
+    ]
+   },
+   "subs": {
+    "BreakDamageAddedRatioBase": 1,
     "SpeedDelta": 1,
-    "StatusProbabilityBase": 1
+    "AttackAddedRatio": 0.5
    },
    "targets": {
     "spd": 134,
-    "effect_hit": 120,
+    "break_effect": 150
+   }
+  },
+  "1225": {
+   "role": "support_break",
+   "relics": [
+    [
+     "111"
+    ]
+   ],
+   "ornaments": [
+    "307",
+    "308"
+   ],
+   "main": {
+    "body": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "BreakDamageAddedRatioBase",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "BreakDamageAddedRatioBase": 1,
+    "SpeedDelta": 1,
+    "HPAddedRatio": 0.25
+   },
+   "targets": {
+    "spd": 145,
+    "break_effect": 180
+   }
+  },
+  "1301": {
+   "role": "sustain_break",
+   "relics": [
+    [
+     "111"
+    ]
+   ],
+   "ornaments": [
+    "316",
+    "308"
+   ],
+   "main": {
+    "body": [
+     "HealRatioBase",
+     "HPAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio"
+    ],
+    "rope": [
+     "BreakDamageAddedRatioBase"
+    ]
+   },
+   "subs": {
+    "BreakDamageAddedRatioBase": 1,
+    "SpeedDelta": 1,
+    "HPAddedRatio": 0.25
+   },
+   "targets": {
+    "spd": 134,
+    "break_effect": 150
+   }
+  },
+  "1302": {
+   "role": "dps_aoe",
+   "relics": [
+    [
+     "105"
+    ]
+   ],
+   "ornaments": [
+    "306",
+    "309"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "PhysicalAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase",
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "AttackAddedRatio": 0.75,
+    "SpeedDelta": 0.5
+   },
+   "targets": {
+    "crit_rate": 70,
+    "crit_dmg": 150,
     "atk": 3000
    },
-   "notes": "Converte Taxa de Acerto de Efeito em bônus de dano até 120%."
+   "notes": {
+    "pt": "Ultimate de 180 de energia: ERR na corda ajuda muito.",
+    "en": "180-energy ultimate: an ERR rope helps a lot."
+   }
   },
   "1303": {
-   "role": "Suporte (Break)",
+   "role": "support_break",
    "relics": [
     [
      "111"
@@ -330,130 +1323,13 @@
     "spd": 145,
     "break_effect": 180
    },
-   "notes": "Efeito de Quebra acima de 120% aumenta o dano extra dela."
-  },
-  "1306": {
-   "role": "Suporte (Harmony)",
-   "relics": [
-    [
-     "114"
-    ]
-   ],
-   "ornaments": [
-    "310",
-    "312"
-   ],
-   "main": {
-    "body": [
-     "CriticalDamageBase"
-    ],
-    "feet": [
-     "SpeedDelta"
-    ],
-    "sphere": [
-     "HPAddedRatio"
-    ],
-    "rope": [
-     "SPRatioBase"
-    ]
-   },
-   "subs": {
-    "CriticalDamageBase": 1,
-    "SpeedDelta": 1,
-    "HPAddedRatio": 0.25,
-    "DefenceAddedRatio": 0.25
-   },
-   "targets": {
-    "spd": 161,
-    "crit_dmg": 200
-   },
-   "notes": "O buff de Dano CRIT dela escala com o próprio Dano CRIT. Ajuste a VEL ao time."
-  },
-  "1308": {
-   "role": "DPS",
-   "relics": [
-    [
-     "117"
-    ]
-   ],
-   "ornaments": [
-    "314",
-    "309"
-   ],
-   "main": {
-    "body": [
-     "CriticalChanceBase",
-     "CriticalDamageBase"
-    ],
-    "feet": [
-     "AttackAddedRatio",
-     "SpeedDelta"
-    ],
-    "sphere": [
-     "ThunderAddedRatio"
-    ],
-    "rope": [
-     "AttackAddedRatio"
-    ]
-   },
-   "subs": {
-    "CriticalChanceBase": 1,
-    "CriticalDamageBase": 1,
-    "AttackAddedRatio": 0.75,
-    "SpeedDelta": 0.5
-   },
-   "targets": {
-    "spd": 120,
-    "crit_rate": 70,
-    "crit_dmg": 150,
-    "atk": 3200
-   },
-   "notes": "Melhor com dois Nihility no time."
-  },
-  "1309": {
-   "role": "Suporte (ATK)",
-   "relics": [
-    [
-     "102",
-     "116"
-    ],
-    [
-     "123",
-     "102"
-    ]
-   ],
-   "ornaments": [
-    "302",
-    "317"
-   ],
-   "main": {
-    "body": [
-     "AttackAddedRatio"
-    ],
-    "feet": [
-     "AttackAddedRatio",
-     "SpeedDelta"
-    ],
-    "sphere": [
-     "AttackAddedRatio"
-    ],
-    "rope": [
-     "SPRatioBase"
-    ]
-   },
-   "subs": {
-    "AttackAddedRatio": 1,
-    "SpeedDelta": 0.75,
-    "HPAddedRatio": 0.1
-   },
-   "targets": {
-    "atk": 4000,
-    "spd": 120
-   },
-   "notes": "O buff da Robin escala com ATQ; ERR na corda acelera a ultimate."
+   "notes": {
+    "pt": "Efeito de Quebra acima de 120% aumenta o dano extra dela.",
+    "en": "Break Effect above 120% boosts her extra damage."
+   }
   },
   "1304": {
-   "role": "Sustain (Shield)",
+   "role": "sustain_shield",
    "relics": [
     [
      "103",
@@ -498,10 +1374,224 @@
     "effect_res": 30,
     "crit_rate": 50
    },
-   "notes": "Broken Keel exige RES a Efeito >= 30%."
+   "notes": {
+    "pt": "Broken Keel exige RES a Efeito >= 30%.",
+    "en": "Broken Keel needs Effect RES >= 30%."
+   }
+  },
+  "1305": {
+   "role": "dps_fua",
+   "relics": [
+    [
+     "117"
+    ]
+   ],
+   "ornaments": [
+    "315",
+    "314"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "ImaginaryAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "AttackAddedRatio": 0.75,
+    "SpeedDelta": 0.5
+   },
+   "targets": {
+    "crit_rate": 70,
+    "crit_dmg": 150,
+    "atk": 3000
+   }
+  },
+  "1306": {
+   "role": "support",
+   "relics": [
+    [
+     "114"
+    ]
+   ],
+   "ornaments": [
+    "310",
+    "312"
+   ],
+   "main": {
+    "body": [
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "CriticalDamageBase": 1,
+    "SpeedDelta": 1,
+    "HPAddedRatio": 0.25,
+    "DefenceAddedRatio": 0.25
+   },
+   "targets": {
+    "spd": 161,
+    "crit_dmg": 200
+   },
+   "notes": {
+    "pt": "O buff de Dano CRIT dela escala com o próprio Dano CRIT. Ajuste a VEL ao time.",
+    "en": "Her CRIT DMG buff scales with her own CRIT DMG. Tune SPD to the team."
+   }
+  },
+  "1307": {
+   "role": "dps_dot",
+   "relics": [
+    [
+     "116"
+    ]
+   ],
+   "ornaments": [
+    "322",
+    "303"
+   ],
+   "main": {
+    "body": [
+     "StatusProbabilityBase",
+     "AttackAddedRatio"
+    ],
+    "feet": [
+     "SpeedDelta",
+     "AttackAddedRatio"
+    ],
+    "sphere": [
+     "WindAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio",
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackAddedRatio": 1,
+    "SpeedDelta": 1,
+    "StatusProbabilityBase": 1
+   },
+   "targets": {
+    "spd": 134,
+    "effect_hit": 120,
+    "atk": 3000
+   },
+   "notes": {
+    "pt": "Converte Taxa de Acerto de Efeito em bônus de dano até 120%.",
+    "en": "Converts Effect Hit Rate into DMG bonus up to 120%."
+   }
+  },
+  "1308": {
+   "role": "dps",
+   "relics": [
+    [
+     "117"
+    ]
+   ],
+   "ornaments": [
+    "314",
+    "309"
+   ],
+   "main": {
+    "body": [
+     "CriticalChanceBase",
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "ThunderAddedRatio"
+    ],
+    "rope": [
+     "AttackAddedRatio"
+    ]
+   },
+   "subs": {
+    "CriticalChanceBase": 1,
+    "CriticalDamageBase": 1,
+    "AttackAddedRatio": 0.75,
+    "SpeedDelta": 0.5
+   },
+   "targets": {
+    "spd": 120,
+    "crit_rate": 70,
+    "crit_dmg": 150,
+    "atk": 3200
+   },
+   "notes": {
+    "pt": "Melhor com dois Nihility no time.",
+    "en": "Best with two Nihility teammates."
+   }
+  },
+  "1309": {
+   "role": "support_atk",
+   "relics": [
+    [
+     "102",
+     "116"
+    ],
+    [
+     "123",
+     "102"
+    ]
+   ],
+   "ornaments": [
+    "302",
+    "317"
+   ],
+   "main": {
+    "body": [
+     "AttackAddedRatio"
+    ],
+    "feet": [
+     "AttackAddedRatio",
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "AttackAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "AttackAddedRatio": 1,
+    "SpeedDelta": 0.75,
+    "HPAddedRatio": 0.1
+   },
+   "targets": {
+    "atk": 4000,
+    "spd": 120
+   },
+   "notes": {
+    "pt": "O buff da Robin escala com ATQ; ERR na corda acelera a ultimate.",
+    "en": "Robin's buff scales with ATK; an ERR rope speeds up her ultimate."
+   }
   },
   "1310": {
-   "role": "DPS (Break)",
+   "role": "dps_break",
    "relics": [
     [
      "119"
@@ -536,10 +1626,54 @@
     "break_effect": 360,
     "atk": 3000
    },
-   "notes": "Precisa de VEL alta (150+) e Efeito de Quebra 360%+."
+   "notes": {
+    "pt": "Precisa de VEL alta (150+) e Efeito de Quebra 360%+.",
+    "en": "Needs high SPD (150+) and 360%+ Break Effect."
+   }
+  },
+  "1313": {
+   "role": "support_advance",
+   "relics": [
+    [
+     "121"
+    ]
+   ],
+   "ornaments": [
+    "317",
+    "310"
+   ],
+   "main": {
+    "body": [
+     "CriticalDamageBase"
+    ],
+    "feet": [
+     "SpeedDelta"
+    ],
+    "sphere": [
+     "HPAddedRatio",
+     "DefenceAddedRatio"
+    ],
+    "rope": [
+     "SPRatioBase"
+    ]
+   },
+   "subs": {
+    "CriticalDamageBase": 1,
+    "SpeedDelta": 1,
+    "HPAddedRatio": 0.25,
+    "DefenceAddedRatio": 0.25
+   },
+   "targets": {
+    "crit_dmg": 200,
+    "spd": 134
+   },
+   "notes": {
+    "pt": "Ajuste a VEL de acordo com o DPS (speed tuning).",
+    "en": "Speed-tune to your DPS."
+   }
   },
   "1314": {
-   "role": "DPS",
+   "role": "dps",
    "relics": [
     [
      "108"
@@ -576,11 +1710,10 @@
     "crit_rate": 70,
     "crit_dmg": 180,
     "atk": 3200
-   },
-   "notes": ""
+   }
   },
   "1315": {
-   "role": "DPS (Break)",
+   "role": "dps_break",
    "relics": [
     [
      "119"
@@ -615,539 +1748,13 @@
     "spd": 134,
     "break_effect": 300
    },
-   "notes": "Converte Efeito de Quebra em Chance/Dano CRIT pelos traços."
-  },
-  "1112": {
-   "role": "DPS (FuA)",
-   "relics": [
-    [
-     "115"
-    ],
-    [
-     "107",
-     "102"
-    ]
-   ],
-   "ornaments": [
-    "315",
-    "306"
-   ],
-   "main": {
-    "body": [
-     "CriticalChanceBase",
-     "CriticalDamageBase"
-    ],
-    "feet": [
-     "SpeedDelta",
-     "AttackAddedRatio"
-    ],
-    "sphere": [
-     "FireAddedRatio"
-    ],
-    "rope": [
-     "AttackAddedRatio"
-    ]
-   },
-   "subs": {
-    "CriticalChanceBase": 1,
-    "CriticalDamageBase": 1,
-    "AttackAddedRatio": 0.75,
-    "SpeedDelta": 0.75
-   },
-   "targets": {
-    "spd": 134,
-    "crit_rate": 70,
-    "crit_dmg": 160,
-    "atk": 3000
-   },
-   "notes": ""
-  },
-  "1217": {
-   "role": "Sustain (Cura)",
-   "relics": [
-    [
-     "114",
-     "101"
-    ],
-    [
-     "101"
-    ]
-   ],
-   "ornaments": [
-    "310",
-    "302"
-   ],
-   "main": {
-    "body": [
-     "HealRatioBase",
-     "HPAddedRatio"
-    ],
-    "feet": [
-     "SpeedDelta"
-    ],
-    "sphere": [
-     "HPAddedRatio"
-    ],
-    "rope": [
-     "SPRatioBase"
-    ]
-   },
-   "subs": {
-    "SpeedDelta": 1,
-    "HPAddedRatio": 1,
-    "StatusResistanceBase": 0.5
-   },
-   "targets": {
-    "spd": 134,
-    "hp": 4500
-   },
-   "notes": ""
-  },
-  "1208": {
-   "role": "Sustain (Mitigação)",
-   "relics": [
-    [
-     "113",
-     "114"
-    ],
-    [
-     "114"
-    ]
-   ],
-   "ornaments": [
-    "310",
-    "302"
-   ],
-   "main": {
-    "body": [
-     "HPAddedRatio"
-    ],
-    "feet": [
-     "SpeedDelta",
-     "HPAddedRatio"
-    ],
-    "sphere": [
-     "HPAddedRatio"
-    ],
-    "rope": [
-     "SPRatioBase",
-     "HPAddedRatio"
-    ]
-   },
-   "subs": {
-    "HPAddedRatio": 1,
-    "SpeedDelta": 1,
-    "StatusResistanceBase": 0.5
-   },
-   "targets": {
-    "hp": 7500,
-    "spd": 134,
-    "effect_res": 30
-   },
-   "notes": ""
-  },
-  "1203": {
-   "role": "Sustain (Cura)",
-   "relics": [
-    [
-     "114",
-     "101"
-    ],
-    [
-     "114"
-    ]
-   ],
-   "ornaments": [
-    "310",
-    "302"
-   ],
-   "main": {
-    "body": [
-     "HealRatioBase",
-     "AttackAddedRatio"
-    ],
-    "feet": [
-     "SpeedDelta"
-    ],
-    "sphere": [
-     "AttackAddedRatio"
-    ],
-    "rope": [
-     "SPRatioBase",
-     "AttackAddedRatio"
-    ]
-   },
-   "subs": {
-    "AttackAddedRatio": 1,
-    "SpeedDelta": 1,
-    "StatusResistanceBase": 0.5
-   },
-   "targets": {
-    "spd": 134,
-    "atk": 3000
-   },
-   "notes": ""
-  },
-  "1101": {
-   "role": "Suporte (Avanço)",
-   "relics": [
-    [
-     "121"
-    ],
-    [
-     "114"
-    ]
-   ],
-   "ornaments": [
-    "310",
-    "308"
-   ],
-   "main": {
-    "body": [
-     "CriticalDamageBase"
-    ],
-    "feet": [
-     "SpeedDelta"
-    ],
-    "sphere": [
-     "HPAddedRatio",
-     "DefenceAddedRatio"
-    ],
-    "rope": [
-     "SPRatioBase"
-    ]
-   },
-   "subs": {
-    "CriticalDamageBase": 1,
-    "SpeedDelta": 1,
-    "HPAddedRatio": 0.25,
-    "DefenceAddedRatio": 0.25
-   },
-   "targets": {
-    "crit_dmg": 200,
-    "spd": 134
-   },
-   "notes": "Ajuste a VEL de acordo com o DPS (speed tuning)."
-  },
-  "1313": {
-   "role": "Suporte (Avanço)",
-   "relics": [
-    [
-     "121"
-    ]
-   ],
-   "ornaments": [
-    "317",
-    "310"
-   ],
-   "main": {
-    "body": [
-     "CriticalDamageBase"
-    ],
-    "feet": [
-     "SpeedDelta"
-    ],
-    "sphere": [
-     "HPAddedRatio",
-     "DefenceAddedRatio"
-    ],
-    "rope": [
-     "SPRatioBase"
-    ]
-   },
-   "subs": {
-    "CriticalDamageBase": 1,
-    "SpeedDelta": 1,
-    "HPAddedRatio": 0.25,
-    "DefenceAddedRatio": 0.25
-   },
-   "targets": {
-    "crit_dmg": 200,
-    "spd": 134
-   },
-   "notes": "Ajuste a VEL de acordo com o DPS (speed tuning)."
-  },
-  "1220": {
-   "role": "DPS (FuA)",
-   "relics": [
-    [
-     "120"
-    ]
-   ],
-   "ornaments": [
-    "315",
-    "314"
-   ],
-   "main": {
-    "body": [
-     "CriticalChanceBase",
-     "CriticalDamageBase"
-    ],
-    "feet": [
-     "AttackAddedRatio",
-     "SpeedDelta"
-    ],
-    "sphere": [
-     "WindAddedRatio"
-    ],
-    "rope": [
-     "AttackAddedRatio"
-    ]
-   },
-   "subs": {
-    "CriticalChanceBase": 1,
-    "CriticalDamageBase": 1,
-    "AttackAddedRatio": 0.75,
-    "SpeedDelta": 0.5
-   },
-   "targets": {
-    "spd": 134,
-    "crit_rate": 70,
-    "crit_dmg": 150,
-    "atk": 3000
-   },
-   "notes": ""
-  },
-  "1221": {
-   "role": "DPS (Contra-ataque)",
-   "relics": [
-    [
-     "120"
-    ]
-   ],
-   "ornaments": [
-    "315",
-    "314"
-   ],
-   "main": {
-    "body": [
-     "CriticalChanceBase",
-     "CriticalDamageBase"
-    ],
-    "feet": [
-     "AttackAddedRatio",
-     "SpeedDelta"
-    ],
-    "sphere": [
-     "PhysicalAddedRatio"
-    ],
-    "rope": [
-     "AttackAddedRatio",
-     "SPRatioBase"
-    ]
-   },
-   "subs": {
-    "CriticalChanceBase": 1,
-    "CriticalDamageBase": 1,
-    "AttackAddedRatio": 0.75,
-    "SpeedDelta": 0.3
-   },
-   "targets": {
-    "crit_rate": 70,
-    "crit_dmg": 150,
-    "atk": 3200
-   },
-   "notes": ""
-  },
-  "1222": {
-   "role": "Sustain (Break)",
-   "relics": [
-    [
-     "111"
-    ],
-    [
-     "119"
-    ]
-   ],
-   "ornaments": [
-    "316",
-    "308"
-   ],
-   "main": {
-    "body": [
-     "HealRatioBase",
-     "AttackAddedRatio"
-    ],
-    "feet": [
-     "SpeedDelta"
-    ],
-    "sphere": [
-     "AttackAddedRatio"
-    ],
-    "rope": [
-     "BreakDamageAddedRatioBase"
-    ]
-   },
-   "subs": {
-    "BreakDamageAddedRatioBase": 1,
-    "SpeedDelta": 1,
-    "AttackAddedRatio": 0.5
-   },
-   "targets": {
-    "spd": 134,
-    "break_effect": 150
-   },
-   "notes": ""
-  },
-  "1225": {
-   "role": "Suporte (Break)",
-   "relics": [
-    [
-     "111"
-    ]
-   ],
-   "ornaments": [
-    "307",
-    "308"
-   ],
-   "main": {
-    "body": [
-     "HPAddedRatio",
-     "DefenceAddedRatio"
-    ],
-    "feet": [
-     "SpeedDelta"
-    ],
-    "sphere": [
-     "HPAddedRatio",
-     "DefenceAddedRatio"
-    ],
-    "rope": [
-     "BreakDamageAddedRatioBase",
-     "SPRatioBase"
-    ]
-   },
-   "subs": {
-    "BreakDamageAddedRatioBase": 1,
-    "SpeedDelta": 1,
-    "HPAddedRatio": 0.25
-   },
-   "targets": {
-    "spd": 145,
-    "break_effect": 180
-   },
-   "notes": ""
-  },
-  "1301": {
-   "role": "Sustain (Break)",
-   "relics": [
-    [
-     "111"
-    ]
-   ],
-   "ornaments": [
-    "316",
-    "308"
-   ],
-   "main": {
-    "body": [
-     "HealRatioBase",
-     "HPAddedRatio"
-    ],
-    "feet": [
-     "SpeedDelta"
-    ],
-    "sphere": [
-     "HPAddedRatio"
-    ],
-    "rope": [
-     "BreakDamageAddedRatioBase"
-    ]
-   },
-   "subs": {
-    "BreakDamageAddedRatioBase": 1,
-    "SpeedDelta": 1,
-    "HPAddedRatio": 0.25
-   },
-   "targets": {
-    "spd": 134,
-    "break_effect": 150
-   },
-   "notes": ""
-  },
-  "1302": {
-   "role": "DPS (AoE)",
-   "relics": [
-    [
-     "105"
-    ]
-   ],
-   "ornaments": [
-    "306",
-    "309"
-   ],
-   "main": {
-    "body": [
-     "CriticalChanceBase",
-     "CriticalDamageBase"
-    ],
-    "feet": [
-     "AttackAddedRatio",
-     "SpeedDelta"
-    ],
-    "sphere": [
-     "PhysicalAddedRatio"
-    ],
-    "rope": [
-     "SPRatioBase",
-     "AttackAddedRatio"
-    ]
-   },
-   "subs": {
-    "CriticalChanceBase": 1,
-    "CriticalDamageBase": 1,
-    "AttackAddedRatio": 0.75,
-    "SpeedDelta": 0.5
-   },
-   "targets": {
-    "crit_rate": 70,
-    "crit_dmg": 150,
-    "atk": 3000
-   },
-   "notes": "Ultimate de 180 de energia: ERR na corda ajuda muito."
-  },
-  "1305": {
-   "role": "DPS (FuA)",
-   "relics": [
-    [
-     "117"
-    ]
-   ],
-   "ornaments": [
-    "315",
-    "314"
-   ],
-   "main": {
-    "body": [
-     "CriticalChanceBase",
-     "CriticalDamageBase"
-    ],
-    "feet": [
-     "AttackAddedRatio",
-     "SpeedDelta"
-    ],
-    "sphere": [
-     "ImaginaryAddedRatio"
-    ],
-    "rope": [
-     "AttackAddedRatio"
-    ]
-   },
-   "subs": {
-    "CriticalChanceBase": 1,
-    "CriticalDamageBase": 1,
-    "AttackAddedRatio": 0.75,
-    "SpeedDelta": 0.5
-   },
-   "targets": {
-    "crit_rate": 70,
-    "crit_dmg": 150,
-    "atk": 3000
-   },
-   "notes": ""
+   "notes": {
+    "pt": "Converte Efeito de Quebra em Chance/Dano CRIT pelos traços.",
+    "en": "Converts Break Effect into CRIT Rate/DMG through traces."
+   }
   },
   "1317": {
-   "role": "DPS (Break)",
+   "role": "dps_break",
    "relics": [
     [
      "119"
@@ -1181,11 +1788,10 @@
    "targets": {
     "spd": 145,
     "break_effect": 240
-   },
-   "notes": ""
+   }
   },
   "1401": {
-   "role": "DPS (AoE)",
+   "role": "dps_aoe",
    "relics": [
     [
      "122"
@@ -1222,11 +1828,10 @@
     "crit_rate": 70,
     "crit_dmg": 150,
     "atk": 3000
-   },
-   "notes": ""
+   }
   },
   "1402": {
-   "role": "DPS (Memosprite)",
+   "role": "dps_memo",
    "relics": [
     [
      "123"
@@ -1262,10 +1867,13 @@
     "crit_rate": 70,
     "crit_dmg": 150
    },
-   "notes": "O memosprite herda VEL; VEL alta é valiosa."
+   "notes": {
+    "pt": "O memosprite herda VEL; VEL alta é valiosa.",
+    "en": "The memosprite inherits SPD, so high SPD is valuable."
+   }
   },
   "1405": {
-   "role": "DPS (AoE)",
+   "role": "dps_aoe",
    "relics": [
     [
      "122"
@@ -1301,11 +1909,10 @@
     "spd": 134,
     "crit_rate": 70,
     "crit_dmg": 150
-   },
-   "notes": ""
+   }
   },
   "1407": {
-   "role": "DPS (Memosprite)",
+   "role": "dps_memo",
    "relics": [
     [
      "124"
@@ -1341,10 +1948,13 @@
     "crit_rate": 70,
     "crit_dmg": 150
    },
-   "notes": "Poet reduz VEL: evite subs de VEL e prefira VEL < 95."
+   "notes": {
+    "pt": "Poet reduz VEL: evite subs de VEL e prefira VEL < 95.",
+    "en": "Poet lowers SPD: avoid SPD subs and stay under 95 SPD."
+   }
   },
   "1409": {
-   "role": "Sustain (Cura)",
+   "role": "sustain_heal",
    "relics": [
     [
      "125"
@@ -1378,50 +1988,19 @@
     "spd": 200,
     "hp": 6000
    },
-   "notes": "Os traços dela ganham força com VEL acima de 200."
+   "notes": {
+    "pt": "Os traços dela ganham força com VEL acima de 200.",
+    "en": "Her traces get stronger above 200 SPD."
+   }
   },
-  "1202": {
-   "role": "Suporte (ATK)",
-   "relics": [
-    [
-     "114",
-     "102"
-    ]
-   ],
-   "ornaments": [
-    "302",
-    "312"
-   ],
-   "main": {
-    "body": [
-     "AttackAddedRatio"
-    ],
-    "feet": [
-     "SpeedDelta"
-    ],
-    "sphere": [
-     "AttackAddedRatio"
-    ],
-    "rope": [
-     "SPRatioBase"
-    ]
-   },
-   "subs": {
-    "SpeedDelta": 1,
-    "AttackAddedRatio": 0.75,
-    "HPAddedRatio": 0.25
-   },
-   "targets": {
-    "spd": 145,
-    "atk": 2500
-   },
-   "notes": ""
-  },
-  "1104": {
-   "role": "Sustain (Shield)",
+  "8003": {
+   "role": "sustain_shield",
    "relics": [
     [
      "103"
+    ],
+    [
+     "106"
     ]
    ],
    "ornaments": [
@@ -1451,100 +2030,12 @@
    },
    "targets": {
     "defense": 3500,
-    "spd": 120,
-    "effect_res": 30
-   },
-   "notes": ""
-  },
-  "1107": {
-   "role": "DPS (Contra-ataque)",
-   "relics": [
-    [
-     "105"
-    ],
-    [
-     "115"
-    ]
-   ],
-   "ornaments": [
-    "315",
-    "306"
-   ],
-   "main": {
-    "body": [
-     "CriticalChanceBase",
-     "CriticalDamageBase"
-    ],
-    "feet": [
-     "AttackAddedRatio"
-    ],
-    "sphere": [
-     "PhysicalAddedRatio"
-    ],
-    "rope": [
-     "AttackAddedRatio"
-    ]
-   },
-   "subs": {
-    "CriticalChanceBase": 1,
-    "CriticalDamageBase": 1,
-    "AttackAddedRatio": 0.75,
-    "SpeedDelta": 0.25
-   },
-   "targets": {
-    "crit_rate": 70,
-    "crit_dmg": 150,
-    "atk": 3000
-   },
-   "notes": ""
-  },
-  "1204": {
-   "role": "DPS (FuA)",
-   "relics": [
-    [
-     "115"
-    ],
-    [
-     "109",
-     "102"
-    ]
-   ],
-   "ornaments": [
-    "315",
-    "306"
-   ],
-   "main": {
-    "body": [
-     "CriticalChanceBase",
-     "CriticalDamageBase"
-    ],
-    "feet": [
-     "SpeedDelta",
-     "AttackAddedRatio"
-    ],
-    "sphere": [
-     "ThunderAddedRatio"
-    ],
-    "rope": [
-     "AttackAddedRatio"
-    ]
-   },
-   "subs": {
-    "CriticalChanceBase": 1,
-    "CriticalDamageBase": 1,
-    "AttackAddedRatio": 0.75,
-    "SpeedDelta": 0.75
-   },
-   "targets": {
     "spd": 134,
-    "crit_rate": 70,
-    "crit_dmg": 150,
-    "atk": 3000
-   },
-   "notes": ""
+    "effect_res": 30
+   }
   },
   "8005": {
-   "role": "Suporte (Break)",
+   "role": "support_break",
    "relics": [
     [
      "111"
@@ -1579,7 +2070,10 @@
     "spd": 145,
     "break_effect": 240
    },
-   "notes": "Super Break: Efeito de Quebra é tudo."
+   "notes": {
+    "pt": "Super Break: Efeito de Quebra é tudo.",
+    "en": "Super Break: Break Effect is everything."
+   }
   }
  }
 }
