@@ -102,3 +102,23 @@ export function fmtStat(k: string, v: number) {
   if (!d) return String(v);
   return d.percent ? `${v.toFixed(1)}%` : k === 'SpeedDelta' ? v.toFixed(1) : Math.round(v).toString();
 }
+
+/** Relíquia 5★ +15: 5 melhorias no total, cada substatus vai de 1 a 6 rolagens. */
+export const UPGRADES = 5;
+
+/** Rolagens mínimas para chegar no valor (cada rolagem vale no máximo subMax). */
+export function rollsOf(key: string, value: number) {
+  const max = STATS[key]?.subMax;
+  if (!max || value <= 0) return 1;
+  return Math.max(1, Math.ceil(value / max - 1e-6));
+}
+
+/** Melhorias gastas (rolagens além da primeira de cada substatus). */
+export const rollsUsed = (subs: { key: string; value: number }[]) =>
+  subs.reduce((acc, s) => acc + rollsOf(s.key, s.value) - 1, 0);
+
+/** Valor máximo de um substatus com `upgrades` melhorias disponíveis. */
+export function maxSubValue(key: string, upgrades: number) {
+  const max = STATS[key]?.subMax ?? 0;
+  return Math.round(max * (1 + Math.min(UPGRADES, upgrades)) * 100) / 100;
+}

@@ -221,3 +221,24 @@ a.char-card:hover { border-color: var(--gold); transform: translateY(-2px); }
 .extras { display: grid; gap: 4px; margin-top: 8px; }
 .lc { display: flex; gap: 10px; align-items: center; }
 .lc img { width: 56px; height: 56px; }
+
+/* seletor de set com imagens */
+.set-picker { position: relative; }
+.set-picker-btn { width: 100%; display: flex; align-items: center; gap: 8px; background: var(--bg2); color: var(--text); border: 1px solid var(--line); font-weight: 400; text-align: left; padding: 4px 10px; min-height: 40px; }
+.set-picker-btn img { width: 30px; height: 30px; }
+.set-picker-btn span:not(.caret) { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.set-picker-btn .caret { color: var(--muted); }
+.set-pop { position: absolute; z-index: 20; top: calc(100% + 6px); left: 0; width: min(560px, 90vw); background: var(--bg2); border: 1px solid var(--gold2); border-radius: 12px; padding: 10px; box-shadow: 0 12px 40px #000a; }
+.set-pop input { width: 100%; margin-bottom: 8px; }
+.set-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 6px; max-height: 340px; overflow-y: auto; }
+.set-cell { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 4px; background: rgba(255, 255, 255, 0.03); border: 1px solid transparent; color: var(--text); font-weight: 400; font-size: 0.72rem; line-height: 1.15; text-align: center; }
+.set-cell img { width: 52px; height: 52px; }
+.set-cell:hover { border-color: var(--line); background: rgba(255, 255, 255, 0.07); }
+.set-cell.on { border-color: var(--gold); background: rgba(230, 194, 122, 0.12); }
+.upgrades { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+.pips { display: inline-flex; gap: 4px; }
+.pips i { width: 14px; height: 6px; border-radius: 3px; background: rgba(255, 255, 255, 0.12); }
+.pips i.on { background: var(--gold); }
+.badge-new, .badge-updated { font-size: 0.68rem; padding: 1px 7px; border-radius: 999px; }
+.badge-new { background: rgba(95, 211, 154, 0.18); color: var(--good); }
+.badge-updated { background: rgba(255, 255, 255, 0.08); color: var(--muted); }
