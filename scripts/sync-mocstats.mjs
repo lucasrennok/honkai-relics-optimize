@@ -26,6 +26,7 @@ const RES = 'https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/index_
 const MIN_PLAYERS = 30; // abaixo disso a amostra é pequena demais para confiar
 const MIN_USAGE = 5; // % mínima para uma opção de set/ornamento/cone aparecer
 const MIN_MAIN_USAGE = 10; // % mínima para um atributo principal aparecer
+const MIN_CHARS = 20; // menos que isso indica dados quebrados: mantém o arquivo anterior
 
 const args = process.argv.slice(2);
 const arg = (name) => {
@@ -213,6 +214,16 @@ async function main() {
     },
     characters,
   };
+  const total = Object.keys(characters).length;
+  if (total < MIN_CHARS) {
+    throw new Error(`Só ${total} personagens na fase ${version} (mínimo ${MIN_CHARS}): mantendo o ${OUT} anterior`);
+  }
+  // só reescreve quando os dados mudam, para o workflow não commitar todo dia só por causa da data
+  const prev = await readFile(OUT, 'utf8').then(JSON.parse).catch(() => null);
+  if (prev?.version === out.version && JSON.stringify(prev?.characters) === JSON.stringify(characters)) {
+    console.log(`Sem mudanças (fase ${version}, ${total} personagens)`);
+    return;
+  }
   await writeFile(OUT, JSON.stringify(out, null, 1) + '\n');
   console.log(`OK: ${Object.keys(characters).length} personagens (fase ${version}) → ${OUT}`);
   if (skipped.length) console.log(`Amostra pequena (< ${MIN_PLAYERS} jogadores), fica com o Fribbels: ${skipped.join(', ')}`);
