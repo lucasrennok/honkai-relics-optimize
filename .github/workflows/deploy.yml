@@ -39,7 +39,21 @@ jobs:
 
       # estatísticas de uso do endgame (MocStats, por LvlUrArti, licença MIT): fase mais recente
       - name: Atualizar shared/mocstats.json
+        id: moc
         run: node scripts/sync-mocstats.mjs
+        # se falhar, o site usa o mocstats.json guardado no repositório (última versão boa)
+        continue-on-error: true
+      # guarda a versão nova no repositório para ela sobreviver a uma falha futura do Hugging Face
+      - name: Guardar shared/mocstats.json no repositório
+        if: steps.moc.outcome == 'success' && github.ref == 'refs/heads/main'
+        run: |
+          git diff --quiet -- shared/mocstats.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add shared/mocstats.json
+          git commit -m "chore: atualiza o uso no endgame (MocStats)"
+          git push origin HEAD:main
+        # se a main andou nesse meio tempo, o push falha e a próxima execução tenta de novo
         continue-on-error: true
 
       - run: npm run build:web
