@@ -28,12 +28,12 @@ export function remove(key: string) {
 
 export interface Settings {
   apiUrl: string; // URL do backend Nest (opcional)
-  lang: 'pt' | 'en';
+  lang: 'auto' | 'pt' | 'en'; // 'auto' = detecta pela região (IP)
 }
 
 export const defaultSettings: Settings = {
   apiUrl: (import.meta.env.VITE_API_URL as string | undefined) ?? '',
-  lang: 'pt',
+  lang: 'auto',
 };
 
 export const getSettings = () => ({ ...defaultSettings, ...load<Partial<Settings>>('settings', {}) });
