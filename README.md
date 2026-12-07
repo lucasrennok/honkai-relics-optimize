@@ -2,10 +2,32 @@
 
 Site de fã para **Honkai: Star Rail** que ajuda a montar e avaliar relíquias:
 
-- **Personagens**: todos os personagens do jogo (dados atualizados automaticamente), com sets de Caverna e Ornamentos recomendados (BiS + alternativas), atributos principais por peça, prioridade de substatus e **metas de end game** (VEL, Chance/Dano CRIT, Efeito de Quebra…). Links para Prydwen, Mobalytics, Fandom, HoYoLAB e Fribbels Optimizer.
+- **Personagens**: todos os personagens do jogo (dados atualizados automaticamente), com sets de Caverna e Ornamentos recomendados (BiS + alternativas), atributos principais por peça, prioridade de substatus, cone de luz e equipe sugeridos e **metas de end game** (VEL, Chance/Dano CRIT, Efeito de Quebra…). Links para Prydwen, Mobalytics, Fandom, HoYoLAB e Fribbels Optimizer.
 - **Analisar relíquia**: escolha set, peça, atributo principal e substatus para ver o ranking de personagens que mais aproveitam a relíquia e se ela é **Generalista**, **Versátil**, **Específica** ou **Fraca**.
 - **Meus personagens**: importe a vitrine do perfil pela **UID** (Mihomo API) ou cadastre à mão. Compare atributos com as metas e veja a nota de cada relíquia. Tudo fica salvo no **localStorage** do navegador, com backup em JSON.
-- **Recomendações editáveis**: personagens sem build curada recebem uma estimativa pelo Caminho; qualquer recomendação pode ser editada e fica salva no navegador.
+- **Builds sempre atualizadas**: vêm do [Fribbels HSR Optimizer](https://github.com/fribbels/hsr-optimizer) (MIT), sincronizadas todo dia pelo GitHub Actions, com pesos ao vivo do [StarRailScore](https://github.com/Mar-7th/StarRailScore). Qualquer recomendação pode ser editada e fica salva no navegador.
+- **Português e inglês**: o idioma é escolhido pela região do visitante (IP) e pode ser trocado no botão PT/EN do topo.
+
+## De onde vêm as builds
+
+O site combina várias fontes, da mais atual para a mais básica; se uma falhar, a próxima assume:
+
+1. **Editada pelo usuário** (localStorage).
+2. **Fribbels HSR Optimizer** → `shared/builds.json`: sets, atributos principais, pesos, cone de luz e equipe. O workflow roda `scripts/sync-builds.mjs` todo dia e republica o site. Com o backend Nest configurado, o site busca ao vivo em `/api/builds`.
+3. **StarRailScore** (ao vivo, direto do navegador): pesos e atributos principais para personagens que o Fribbels ainda não cobre.
+4. **Curadas** → `shared/recommendations.json`: sets de suportes antigos, metas de end game e observações em PT/EN.
+5. **Estimativa genérica** pelo Caminho.
+
+Para atualizar o JSON manualmente:
+
+```bash
+npm run sync:builds          # usa a API do GitHub
+node scripts/sync-builds.mjs --local ../hsr-optimizer   # a partir de um clone local
+```
+
+## Idioma
+
+`frontend/src/lib/i18n.ts` tem todas as traduções. Visitantes de países lusófonos (`PT_COUNTRIES`, detectado pelo IP via geojs.io) veem o site em português; os demais, em inglês. A escolha manual no botão PT/EN fica salva no navegador.
 
 ## Estrutura
 
@@ -34,12 +56,13 @@ Para o front usar o backend, abra **Configurações** no site e coloque `http://
 | `GET /api/health` | status |
 | `GET /api/game-data?lang=pt` | personagens e sets (StarRailRes), cache de 6h |
 | `GET /api/profile/:uid` | vitrine do jogador via Mihomo, cache de 5 min |
+| `GET /api/builds` | builds do Fribbels, ressincronizadas a cada 12h (`BUILDS_SYNC=off` desliga) |
 | `GET /api/recommendations[/:charId]` | builds curadas de `shared/recommendations.json` |
 
 ## Publicando no GitHub Pages
 
 1. Suba o repositório para o GitHub (branch `main`).
-2. A cada push na `main`, o workflow gera `frontend/dist` e publica na branch `gh-pages`.
+2. A cada push na `main` (e todo dia, para puxar builds novas), o workflow gera `frontend/dist` e publica na branch `gh-pages`.
 3. Depois do primeiro deploy, em **Settings → Pages**, escolha **Deploy from a branch → `gh-pages` / `(root)`**.
 
 O GitHub Pages só hospeda arquivos estáticos, então o **backend Nest não roda lá**. O site funciona sem ele: os dados do jogo vêm direto do GitHub (StarRailRes) e a UID é consultada direto na Mihomo API. Se o navegador bloquear a UID por CORS, hospede o backend (Render, Railway, Fly.io…) e defina a variável de repositório `API_URL` (Settings → Variables) ou configure a URL na página de Configurações.
@@ -50,18 +73,19 @@ O GitHub Pages só hospeda arquivos estáticos, então o **backend Nest não rod
 - **Nota final** = substatus × acerto do atributo principal × acerto do set.
 - Notas: **S** ≥ 80 · **A** ≥ 65 · **B** ≥ 50 · **C** ≥ 35 · **D** abaixo.
 
-## Atualizando as builds
+## Builds curadas
 
-Edite `shared/recommendations.json`. Cada personagem é indexado pelo ID do jogo (ex.: `1102` = Seele):
+As builds principais se atualizam sozinhas. Para metas de end game, observações ou suportes sem sets no Fribbels, edite `shared/recommendations.json`. Cada personagem é indexado pelo ID do jogo (ex.: `1102` = Seele):
 
 ```json
 "1102": {
-  "role": "DPS",
+  "role": "dps",
   "relics": [["108"]],            // [id] = 4 peças, [id, id] = 2+2
   "ornaments": ["309", "314"],
   "main": { "body": ["CriticalChanceBase"], "feet": ["AttackAddedRatio", "SpeedDelta"], "sphere": ["QuantumAddedRatio"], "rope": ["AttackAddedRatio"] },
   "subs": { "CriticalChanceBase": 1, "CriticalDamageBase": 1, "AttackAddedRatio": 0.75, "SpeedDelta": 0.5 },
-  "targets": { "spd": 134, "crit_rate": 70, "crit_dmg": 150 }
+  "targets": { "spd": 134, "crit_rate": 70, "crit_dmg": 150 },
+  "notes": { "pt": "Observação em português", "en": "Note in English" }
 }
 ```
 
