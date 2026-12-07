@@ -1,0 +1,12 @@
+{
+  "name": "honkairelics",
+  "private": true,
+  "workspaces": ["frontend", "backend"],
+  "scripts": {
+    "dev:web": "npm run dev -w frontend",
+    "dev:api": "npm run start:dev -w backend",
+    "build:web": "npm run build -w frontend",
+    "build:api": "npm run build -w backend",
+    "build": "npm run build:web && npm run build:api"
+  }
+}
