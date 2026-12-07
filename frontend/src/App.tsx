@@ -1,5 +1,6 @@
 import { NavLink, Route, Routes } from 'react-router-dom';
 import { useData } from './DataContext';
+import { useI18n } from './I18nContext';
 import CharactersPage from './pages/CharactersPage';
 import CharacterDetailPage from './pages/CharacterDetailPage';
 import RelicAnalyzerPage from './pages/RelicAnalyzerPage';
@@ -8,7 +9,8 @@ import MyCharacterEditPage from './pages/MyCharacterEditPage';
 import SettingsPage from './pages/SettingsPage';
 
 export default function App() {
-  const { data, error, loading, reload } = useData();
+  const { data, error, loading, reload, builds } = useData();
+  const { t, lang, setChoice } = useI18n();
   return (
     <div className="app">
       <header className="topbar">
@@ -16,18 +18,22 @@ export default function App() {
           <span className="brand-mark">✦</span> Honkai <b>Relics</b>
         </NavLink>
         <nav>
-          <NavLink to="/" end>Personagens</NavLink>
-          <NavLink to="/analisar">Analisar relíquia</NavLink>
-          <NavLink to="/meus">Meus personagens</NavLink>
-          <NavLink to="/config">Configurações</NavLink>
+          <NavLink to="/" end>{t('nav.characters')}</NavLink>
+          <NavLink to="/analisar">{t('nav.analyzer')}</NavLink>
+          <NavLink to="/meus">{t('nav.mine')}</NavLink>
+          <NavLink to="/config">{t('nav.settings')}</NavLink>
         </nav>
+        <div className="lang-switch" role="group" aria-label="Idioma / Language">
+          <button className={lang === 'pt' ? 'on' : ''} onClick={() => setChoice('pt')} title="Português">PT</button>
+          <button className={lang === 'en' ? 'on' : ''} onClick={() => setChoice('en')} title="English">EN</button>
+        </div>
       </header>
       <main className="content">
-        {loading && !data && <div className="panel center">Carregando dados do jogo…</div>}
+        {loading && !data && <div className="panel center">{t('app.loading')}</div>}
         {error && !data && (
           <div className="panel error">
-            <p>Não foi possível carregar os dados do jogo: {error}</p>
-            <button onClick={() => reload(true)}>Tentar de novo</button>
+            <p>{t('app.loadError', { error })}</p>
+            <button onClick={() => reload(true)}>{t('app.retry')}</button>
           </div>
         )}
         {data && (
@@ -42,9 +48,11 @@ export default function App() {
         )}
       </main>
       <footer className="footer">
-        Dados do jogo: <a href="https://github.com/Mar-7th/StarRailRes" target="_blank" rel="noreferrer">StarRailRes</a> ·
-        Importação por UID: <a href="https://march7th.xiaohei.moe/en/" target="_blank" rel="noreferrer">Mihomo API</a> ·
-        Projeto de fã, sem afiliação com a HoYoverse. Seus dados ficam só no seu navegador.
+        {t('footer.data')}: <a href="https://github.com/Mar-7th/StarRailRes" target="_blank" rel="noreferrer">StarRailRes</a> ·{' '}
+        {t('footer.builds')}: <a href={builds.url} target="_blank" rel="noreferrer">{builds.source}</a> +{' '}
+        <a href="https://github.com/Mar-7th/StarRailScore" target="_blank" rel="noreferrer">StarRailScore</a> ·{' '}
+        {t('footer.uid')}: <a href="https://march7th.xiaohei.moe/en/" target="_blank" rel="noreferrer">Mihomo API</a> ·{' '}
+        {t('footer.disclaimer')}
       </footer>
     </div>
   );

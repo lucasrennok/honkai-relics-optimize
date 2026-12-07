@@ -1,56 +1,57 @@
+import type { Lang, Localized } from './i18n';
+
 // Definições de atributos de relíquias (Honkai: Star Rail).
 // Valores de substatus 5★ vêm de relic_sub_affixes.json (StarRailRes): base + step * step_num = rolagem máxima.
 
 export type SlotKey = 'head' | 'hands' | 'body' | 'feet' | 'sphere' | 'rope';
 
-export const SLOTS: { key: SlotKey; label: string; planar: boolean }[] = [
-  { key: 'head', label: 'Cabeça', planar: false },
-  { key: 'hands', label: 'Mãos', planar: false },
-  { key: 'body', label: 'Corpo', planar: false },
-  { key: 'feet', label: 'Pés', planar: false },
-  { key: 'sphere', label: 'Esfera Planar', planar: true },
-  { key: 'rope', label: 'Corda de Ligação', planar: true },
+export const SLOTS: { key: SlotKey; planar: boolean }[] = [
+  { key: 'head', planar: false },
+  { key: 'hands', planar: false },
+  { key: 'body', planar: false },
+  { key: 'feet', planar: false },
+  { key: 'sphere', planar: true },
+  { key: 'rope', planar: true },
 ];
 
 export const VARIABLE_SLOTS: SlotKey[] = ['body', 'feet', 'sphere', 'rope'];
 
 export interface StatDef {
   key: string;
-  label: string;
-  short: string;
+  label: Localized;
   percent: boolean;
   /** rolagem máxima de substatus 5★ (na unidade exibida: % já multiplicado por 100) */
   subMax?: number;
   subMin?: number;
 }
 
-const s = (key: string, label: string, short: string, percent: boolean, subMin?: number, subMax?: number): StatDef => ({
-  key, label, short, percent, subMin, subMax,
+const s = (key: string, pt: string, en: string, percent: boolean, subMin?: number, subMax?: number): StatDef => ({
+  key, label: { pt, en }, percent, subMin, subMax,
 });
 
 export const STATS: Record<string, StatDef> = Object.fromEntries(
   [
-    s('HPDelta', 'PV', 'PV', false, 33.87, 42.34),
-    s('AttackDelta', 'ATQ', 'ATQ', false, 16.94, 21.17),
+    s('HPDelta', 'PV', 'HP', false, 33.87, 42.34),
+    s('AttackDelta', 'ATQ', 'ATK', false, 16.94, 21.17),
     s('DefenceDelta', 'DEF', 'DEF', false, 16.94, 21.17),
-    s('HPAddedRatio', 'PV%', 'PV%', true, 3.456, 4.32),
-    s('AttackAddedRatio', 'ATQ%', 'ATQ%', true, 3.456, 4.32),
+    s('HPAddedRatio', 'PV%', 'HP%', true, 3.456, 4.32),
+    s('AttackAddedRatio', 'ATQ%', 'ATK%', true, 3.456, 4.32),
     s('DefenceAddedRatio', 'DEF%', 'DEF%', true, 4.32, 5.4),
-    s('SpeedDelta', 'VEL', 'VEL', false, 2, 2.6),
-    s('CriticalChanceBase', 'Chance de CRIT', 'TC', true, 2.592, 3.24),
-    s('CriticalDamageBase', 'Dano CRIT', 'DC', true, 5.184, 6.48),
-    s('StatusProbabilityBase', 'Acerto de Efeito', 'AE', true, 3.456, 4.32),
-    s('StatusResistanceBase', 'RES a Efeito', 'RES', true, 3.456, 4.32),
-    s('BreakDamageAddedRatioBase', 'Efeito de Quebra', 'EQ', true, 5.184, 6.48),
-    s('HealRatioBase', 'Bônus de Cura', 'Cura', true),
-    s('SPRatioBase', 'Regen. de Energia', 'ERR', true),
-    s('PhysicalAddedRatio', 'Dano Físico', 'Físico', true),
-    s('FireAddedRatio', 'Dano de Fogo', 'Fogo', true),
-    s('IceAddedRatio', 'Dano de Gelo', 'Gelo', true),
-    s('ThunderAddedRatio', 'Dano de Raio', 'Raio', true),
-    s('WindAddedRatio', 'Dano de Vento', 'Vento', true),
-    s('QuantumAddedRatio', 'Dano Quântico', 'Quântico', true),
-    s('ImaginaryAddedRatio', 'Dano Imaginário', 'Imaginário', true),
+    s('SpeedDelta', 'VEL', 'SPD', false, 2, 2.6),
+    s('CriticalChanceBase', 'Chance de CRIT', 'CRIT Rate', true, 2.592, 3.24),
+    s('CriticalDamageBase', 'Dano CRIT', 'CRIT DMG', true, 5.184, 6.48),
+    s('StatusProbabilityBase', 'Acerto de Efeito', 'Effect Hit Rate', true, 3.456, 4.32),
+    s('StatusResistanceBase', 'RES a Efeito', 'Effect RES', true, 3.456, 4.32),
+    s('BreakDamageAddedRatioBase', 'Efeito de Quebra', 'Break Effect', true, 5.184, 6.48),
+    s('HealRatioBase', 'Bônus de Cura', 'Outgoing Healing', true),
+    s('SPRatioBase', 'Regen. de Energia', 'Energy Regen', true),
+    s('PhysicalAddedRatio', 'Dano Físico', 'Physical DMG', true),
+    s('FireAddedRatio', 'Dano de Fogo', 'Fire DMG', true),
+    s('IceAddedRatio', 'Dano de Gelo', 'Ice DMG', true),
+    s('ThunderAddedRatio', 'Dano de Raio', 'Lightning DMG', true),
+    s('WindAddedRatio', 'Dano de Vento', 'Wind DMG', true),
+    s('QuantumAddedRatio', 'Dano Quântico', 'Quantum DMG', true),
+    s('ImaginaryAddedRatio', 'Dano Imaginário', 'Imaginary DMG', true),
   ].map((d) => [d.key, d]),
 );
 
@@ -79,21 +80,22 @@ export type TargetKey =
   | 'hp' | 'atk' | 'defense' | 'spd' | 'crit_rate' | 'crit_dmg'
   | 'break_effect' | 'effect_hit' | 'effect_res' | 'err' | 'heal';
 
-export const TARGETS: { key: TargetKey; label: string; percent: boolean }[] = [
-  { key: 'hp', label: 'PV', percent: false },
-  { key: 'atk', label: 'ATQ', percent: false },
-  { key: 'defense', label: 'DEF', percent: false },
-  { key: 'spd', label: 'VEL', percent: false },
-  { key: 'crit_rate', label: 'Chance de CRIT', percent: true },
-  { key: 'crit_dmg', label: 'Dano CRIT', percent: true },
-  { key: 'break_effect', label: 'Efeito de Quebra', percent: true },
-  { key: 'effect_hit', label: 'Acerto de Efeito', percent: true },
-  { key: 'effect_res', label: 'RES a Efeito', percent: true },
-  { key: 'err', label: 'Regen. de Energia', percent: true },
-  { key: 'heal', label: 'Bônus de Cura', percent: true },
+/** cada meta usa o rótulo do atributo equivalente */
+export const TARGETS: { key: TargetKey; stat: string; percent: boolean }[] = [
+  { key: 'hp', stat: 'HPDelta', percent: false },
+  { key: 'atk', stat: 'AttackDelta', percent: false },
+  { key: 'defense', stat: 'DefenceDelta', percent: false },
+  { key: 'spd', stat: 'SpeedDelta', percent: false },
+  { key: 'crit_rate', stat: 'CriticalChanceBase', percent: true },
+  { key: 'crit_dmg', stat: 'CriticalDamageBase', percent: true },
+  { key: 'break_effect', stat: 'BreakDamageAddedRatioBase', percent: true },
+  { key: 'effect_hit', stat: 'StatusProbabilityBase', percent: true },
+  { key: 'effect_res', stat: 'StatusResistanceBase', percent: true },
+  { key: 'err', stat: 'SPRatioBase', percent: true },
+  { key: 'heal', stat: 'HealRatioBase', percent: true },
 ];
 
-export const statLabel = (k: string) => STATS[k]?.label ?? k;
+export const statLabel = (k: string, lang: Lang = 'pt') => STATS[k]?.label[lang] ?? k;
 
 export function fmtStat(k: string, v: number) {
   const d = STATS[k];

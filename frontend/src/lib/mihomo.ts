@@ -10,6 +10,12 @@ const FIELD_TO_TARGET: Record<string, TargetKey> = {
   break_dmg: 'break_effect', effect_hit: 'effect_hit', effect_res: 'effect_res', sp_rate: 'err', heal_rate: 'heal',
 };
 
+export class UidError extends Error {
+  constructor(public code: 'invalid' | 'failed', public detail = '') {
+    super(code);
+  }
+}
+
 export interface ImportResult {
   player: { nickname: string; level: number; uid: string };
   characters: SavedCharacter[];
@@ -31,16 +37,14 @@ async function fetchRaw(uid: string): Promise<any> {
       lastErr = e;
     }
   }
-  throw new Error(
-    `Não foi possível buscar a UID (${String(lastErr)}). Se o erro for de CORS, rode o backend Nest e configure a URL em Configurações.`,
-  );
+  throw new UidError('failed', String(lastErr));
 }
 
 const toDisplay = (key: string, value: number, percent?: boolean) =>
   percent || (STATS[key]?.percent && value < 1.5) ? value * 100 : value;
 
 export async function importByUid(uid: string): Promise<ImportResult> {
-  if (!/^\d{9,10}$/.test(uid)) throw new Error('UID inválida (9 ou 10 dígitos).');
+  if (!/^\d{9,10}$/.test(uid)) throw new UidError('invalid');
   const d = await fetchRaw(uid);
   const chars: SavedCharacter[] = (d.characters ?? []).map((c: any) => {
     const relics: SavedCharacter['relics'] = {};

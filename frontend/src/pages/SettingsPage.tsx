@@ -1,12 +1,15 @@
 import { useState } from 'react';
 import { useData } from '../DataContext';
+import { useI18n } from '../I18nContext';
 import { exportAll, importAll } from '../lib/myChars';
-import { getSettings, remove, setSettings, type Settings } from '../lib/storage';
+import { getSettings, remove, setSettings } from '../lib/storage';
 
 export default function SettingsPage() {
-  const { data, reload, bump } = useData();
-  const [s, setS] = useState<Settings>(getSettings());
+  const { data, reload, bump, builds } = useData();
+  const { t, lang, choice, setChoice } = useI18n();
+  const [apiUrl, setApiUrl] = useState(getSettings().apiUrl);
   const [msg, setMsg] = useState<string | null>(null);
+  const fmtDate = (d: string | number) => new Date(d).toLocaleString(lang === 'pt' ? 'pt-BR' : 'en-US');
 
   const download = () => {
     const blob = new Blob([exportAll()], { type: 'application/json' });
@@ -21,62 +24,65 @@ export default function SettingsPage() {
     if (!f) return;
     try {
       importAll(await f.text());
-      setS(getSettings());
+      setApiUrl(getSettings().apiUrl);
       bump();
-      setMsg('Backup restaurado.');
+      setMsg(t('set.restored'));
     } catch (e) {
-      setMsg(String((e as Error).message));
+      setMsg((e as Error).message === 'badBackup' ? t('set.badBackup') : String(e));
     }
   };
 
   return (
     <>
-      <section className="hero"><h1>Configurações</h1></section>
+      <section className="hero"><h1>{t('set.title')}</h1></section>
       <div className="two-col">
         <section className="panel">
-          <h2>Fonte de dados</h2>
-          <label>Idioma dos nomes
-            <select value={s.lang} onChange={(e) => setS({ ...s, lang: e.target.value as Settings['lang'] })}>
-              <option value="pt">Português</option>
-              <option value="en">English</option>
-            </select>
+          <h2>{t('set.language')}</h2>
+          <select value={choice} onChange={(e) => setChoice(e.target.value as typeof choice)}>
+            <option value="auto">{t('set.auto')}</option>
+            <option value="pt">Português</option>
+            <option value="en">English</option>
+          </select>
+
+          <h2 style={{ marginTop: 24 }}>{t('set.dataSource')}</h2>
+          <label>{t('set.apiUrl')}
+            <input placeholder="http://localhost:3000" value={apiUrl} onChange={(e) => setApiUrl(e.target.value.trim())} />
           </label>
-          <label>URL do backend Nest (opcional)
-            <input placeholder="http://localhost:3000" value={s.apiUrl} onChange={(e) => setS({ ...s, apiUrl: e.target.value.trim() })} />
-          </label>
-          <p className="muted small">
-            O site funciona sozinho no GitHub Pages. O backend só é necessário se a importação por UID for bloqueada pelo navegador (CORS)
-            ou se o GitHub raw estiver fora do ar.
-          </p>
+          <p className="muted small">{t('set.apiInfo')}</p>
           <div className="row">
-            <button onClick={() => { setSettings(s); reload(true); setMsg('Configurações salvas.'); }}>Salvar</button>
-            <button className="ghost" onClick={() => { remove(`gamedata.${s.lang}`); reload(true); }}>Atualizar dados do jogo</button>
+            <button onClick={() => { setSettings({ ...getSettings(), apiUrl }); reload(true); setMsg(t('set.savedMsg')); }}>{t('set.save')}</button>
+            <button className="ghost" onClick={() => { remove('starRailScore'); reload(true); }}>{t('set.refresh')}</button>
           </div>
           {data && (
             <p className="muted small">
-              {data.characters.length} personagens · {data.relicSets.length} sets · origem: {data.origin} ·
-              atualizado em {new Date(data.fetchedAt).toLocaleString('pt-BR')}
+              {t('set.status', { chars: data.characters.length, sets: data.relicSets.length, date: fmtDate(data.fetchedAt) })}
+              <br />
+              {t('set.buildsStatus', {
+                n: builds.count,
+                source: `${builds.source}${builds.origin === 'api' ? ' (API)' : ''}${builds.hasScores ? ' + StarRailScore' : ''}`,
+                date: fmtDate(builds.date),
+              })}
             </p>
           )}
         </section>
 
         <section className="panel">
-          <h2>Backup</h2>
-          <p className="muted small">Exporte seus personagens e recomendações editadas para levar a outro navegador ou computador.</p>
+          <h2>{t('set.backup')}</h2>
+          <p className="muted small">{t('set.backupInfo')}</p>
           <div className="row">
-            <button onClick={download}>Exportar JSON</button>
+            <button onClick={download}>{t('set.export')}</button>
             <label className="link-btn file-btn">
-              Importar JSON
+              {t('set.import')}
               <input type="file" accept="application/json" onChange={(e) => upload(e.target.files?.[0])} hidden />
             </label>
           </div>
-          <h2>Limpar dados</h2>
+          <h2>{t('set.clear')}</h2>
           <button className="ghost danger" onClick={() => {
-            if (!confirm('Apagar personagens salvos e recomendações editadas deste navegador?')) return;
+            if (!confirm(t('set.clearConfirm'))) return;
             ['myChars', 'customRecs', 'analyzerDraft'].forEach(remove);
             bump();
-            setMsg('Dados locais apagados.');
-          }}>Apagar meus dados locais</button>
+            setMsg(t('set.cleared'));
+          }}>{t('set.clearBtn')}</button>
         </section>
       </div>
       {msg && <div className="panel notice">{msg}</div>}

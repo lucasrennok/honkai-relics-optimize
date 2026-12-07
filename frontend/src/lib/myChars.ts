@@ -36,6 +36,6 @@ export function exportAll(): string {
 
 export function importAll(json: string) {
   const d = JSON.parse(json);
-  if (d.app !== 'honkairelics') throw new Error('Arquivo não é um backup do Honkai Relics');
+  if (d.app !== 'honkairelics') throw new Error('badBackup');
   (['myChars', 'customRecs', 'settings'] as const).forEach((k) => d[k] && save(k, d[k]));
 }

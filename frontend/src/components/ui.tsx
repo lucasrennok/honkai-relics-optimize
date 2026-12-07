@@ -1,9 +1,17 @@
 import { Link } from 'react-router-dom';
 import { useData } from '../DataContext';
+import { useI18n } from '../I18nContext';
 import { ELEMENTS, img, PATH_ICON, PATHS, type Character } from '../lib/gameData';
-import { grade } from '../lib/scoring';
+import type { Key } from '../lib/i18n';
+import { ROLES } from '../lib/recommendations';
+import { grade, type Relic } from '../lib/scoring';
 import { MAIN_STATS, SLOTS, statLabel, STATS, SUB_STATS, type SlotKey } from '../lib/stats';
-import type { Relic } from '../lib/scoring';
+
+/** Nome da função traduzido (ou o texto livre que o usuário digitou). */
+export function useRoleLabel() {
+  const { t } = useI18n();
+  return (role: string) => ((ROLES as readonly string[]).includes(role) ? t(`role.${role}` as Key) : role);
+}
 
 export function CharAvatar({ c, size = 56 }: { c: Character; size?: number }) {
   return (
@@ -26,34 +34,38 @@ export function CharChip({ c, to = true, extra }: { c: Character; to?: boolean; 
 }
 
 export function PathTag({ path }: { path: string }) {
+  const { lang } = useI18n();
   return (
     <span className="tag">
-      <img src={img(`icon/path/${PATH_ICON[path]}Small.png`)} alt="" /> {PATHS[path] ?? path}
+      <img src={img(`icon/path/${PATH_ICON[path]}Small.png`)} alt="" /> {PATHS[path]?.[lang] ?? path}
     </span>
   );
 }
 
 export function ElementTag({ element }: { element: string }) {
+  const { lang } = useI18n();
   const e = ELEMENTS[element];
   return (
     <span className="tag" style={{ color: e?.color }}>
-      <img src={img(`icon/element/${element}.png`)} alt="" /> {e?.label ?? element}
+      <img src={img(`icon/element/${element}.png`)} alt="" /> {e?.label[lang] ?? element}
     </span>
   );
 }
 
 export function SetBadge({ id, pieces, showDesc = false }: { id: string; pieces?: number; showDesc?: boolean }) {
   const { setById } = useData();
+  const { lang } = useI18n();
   const s = setById.get(id);
+  const pc = lang === 'pt' ? 'pç' : 'pc';
   if (!s) return <span className="set-badge">Set {id}</span>;
   return (
     <div className="set-badge" title={s.desc.join('\n')}>
       <img src={img(s.icon)} alt="" />
       <div>
-        <div className="set-name">{pieces ? <b className="pieces">{pieces}pç</b> : null} {s.name}</div>
+        <div className="set-name">{pieces ? <b className="pieces">{pieces}{pc}</b> : null} {s.name}</div>
         {showDesc && (
           <ul className="set-desc">
-            {s.desc.map((d, i) => (pieces === 2 && i > 0 ? null : <li key={i}><b>{i === 0 ? 2 : 4}pç:</b> {d}</li>))}
+            {s.desc.map((d, i) => (pieces === 2 && i > 0 ? null : <li key={i}><b>{i === 0 ? 2 : 4}{pc}:</b> {d}</li>))}
           </ul>
         )}
       </div>
@@ -76,10 +88,11 @@ export function Bar({ value, max = 100, color }: { value: number; max?: number; 
 
 export function SetSelect({ value, onChange, planar }: { value: string; onChange: (v: string) => void; planar?: boolean }) {
   const { data } = useData();
+  const { t } = useI18n();
   const sets = (data?.relicSets ?? []).filter((s) => planar === undefined || s.planar === planar);
   return (
     <select value={value} onChange={(e) => onChange(e.target.value)}>
-      <option value="">— escolha o set —</option>
+      <option value="">{t('common.chooseSet')}</option>
       {sets.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}
     </select>
   );
@@ -91,6 +104,7 @@ export function emptyRelic(slot: SlotKey): Relic {
 
 /** Editor de uma relíquia: set, principal e até 4 substatus com valores. */
 export function RelicEditor({ relic, onChange, lockSlot }: { relic: Relic; onChange: (r: Relic) => void; lockSlot?: boolean }) {
+  const { t, lang } = useI18n();
   const planar = SLOTS.find((s) => s.key === relic.slot)!.planar;
   const subs = [...relic.subs];
   while (subs.length < 4) subs.push({ key: '', value: 0 });
@@ -105,7 +119,7 @@ export function RelicEditor({ relic, onChange, lockSlot }: { relic: Relic; onCha
     <div className="relic-editor">
       <div className="row">
         {!lockSlot && (
-          <label>Peça
+          <label>{t('an.piece')}
             <select
               value={relic.slot}
               onChange={(e) => {
@@ -114,16 +128,16 @@ export function RelicEditor({ relic, onChange, lockSlot }: { relic: Relic; onCha
                 onChange({ ...relic, slot, main: MAIN_STATS[slot][0], setId: nowPlanar === planar ? relic.setId : '' });
               }}
             >
-              {SLOTS.map((s) => <option key={s.key} value={s.key}>{s.label}</option>)}
+              {SLOTS.map((s) => <option key={s.key} value={s.key}>{t(`slot.${s.key}` as Key)}</option>)}
             </select>
           </label>
         )}
-        <label>Set
+        <label>{t('an.set')}
           <SetSelect value={relic.setId} planar={planar} onChange={(setId) => onChange({ ...relic, setId })} />
         </label>
-        <label>Atributo principal
+        <label>{t('an.main')}
           <select value={relic.main} onChange={(e) => onChange({ ...relic, main: e.target.value, subs: relic.subs.filter((s) => s.key !== e.target.value) })}>
-            {MAIN_STATS[relic.slot].map((k) => <option key={k} value={k}>{statLabel(k)}</option>)}
+            {MAIN_STATS[relic.slot].map((k) => <option key={k} value={k}>{statLabel(k, lang)}</option>)}
           </select>
         </label>
       </div>
@@ -131,9 +145,9 @@ export function RelicEditor({ relic, onChange, lockSlot }: { relic: Relic; onCha
         {subs.map((s, i) => (
           <div className="sub-row" key={i}>
             <select value={s.key} onChange={(e) => setSub(i, { key: e.target.value, value: e.target.value ? STATS[e.target.value].subMax ?? 0 : 0 })}>
-              <option value="">— substatus {i + 1} —</option>
+              <option value="">{t('common.substat', { n: i + 1 })}</option>
               {SUB_STATS.filter((k) => k === s.key || !usedKeys.has(k)).map((k) => (
-                <option key={k} value={k}>{statLabel(k)}</option>
+                <option key={k} value={k}>{statLabel(k, lang)}</option>
               ))}
             </select>
             <input

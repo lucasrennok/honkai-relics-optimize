@@ -1,7 +1,10 @@
 import { useState } from 'react';
-import type { Recommendation } from '../lib/recommendations';
-import { MAIN_STATS, statLabel, SUB_STATS, TARGETS, VARIABLE_SLOTS, SLOTS, type SlotKey } from '../lib/stats';
-import { SetSelect } from './ui';
+import { useI18n } from '../I18nContext';
+import type { Key } from '../lib/i18n';
+import { loc } from '../lib/i18n';
+import { ROLES, type Recommendation } from '../lib/recommendations';
+import { MAIN_STATS, statLabel, SUB_STATS, TARGETS, VARIABLE_SLOTS, type SlotKey } from '../lib/stats';
+import { SetSelect, useRoleLabel } from './ui';
 
 /** Editor da recomendação de um personagem (salvo no navegador). */
 export default function RecEditor({ initial, onSave, onCancel }: {
@@ -9,7 +12,13 @@ export default function RecEditor({ initial, onSave, onCancel }: {
   onSave: (r: Recommendation) => void;
   onCancel: () => void;
 }) {
-  const [r, setR] = useState<Recommendation>(structuredClone(initial));
+  const { t, lang } = useI18n();
+  const roleLabel = useRoleLabel();
+  const [r, setR] = useState<Recommendation>(() => ({
+    ...structuredClone(initial),
+    notes: loc(initial.notes, lang),
+    targetsEstimated: false,
+  }));
   const up = (patch: Partial<Recommendation>) => setR({ ...r, ...patch });
 
   const toggleMain = (slot: SlotKey, k: string) => {
@@ -19,48 +28,51 @@ export default function RecEditor({ initial, onSave, onCancel }: {
 
   return (
     <div className="panel rec-editor">
-      <h3>Editar recomendação</h3>
-      <label>Função
-        <input value={r.role} onChange={(e) => up({ role: e.target.value })} />
+      <h3>{t('editor.title')}</h3>
+      <label>{t('editor.role')}
+        <select value={r.role} onChange={(e) => up({ role: e.target.value })}>
+          {!(ROLES as readonly string[]).includes(r.role) && <option value={r.role}>{r.role}</option>}
+          {ROLES.map((k) => <option key={k} value={k}>{roleLabel(k)}</option>)}
+        </select>
       </label>
 
-      <h4>Sets de Caverna (opções em ordem de prioridade)</h4>
+      <h4>{t('editor.cavern')}</h4>
       {r.relics.map((opt, i) => (
         <div className="row" key={i}>
           <SetSelect planar={false} value={opt[0] ?? ''} onChange={(v) => up({ relics: r.relics.map((o, j) => (j === i ? [v, ...o.slice(1)] : o)) })} />
           <SetSelect planar={false} value={opt[1] ?? ''} onChange={(v) => up({ relics: r.relics.map((o, j) => (j === i ? (v ? [o[0], v] : [o[0]]) : o)) })} />
-          <span className="muted small">{opt.length > 1 ? '2+2' : '4 peças'}</span>
-          <button className="ghost" onClick={() => up({ relics: r.relics.filter((_, j) => j !== i) })}>remover</button>
+          <span className="muted small">{opt.length > 1 ? '2+2' : t('detail.4pc')}</span>
+          <button className="ghost" onClick={() => up({ relics: r.relics.filter((_, j) => j !== i) })}>{t('common.remove')}</button>
         </div>
       ))}
-      <button className="ghost" onClick={() => up({ relics: [...r.relics, ['']] })}>+ opção de set</button>
+      <button className="ghost" onClick={() => up({ relics: [...r.relics, ['']] })}>{t('editor.addSet')}</button>
 
-      <h4>Ornamentos Planares</h4>
+      <h4>{t('editor.planar')}</h4>
       {r.ornaments.map((id, i) => (
         <div className="row" key={i}>
           <SetSelect planar value={id} onChange={(v) => up({ ornaments: r.ornaments.map((o, j) => (j === i ? v : o)) })} />
-          <button className="ghost" onClick={() => up({ ornaments: r.ornaments.filter((_, j) => j !== i) })}>remover</button>
+          <button className="ghost" onClick={() => up({ ornaments: r.ornaments.filter((_, j) => j !== i) })}>{t('common.remove')}</button>
         </div>
       ))}
-      <button className="ghost" onClick={() => up({ ornaments: [...r.ornaments, ''] })}>+ ornamento</button>
+      <button className="ghost" onClick={() => up({ ornaments: [...r.ornaments, ''] })}>{t('editor.addPlanar')}</button>
 
-      <h4>Atributos principais aceitos</h4>
+      <h4>{t('editor.mains')}</h4>
       {VARIABLE_SLOTS.map((slot) => (
         <div key={slot} className="main-toggle">
-          <b>{SLOTS.find((s) => s.key === slot)!.label}:</b>
+          <b>{t(`slot.${slot}` as Key)}:</b>
           {MAIN_STATS[slot].map((k) => (
             <label key={k} className="check">
-              <input type="checkbox" checked={(r.main[slot] ?? []).includes(k)} onChange={() => toggleMain(slot, k)} /> {statLabel(k)}
+              <input type="checkbox" checked={(r.main[slot] ?? []).includes(k)} onChange={() => toggleMain(slot, k)} /> {statLabel(k, lang)}
             </label>
           ))}
         </div>
       ))}
 
-      <h4>Peso dos substatus (0 = inútil, 1 = essencial)</h4>
+      <h4>{t('editor.weights')}</h4>
       <div className="weights">
         {SUB_STATS.filter((k) => !['HPDelta', 'AttackDelta', 'DefenceDelta'].includes(k)).map((k) => (
           <label key={k}>
-            <span>{statLabel(k)}</span>
+            <span>{statLabel(k, lang)}</span>
             <input type="range" min={0} max={1} step={0.05} value={r.subs[k] ?? 0}
               onChange={(e) => up({ subs: { ...r.subs, [k]: Number(e.target.value) } })} />
             <span className="w">{(r.subs[k] ?? 0).toFixed(2)}</span>
@@ -68,27 +80,27 @@ export default function RecEditor({ initial, onSave, onCancel }: {
         ))}
       </div>
 
-      <h4>Metas de end game</h4>
+      <h4>{t('editor.targets')}</h4>
       <div className="targets-edit">
-        {TARGETS.map((t) => (
-          <label key={t.key}>{t.label}{t.percent ? ' (%)' : ''}
-            <input type="number" value={r.targets[t.key] ?? ''} placeholder="—"
-              onChange={(e) => up({ targets: { ...r.targets, [t.key]: e.target.value === '' ? undefined : Number(e.target.value) } })} />
+        {TARGETS.map((x) => (
+          <label key={x.key}>{statLabel(x.stat, lang)}{x.percent ? ' (%)' : ''}
+            <input type="number" value={r.targets[x.key] ?? ''} placeholder="—"
+              onChange={(e) => up({ targets: { ...r.targets, [x.key]: e.target.value === '' ? undefined : Number(e.target.value) } })} />
           </label>
         ))}
       </div>
 
-      <label>Observações
-        <textarea rows={2} value={r.notes ?? ''} onChange={(e) => up({ notes: e.target.value })} />
+      <label>{t('editor.notes')}
+        <textarea rows={2} value={typeof r.notes === 'string' ? r.notes : ''} onChange={(e) => up({ notes: e.target.value })} />
       </label>
 
       <div className="row end">
-        <button className="ghost" onClick={onCancel}>Cancelar</button>
+        <button className="ghost" onClick={onCancel}>{t('common.cancel')}</button>
         <button onClick={() => onSave({
           ...r,
           relics: r.relics.map((o) => o.filter(Boolean)).filter((o) => o.length),
           ornaments: r.ornaments.filter(Boolean),
-        })}>Salvar no navegador</button>
+        })}>{t('common.save')}</button>
       </div>
     </div>
   );

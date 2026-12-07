@@ -1,5 +1,7 @@
 import { useMemo, useState } from 'react';
 import { useData } from '../DataContext';
+import { useI18n } from '../I18nContext';
+import type { Key } from '../lib/i18n';
 import { getMyChars } from '../lib/myChars';
 import { getRec } from '../lib/recommendations';
 import { classify, grade, relicFit, type Relic } from '../lib/scoring';
@@ -8,9 +10,11 @@ import { SLOTS } from '../lib/stats';
 import { Bar, CharChip, emptyRelic, GradeBadge, RelicEditor, SetBadge } from '../components/ui';
 
 const GOOD = 55; // nota mínima para considerar "boa para o personagem"
+const isGeneric = (source: string, set: number) => source === 'generic' || set === 0.1;
 
 export default function RelicAnalyzerPage() {
   const { data, setById, rev } = useData();
+  const { t } = useI18n();
   const [relic, setRelicState] = useState<Relic>(() => load('analyzerDraft', emptyRelic('body')));
   const [onlyMine, setOnlyMine] = useState(false);
   const [showAll, setShowAll] = useState(false);
@@ -25,8 +29,8 @@ export default function RelicAnalyzerPage() {
       .filter((c) => !onlyMine || mine[c.id])
       .map((c) => {
         const { rec, source } = getRec(c);
-        if (!withGeneric && source === 'generic') return null;
         const hasRecSets = planar ? rec.ornaments.length > 0 : rec.relics.length > 0;
+        if (!withGeneric && !hasRecSets) return null;
         return { c, source, fit: relicFit(rec, relic, planar, hasRecSets) };
       })
       .filter((x): x is NonNullable<typeof x> => x !== null)
@@ -34,38 +38,38 @@ export default function RelicAnalyzerPage() {
   }, [data, relic, planar, onlyMine, withGeneric, mine, rev]);
 
   const good = ranking.filter((r) => r.fit.total >= GOOD);
-  const verdict = classify(good.length, good[0]?.c.name);
+  const verdict = classify(good.length);
   const recommendedFor = relic.setId
-    ? ranking.filter((r) => r.fit.set > 0 && r.source !== 'generic').map((r) => r.c)
+    ? ranking.filter((r) => r.fit.set > 0 && r.fit.set !== 0.1).map((r) => r.c)
     : [];
   const ready = relic.subs.length > 0;
 
   return (
     <>
       <section className="hero">
-        <h1>Analisar relíquia</h1>
-        <p>Monte uma relíquia com set, atributo principal e substatus para ver em quais personagens ela rende mais — e se é generalista ou específica.</p>
+        <h1>{t('an.title')}</h1>
+        <p>{t('an.subtitle')}</p>
       </section>
 
       <div className="two-col">
         <section className="panel">
-          <h2>Sua relíquia</h2>
+          <h2>{t('an.yourRelic')}</h2>
           <RelicEditor relic={relic} onChange={setRelic} />
-          <p className="muted small">Dica: digite os valores exatamente como aparecem no jogo. A nota considera uma relíquia +15.</p>
+          <p className="muted small">{t('an.tip')}</p>
           {relic.setId && setById.get(relic.setId) && <SetBadge id={relic.setId} showDesc />}
         </section>
 
         <section className="panel">
-          <h2>Veredito</h2>
+          <h2>{t('an.verdict')}</h2>
           {!ready ? (
-            <p className="muted">Adicione pelo menos um substatus.</p>
+            <p className="muted">{t('an.addSub')}</p>
           ) : (
             <>
-              <div className={`verdict v-${verdict.kind}`}>
-                <span className="verdict-label">{verdict.label}</span>
-                <span>{verdict.text}</span>
+              <div className={`verdict v-${verdict}`}>
+                <span className="verdict-label">{t(`verdict.${verdict}` as Key)}</span>
+                <span>{t(`verdict.${verdict}.text` as Key, { n: good.length, name: good[0]?.c.name ?? '' })}</span>
               </div>
-              <p className="small muted">Considerando nota ≥ {GOOD} (substatus × atributo principal × set){withGeneric ? ', incluindo builds genéricas' : ', só personagens com build curada ou editada'}.</p>
+              <p className="small muted">{t('an.threshold', { n: GOOD, extra: withGeneric ? t('an.withGeneric') : t('an.noGeneric') })}</p>
               <div className="dist">
                 {(['S', 'A', 'B', 'C', 'D'] as const).map((g) => {
                   const n = ranking.filter((r) => grade(r.fit.total) === g).length;
@@ -82,7 +86,7 @@ export default function RelicAnalyzerPage() {
           )}
           {recommendedFor.length > 0 && (
             <>
-              <h4>Set recomendado para</h4>
+              <h4>{t('an.recommendedFor')}</h4>
               <div className="chips">{recommendedFor.map((c) => <CharChip key={c.id} c={c} />)}</div>
             </>
           )}
@@ -92,37 +96,37 @@ export default function RelicAnalyzerPage() {
       {ready && (
         <section className="panel">
           <div className="row between">
-            <h2>Melhores personagens para esta relíquia</h2>
+            <h2>{t('an.best')}</h2>
             <div className="row">
               <label className="check">
-                <input type="checkbox" checked={withGeneric} onChange={(e) => setWithGeneric(e.target.checked)} /> Incluir builds genéricas
+                <input type="checkbox" checked={withGeneric} onChange={(e) => setWithGeneric(e.target.checked)} /> {t('an.includeGeneric')}
               </label>
               <label className="check">
-                <input type="checkbox" checked={onlyMine} onChange={(e) => setOnlyMine(e.target.checked)} /> Só meus personagens
+                <input type="checkbox" checked={onlyMine} onChange={(e) => setOnlyMine(e.target.checked)} /> {t('an.onlyMine')}
               </label>
             </div>
           </div>
           <table className="table rank">
             <thead>
-              <tr><th>#</th><th>Personagem</th><th>Nota</th><th>Substatus</th><th>Principal</th><th>Set</th></tr>
+              <tr><th>#</th><th>{t('an.character')}</th><th>{t('an.score')}</th><th>{t('an.subs')}</th><th>{t('an.main')}</th><th>{t('an.set')}</th></tr>
             </thead>
             <tbody>
               {(showAll ? ranking : ranking.slice(0, 15)).map(({ c, fit, source }, i) => (
-                <tr key={c.id} className={source === 'generic' ? 'generic' : ''}>
+                <tr key={c.id} className={isGeneric(source, fit.set) ? 'generic' : ''}>
                   <td>{i + 1}</td>
-                  <td><CharChip c={c} extra={source === 'generic' ? <span className="small muted">(genérica)</span> : null} /></td>
+                  <td><CharChip c={c} extra={isGeneric(source, fit.set) ? <span className="small muted">{t('an.genericTag')}</span> : null} /></td>
                   <td className="score"><GradeBadge pct={fit.total} /> {fit.total.toFixed(0)} <Bar value={fit.total} /></td>
                   <td>{fit.sub.toFixed(0)}%</td>
-                  <td className={fit.main === 0 ? 'bad' : fit.main === 1 ? 'good' : ''}>{fit.main === 0 ? '✗' : fit.main === 1 ? '✓ ideal' : '✓ alt.'}</td>
+                  <td className={fit.main === 0 ? 'bad' : fit.main === 1 ? 'good' : ''}>{fit.main === 0 ? '✗' : fit.main === 1 ? t('an.ideal') : t('an.altShort')}</td>
                   <td className={fit.set === 0 ? 'bad' : fit.set >= 0.9 ? 'good' : ''}>
-                    {fit.set === 0 ? '✗' : fit.set === 0.1 ? '—' : fit.set === 0.8 ? '2pç' : fit.set === 1 ? '✓ BiS' : '✓ alt.'}
+                    {fit.set === 0 ? '✗' : fit.set === 0.1 ? '—' : fit.set === 0.8 ? '2+2' : fit.set === 1 ? '✓ BiS' : t('an.altShort')}
                   </td>
                 </tr>
               ))}
             </tbody>
           </table>
           {ranking.length > 15 && (
-            <button className="ghost" onClick={() => setShowAll(!showAll)}>{showAll ? 'Mostrar menos' : `Mostrar todos (${ranking.length})`}</button>
+            <button className="ghost" onClick={() => setShowAll(!showAll)}>{showAll ? t('an.showLess') : t('an.showAll', { n: ranking.length })}</button>
           )}
         </section>
       )}
