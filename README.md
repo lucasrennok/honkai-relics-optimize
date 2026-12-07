@@ -75,7 +75,9 @@ O GitHub Pages só hospeda arquivos estáticos, então o **backend Nest não rod
 
 ## Builds curadas
 
-As builds principais se atualizam sozinhas. Para metas de end game, observações ou suportes sem sets no Fribbels, edite `shared/recommendations.json`. Cada personagem é indexado pelo ID do jogo (ex.: `1102` = Seele):
+As builds principais se atualizam sozinhas. Para metas de end game, observações ou suportes sem sets no Fribbels, edite `shared/recommendations.json`.
+
+Quando a simulação do Fribbels não reflete o uso real do personagem (ex.: Pearl, que ele simula só como healer), adicione `"prefer": ["relics"]` (ou `"ornaments"`) na entrada curada: esses campos passam a ter prioridade sobre o Fribbels. Cada personagem é indexado pelo ID do jogo (ex.: `1102` = Seele):
 
 ```json
 "1102": {
