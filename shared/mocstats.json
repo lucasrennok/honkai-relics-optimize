@@ -1,0 +1,12 @@
+{
+ "generatedAt": null,
+ "version": null,
+ "source": {
+  "name": "MocStats",
+  "author": "LvlUrArti",
+  "url": "https://github.com/LvlUrArti/MocStats",
+  "data": "https://huggingface.co/datasets/LvlUrArti/MocDataProcessed",
+  "license": "MIT"
+ },
+ "characters": {}
+}

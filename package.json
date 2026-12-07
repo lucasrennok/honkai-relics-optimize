@@ -11,6 +11,7 @@
     "build:web": "npm run build -w frontend",
     "build:api": "npm run build -w backend",
     "build": "npm run build:web && npm run build:api",
-    "sync:builds": "node scripts/sync-builds.mjs --remote"
+    "sync:builds": "node scripts/sync-builds.mjs --remote",
+    "sync:usage": "node scripts/sync-mocstats.mjs"
   }
 }
