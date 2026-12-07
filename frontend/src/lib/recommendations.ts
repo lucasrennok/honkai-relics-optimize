@@ -27,6 +27,8 @@ export interface Recommendation {
   lightCone?: string | null;
   teammates?: string[];
   targetsEstimated?: boolean;
+  /** no JSON curado: campos que têm prioridade sobre o Fribbels (ex.: ["relics"]) */
+  prefer?: ('relics' | 'ornaments' | 'main' | 'subs')[];
 }
 
 export type RecSource = 'custom' | 'live' | 'curated' | 'score' | 'generic';
@@ -245,8 +247,10 @@ export function getRec(c: Character): { rec: Recommendation; source: RecSource }
     main[slot] = [live?.main?.[slot], scoreMain[slot], cur?.main?.[slot], gen.main[slot]]
       .find((l) => l && l.length) ?? [];
   }
-  const relics = live?.relics?.length ? live.relics : cur?.relics ?? [];
-  const ornaments = live?.ornaments?.length ? live.ornaments : cur?.ornaments ?? [];
+  // o JSON curado pode sobrepor o Fribbels quando a simulação dele não reflete o uso real (ex.: Pearl)
+  const prefer = (f: 'relics' | 'ornaments') => !!cur?.prefer?.includes(f) && !!cur?.[f]?.length;
+  const relics = prefer('relics') ? cur!.relics : live?.relics?.length ? live.relics : cur?.relics ?? [];
+  const ornaments = prefer('ornaments') ? cur!.ornaments : live?.ornaments?.length ? live.ornaments : cur?.ornaments ?? [];
   const role = cur?.role ?? (live || sc ? inferRole(c, subs, main) : gen.role);
   const curatedTargets = cur?.targets && Object.keys(cur.targets).length ? cur.targets : null;
 
@@ -263,6 +267,6 @@ export function getRec(c: Character): { rec: Recommendation; source: RecSource }
     lightCone: live?.lightCone,
     teammates: live?.teammates,
   };
-  const source: RecSource = live?.relics?.length ? 'live' : cur ? 'curated' : live || sc ? 'score' : 'generic';
+  const source: RecSource = prefer('relics') ? 'curated' : live?.relics?.length ? 'live' : cur ? 'curated' : live || sc ? 'score' : 'generic';
   return { rec, source };
 }
