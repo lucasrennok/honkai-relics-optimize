@@ -39,8 +39,8 @@ Para o front usar o backend, abra **Configurações** no site e coloque `http://
 ## Publicando no GitHub Pages
 
 1. Suba o repositório para o GitHub (branch `main`).
-2. Em **Settings → Pages**, escolha **Source: GitHub Actions**.
-3. A cada push na `main`, o workflow gera `frontend/dist` e publica.
+2. A cada push na `main`, o workflow gera `frontend/dist` e publica na branch `gh-pages`.
+3. Depois do primeiro deploy, em **Settings → Pages**, escolha **Deploy from a branch → `gh-pages` / `(root)`**.
 
 O GitHub Pages só hospeda arquivos estáticos, então o **backend Nest não roda lá**. O site funciona sem ele: os dados do jogo vêm direto do GitHub (StarRailRes) e a UID é consultada direto na Mihomo API. Se o navegador bloquear a UID por CORS, hospede o backend (Render, Railway, Fly.io…) e defina a variável de repositório `API_URL` (Settings → Variables) ou configure a URL na página de Configurações.
 
