@@ -13,5 +13,10 @@
     "build": "npm run build:web && npm run build:api",
     "sync:builds": "node scripts/sync-builds.mjs --remote",
     "sync:usage": "node scripts/sync-mocstats.mjs"
+  },
+  "overrides": {
+    "@nestjs/cli": {
+      "minimatch": "^11.0.10"
+    }
   }
 }
