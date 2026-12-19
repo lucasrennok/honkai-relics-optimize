@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T11:55:58.781Z",
- "version": "4.6.4",
+ "generatedAt": "2026-12-19T12:04:10.799Z",
+ "version": "4.7.1",
  "source": {
   "name": "MocStats",
   "author": "LvlUrArti",
@@ -10,468 +10,459 @@
  },
  "characters": {
   "1004": {
-   "players": 249,
+   "players": 292,
    "relics": [
     {
      "sets": [
       "110"
      ],
-     "usage": 79.7
+     "usage": 79.9
     },
     {
      "sets": [
       "117"
      ],
-     "usage": 7.9
+     "usage": 9.1
     }
    ],
    "ornaments": [
     {
      "id": "308",
-     "usage": 63.5
+     "usage": 63.4
     },
     {
      "id": "317",
-     "usage": 17.6
+     "usage": 15.7
     },
     {
      "id": "309",
-     "usage": 7.4
+     "usage": 6.1
     }
    ],
    "lightCones": [
     {
      "id": "21015",
-     "usage": 34.9
+     "usage": 32.1
     },
     {
      "id": "22000",
-     "usage": 26.3
+     "usage": 24.8
     },
     {
      "id": "23004",
-     "usage": 17.6
+     "usage": 17.3
     }
    ],
    "main": {
     "body": [
      {
-      "stat": "StatusProbabilityBase",
-      "usage": 36.4
-     },
-     {
       "stat": "CriticalChanceBase",
-      "usage": 34.9
+      "usage": 38.6
      },
      {
-      "stat": "CriticalDamageBase",
-      "usage": 10.1
+      "stat": "StatusProbabilityBase",
+      "usage": 35.9
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 95.8
+      "usage": 94
      }
     ],
     "sphere": [
      {
       "stat": "ImaginaryAddedRatio",
-      "usage": 32.1
+      "usage": 38.7
      },
      {
       "stat": "HPAddedRatio",
-      "usage": 26.4
+      "usage": 23.5
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 24.2
+      "usage": 22.3
      }
     ],
     "rope": [
      {
       "stat": "SPRatioBase",
-      "usage": 82.5
+      "usage": 81.4
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 15.8
+      "usage": 17.1
      }
     ]
    },
    "stats": {
-    "hp": 3300,
-    "atk": 1853,
-    "defense": 1080,
-    "spd": 151.9,
-    "crit_rate": 31.2,
-    "crit_dmg": 78.9,
+    "hp": 3292,
+    "atk": 1864,
+    "defense": 1075,
+    "spd": 150.6,
+    "crit_rate": 32.7,
+    "crit_dmg": 80.1,
     "break_effect": 11.8,
-    "effect_hit": 76.5,
-    "effect_res": 19.1,
-    "err": 120,
+    "effect_hit": 76.7,
+    "effect_res": 17.9,
+    "err": 119.8,
     "heal": 0
    }
   },
   "1005": {
-   "players": 1717,
+   "players": 1876,
    "relics": [
     {
      "sets": [
       "110"
      ],
-     "usage": 86.5
+     "usage": 81.8
     },
     {
      "sets": [
       "116"
      ],
-     "usage": 10.6
+     "usage": 15
     }
    ],
    "ornaments": [
     {
      "id": "317",
-     "usage": 75.5
+     "usage": 70.6
     },
     {
      "id": "322",
-     "usage": 16.1
+     "usage": 19.5
     }
    ],
    "lightCones": [
     {
      "id": "22000",
-     "usage": 75.9
+     "usage": 61.8
     },
     {
      "id": "23006",
-     "usage": 15.6
+     "usage": 27
     }
    ],
    "main": {
     "body": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 66.4
+      "usage": 66
      },
      {
       "stat": "StatusProbabilityBase",
-      "usage": 28.7
+      "usage": 29.7
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 98.7
+      "usage": 98.1
      }
     ],
     "sphere": [
      {
       "stat": "ThunderAddedRatio",
-      "usage": 72.5
+      "usage": 71.6
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 20.8
+      "usage": 22.5
      }
     ],
     "rope": [
      {
       "stat": "SPRatioBase",
-      "usage": 87.2
+      "usage": 84.5
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 12.3
+      "usage": 14.8
      }
     ]
    },
    "stats": {
-    "hp": 3299,
-    "atk": 2797,
-    "defense": 1013,
+    "hp": 3296,
+    "atk": 2826,
+    "defense": 1018,
     "spd": 158,
-    "crit_rate": 10,
-    "crit_dmg": 61,
+    "crit_rate": 10.2,
+    "crit_dmg": 60.9,
     "break_effect": 12.2,
-    "effect_hit": 83.5,
+    "effect_hit": 81.8,
     "effect_res": 8,
-    "err": 120.7,
-    "heal": 0
+    "err": 120,
+    "heal": 0.1
    }
   },
   "1006": {
-   "players": 78,
+   "players": 92,
    "relics": [
     {
      "sets": [
       "110"
      ],
-     "usage": 50
+     "usage": 57.5
+    },
+    {
+     "sets": [
+      "108"
+     ],
+     "usage": 17.2
     },
     {
      "sets": [
       "114",
       "121"
      ],
-     "usage": 14.2
-    },
-    {
-     "sets": [
-      "125",
-      "114"
-     ],
-     "usage": 8
-    },
-    {
-     "sets": [
-      "108"
-     ],
-     "usage": 5.7
+     "usage": 9.9
     }
    ],
    "ornaments": [
     {
      "id": "308",
-     "usage": 32.3
+     "usage": 39.5
     },
     {
      "id": "317",
-     "usage": 26.6
+     "usage": 26.1
     },
     {
      "id": "312",
-     "usage": 12.4
+     "usage": 9.8
     }
    ],
    "lightCones": [
     {
      "id": "22000",
-     "usage": 31.1
+     "usage": 30.7
     },
     {
-     "id": "23043",
-     "usage": 23.4
+     "id": "23007",
+     "usage": 24.5
     },
     {
      "id": "21015",
-     "usage": 22.4
+     "usage": 20.7
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalChanceBase",
-      "usage": 46.4
+      "usage": 41.5
      },
      {
       "stat": "StatusProbabilityBase",
-      "usage": 32.4
+      "usage": 35.7
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 90.3
+      "usage": 95.6
      }
     ],
     "sphere": [
      {
       "stat": "QuantumAddedRatio",
-      "usage": 44.6
-     },
-     {
-      "stat": "HPAddedRatio",
-      "usage": 19.2
+      "usage": 44.2
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 15.8
+      "usage": 20
+     },
+     {
+      "stat": "HPAddedRatio",
+      "usage": 18.7
      }
     ],
     "rope": [
      {
       "stat": "SPRatioBase",
-      "usage": 88.4
+      "usage": 87.9
+     },
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 11.1
      }
     ]
    },
    "stats": {
-    "hp": 3114,
-    "atk": 2221,
-    "defense": 1039,
-    "spd": 160.1,
-    "crit_rate": 37.4,
-    "crit_dmg": 87.1,
-    "break_effect": 11.8,
-    "effect_hit": 68.6,
-    "effect_res": 8.1,
+    "hp": 3129,
+    "atk": 2266,
+    "defense": 1044,
+    "spd": 159.5,
+    "crit_rate": 34.9,
+    "crit_dmg": 84,
+    "break_effect": 12.2,
+    "effect_hit": 71.8,
+    "effect_res": 10.6,
     "err": 120.7,
     "heal": 0
    }
   },
   "1014": {
-   "players": 988,
+   "players": 1004,
    "relics": [
     {
      "sets": [
       "126"
      ],
-     "usage": 41.9
+     "usage": 38.6
     },
     {
      "sets": [
       "122"
      ],
-     "usage": 32.7
+     "usage": 35.4
     },
     {
      "sets": [
       "110"
      ],
-     "usage": 19
+     "usage": 18
+    },
+    {
+     "sets": [
+      "108"
+     ],
+     "usage": 5.4
     }
    ],
    "ornaments": [
     {
      "id": "328",
-     "usage": 47.8
+     "usage": 52.3
     },
     {
      "id": "306",
-     "usage": 36.6
-    },
-    {
-     "id": "314",
-     "usage": 6.5
+     "usage": 35.6
     }
    ],
    "lightCones": [
     {
      "id": "23045",
-     "usage": 89.4
-    },
-    {
-     "id": "24000",
-     "usage": 5.1
+     "usage": 94
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalDamageBase",
-      "usage": 56.7
+      "usage": 55
      },
      {
       "stat": "CriticalChanceBase",
-      "usage": 42.8
+      "usage": 44.4
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 62.3
+      "usage": 60.9
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 37.4
+      "usage": 38.8
      }
     ],
     "sphere": [
      {
       "stat": "WindAddedRatio",
-      "usage": 87.2
+      "usage": 86.8
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 12.7
+      "usage": 12.8
      }
     ],
     "rope": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 94.7
+      "usage": 94
      }
     ]
    },
    "stats": {
-    "hp": 3401,
-    "atk": 2545,
-    "defense": 1348,
-    "spd": 125.9,
-    "crit_rate": 75.1,
-    "crit_dmg": 199.2,
-    "break_effect": 10.6,
-    "effect_hit": 7.2,
+    "hp": 3402,
+    "atk": 2551,
+    "defense": 1347,
+    "spd": 125.6,
+    "crit_rate": 74.6,
+    "crit_dmg": 197.9,
+    "break_effect": 10.1,
+    "effect_hit": 7.1,
     "effect_res": 7.3,
-    "err": 101.1,
+    "err": 101.2,
     "heal": 0
    }
   },
   "1015": {
-   "players": 1256,
+   "players": 1195,
    "relics": [
     {
      "sets": [
       "108"
      ],
-     "usage": 78.1
+     "usage": 79.4
     },
     {
      "sets": [
       "131"
      ],
-     "usage": 10
+     "usage": 9.9
     },
     {
      "sets": [
       "122"
      ],
-     "usage": 8.8
+     "usage": 7.1
     }
    ],
    "ornaments": [
     {
-     "id": "324",
-     "usage": 49.7
+     "id": "309",
+     "usage": 48.7
     },
     {
-     "id": "309",
-     "usage": 47.4
+     "id": "324",
+     "usage": 48
     }
    ],
    "lightCones": [
     {
      "id": "23046",
-     "usage": 89.3
+     "usage": 89.5
     },
     {
      "id": "24001",
-     "usage": 6.5
+     "usage": 5.3
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalChanceBase",
-      "usage": 77.8
+      "usage": 78.7
      },
      {
       "stat": "CriticalDamageBase",
-      "usage": 21.8
+      "usage": 20.4
      }
     ],
     "feet": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 97.8
+      "usage": 96.5
      }
     ],
     "sphere": [
      {
       "stat": "QuantumAddedRatio",
-      "usage": 88.9
+      "usage": 89
      },
      {
       "stat": "AttackAddedRatio",
@@ -481,134 +472,120 @@
     "rope": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 85.4
+      "usage": 84.5
      },
      {
       "stat": "SPRatioBase",
-      "usage": 14.1
+      "usage": 15.2
      }
     ]
    },
    "stats": {
-    "hp": 3070,
-    "atk": 3049,
-    "defense": 1161,
-    "spd": 107.3,
-    "crit_rate": 99.3,
-    "crit_dmg": 153.8,
-    "break_effect": 11,
-    "effect_hit": 6.9,
-    "effect_res": 7.3,
-    "err": 102.8,
+    "hp": 3074,
+    "atk": 3028,
+    "defense": 1157,
+    "spd": 107.6,
+    "crit_rate": 99.4,
+    "crit_dmg": 153.6,
+    "break_effect": 10.9,
+    "effect_hit": 7.2,
+    "effect_res": 7.4,
+    "err": 103,
     "heal": 0
    }
   },
   "1102": {
-   "players": 79,
+   "players": 69,
    "relics": [
     {
      "sets": [
       "108"
      ],
-     "usage": 70.1
-    },
-    {
-     "sets": [
-      "122"
-     ],
-     "usage": 6.5
+     "usage": 71.1
     },
     {
      "sets": [
       "110"
      ],
-     "usage": 5.3
+     "usage": 9.7
     }
    ],
    "ornaments": [
     {
      "id": "309",
-     "usage": 51.3
+     "usage": 43.4
     },
     {
      "id": "311",
-     "usage": 21.5
-    },
-    {
-     "id": "318",
-     "usage": 5.2
+     "usage": 39.3
     }
    ],
    "lightCones": [
     {
      "id": "23001",
-     "usage": 59.5
+     "usage": 80
     },
     {
      "id": "23046",
-     "usage": 19.6
-    },
-    {
-     "id": "24001",
-     "usage": 13.1
+     "usage": 13.3
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalDamageBase",
-      "usage": 51.1
+      "usage": 61.3
      },
      {
       "stat": "CriticalChanceBase",
-      "usage": 35.5
+      "usage": 28.7
      }
     ],
     "feet": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 81.4
+      "usage": 84.3
      }
     ],
     "sphere": [
      {
       "stat": "QuantumAddedRatio",
-      "usage": 70.1
+      "usage": 73.9
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 17.4
+      "usage": 21.4
      }
     ],
     "rope": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 83.9
+      "usage": 90
      }
     ]
    },
    "stats": {
-    "hp": 2874,
-    "atk": 3211,
-    "defense": 1035,
-    "spd": 119.4,
-    "crit_rate": 82.7,
-    "crit_dmg": 189.5,
-    "break_effect": 5.4,
-    "effect_hit": 4.2,
+    "hp": 2865,
+    "atk": 3281,
+    "defense": 1036,
+    "spd": 119.5,
+    "crit_rate": 84.4,
+    "crit_dmg": 201.8,
+    "break_effect": 6,
+    "effect_hit": 4.3,
     "effect_res": 3.8,
-    "err": 101.2,
+    "err": 100.7,
     "heal": 0
    }
   },
   "1203": {
-   "players": 38,
+   "players": 46,
    "relics": [
     {
      "sets": [
       "125"
      ],
-     "usage": 35.4
+     "usage": 38.3
     },
     {
      "sets": [
@@ -619,445 +596,351 @@
     },
     {
      "sets": [
-      "101"
+      "110"
      ],
-     "usage": 11.4
+     "usage": 8.3
     },
     {
      "sets": [
-      "102",
-      "114"
+      "102"
      ],
-     "usage": 6.1
+     "usage": 5.9
     },
     {
      "sets": [
       "101",
       "114"
      ],
-     "usage": 5.4
+     "usage": 5.8
     }
    ],
    "ornaments": [
     {
      "id": "310",
-     "usage": 40.1
+     "usage": 43.9
     },
     {
      "id": "320",
-     "usage": 18.5
-    },
-    {
-     "id": "302",
-     "usage": 11.5
+     "usage": 28.7
     },
     {
      "id": "317",
-     "usage": 11.5
+     "usage": 7.6
+    },
+    {
+     "id": "301",
+     "usage": 6.3
     }
    ],
    "lightCones": [
     {
-     "id": "21014",
-     "usage": 34.6
+     "id": "23008",
+     "usage": 45.4
     },
     {
-     "id": "23008",
-     "usage": 30.2
+     "id": "21014",
+     "usage": 20.8
     },
     {
      "id": "21021",
-     "usage": 15
+     "usage": 11.2
     }
    ],
    "main": {
     "body": [
      {
       "stat": "HealRatioBase",
-      "usage": 75.9
+      "usage": 76.1
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 21
+      "usage": 21.4
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 87.9
+      "usage": 88.6
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 12.1
+      "usage": 10.5
      }
     ],
     "sphere": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 83.2
+      "usage": 84.3
      }
     ],
     "rope": [
      {
-      "stat": "AttackAddedRatio",
-      "usage": 47.9
+      "stat": "SPRatioBase",
+      "usage": 55.4
      },
      {
-      "stat": "SPRatioBase",
-      "usage": 44.4
+      "stat": "AttackAddedRatio",
+      "usage": 41.6
      }
     ]
    },
    "stats": {
-    "hp": 3864,
-    "atk": 3478,
-    "defense": 1019,
-    "spd": 155.8,
-    "crit_rate": 12,
-    "crit_dmg": 62.6,
-    "break_effect": 14.8,
-    "effect_hit": 11.5,
-    "effect_res": 33.5,
-    "err": 109.4,
-    "heal": 34.6
+    "hp": 3896,
+    "atk": 3468,
+    "defense": 1029,
+    "spd": 157,
+    "crit_rate": 13.2,
+    "crit_dmg": 59.7,
+    "break_effect": 15.6,
+    "effect_hit": 9.6,
+    "effect_res": 36.1,
+    "err": 111.5,
+    "heal": 32.5
    }
   },
   "1204": {
-   "players": 63,
+   "players": 137,
    "relics": [
     {
      "sets": [
       "115"
      ],
-     "usage": 100
+     "usage": 94.7
     }
    ],
    "ornaments": [
     {
      "id": "318",
-     "usage": 94.5
+     "usage": 89.5
     },
     {
      "id": "306",
-     "usage": 5.6
+     "usage": 8.1
     }
    ],
    "lightCones": [
     {
      "id": "23010",
-     "usage": 94.5
-    },
-    {
-     "id": "21060",
-     "usage": 5.6
+     "usage": 85.9
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalChanceBase",
-      "usage": 51
+      "usage": 54.6
      },
      {
       "stat": "CriticalDamageBase",
-      "usage": 44.5
+      "usage": 43.4
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 73.6
+      "usage": 68.1
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 26.5
+      "usage": 30.5
      }
     ],
     "sphere": [
      {
       "stat": "ThunderAddedRatio",
-      "usage": 70.2
+      "usage": 69
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 29.8
+      "usage": 31
      }
     ],
     "rope": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 96.6
+      "usage": 95
      }
     ]
    },
    "stats": {
-    "hp": 3095,
-    "atk": 3178,
-    "defense": 1151,
-    "spd": 134.8,
-    "crit_rate": 73.2,
-    "crit_dmg": 211.5,
-    "break_effect": 9.4,
-    "effect_hit": 4.7,
-    "effect_res": 3.9,
-    "err": 100.8,
-    "heal": 0
-   }
-  },
-  "1205": {
-   "players": 33,
-   "relics": [
-    {
-     "sets": [
-      "113"
-     ],
-     "usage": 49.2
-    },
-    {
-     "sets": [
-      "110"
-     ],
-     "usage": 31.8
-    },
-    {
-     "sets": [
-      "110",
-      "122"
-     ],
-     "usage": 13.2
-    }
-   ],
-   "ornaments": [
-    {
-     "id": "319",
-     "usage": 69.8
-    },
-    {
-     "id": "309",
-     "usage": 13.2
-    },
-    {
-     "id": "306",
-     "usage": 11.1
-    },
-    {
-     "id": "315",
-     "usage": 5.8
-    }
-   ],
-   "lightCones": [
-    {
-     "id": "23009",
-     "usage": 88.4
-    },
-    {
-     "id": "22003",
-     "usage": 5.8
-    },
-    {
-     "id": "21012",
-     "usage": 5.8
-    }
-   ],
-   "main": {
-    "body": [
-     {
-      "stat": "CriticalDamageBase",
-      "usage": 91.6
-     }
-    ],
-    "feet": [
-     {
-      "stat": "SpeedDelta",
-      "usage": 53.1
-     },
-     {
-      "stat": "HPAddedRatio",
-      "usage": 46.9
-     }
-    ],
-    "sphere": [
-     {
-      "stat": "WindAddedRatio",
-      "usage": 88.1
-     },
-     {
-      "stat": "HPAddedRatio",
-      "usage": 11.9
-     }
-    ],
-    "rope": [
-     {
-      "stat": "HPAddedRatio",
-      "usage": 98
-     }
-    ]
-   },
-   "stats": {
-    "hp": 7720,
-    "atk": 1600,
-    "defense": 929,
-    "spd": 123.5,
-    "crit_rate": 71.6,
-    "crit_dmg": 194.5,
-    "break_effect": 9.4,
-    "effect_hit": 6.6,
-    "effect_res": 15,
-    "err": 100.4,
+    "hp": 3166,
+    "atk": 3135,
+    "defense": 1186,
+    "spd": 128,
+    "crit_rate": 71.4,
+    "crit_dmg": 200.2,
+    "break_effect": 6.8,
+    "effect_hit": 4.5,
+    "effect_res": 5.1,
+    "err": 101,
     "heal": 0
    }
   },
   "1208": {
-   "players": 51,
+   "players": 59,
    "relics": [
     {
      "sets": [
       "106",
       "113"
      ],
-     "usage": 50.5
+     "usage": 38.1
     },
     {
      "sets": [
       "125"
      ],
-     "usage": 23.9
+     "usage": 26.2
     },
     {
      "sets": [
       "114",
       "113"
      ],
-     "usage": 14.4
+     "usage": 7.7
     }
    ],
    "ornaments": [
     {
      "id": "310",
-     "usage": 47
-    },
-    {
-     "id": "317",
-     "usage": 19.7
+     "usage": 50.9
     },
     {
      "id": "302",
-     "usage": 16
+     "usage": 13.7
+    },
+    {
+     "id": "320",
+     "usage": 9.7
+    },
+    {
+     "id": "317",
+     "usage": 6.7
     }
    ],
    "lightCones": [
     {
      "id": "23011",
-     "usage": 64.9
+     "usage": 83.5
     },
     {
      "id": "24002",
-     "usage": 18.8
-    },
-    {
-     "id": "21002",
-     "usage": 8.7
+     "usage": 8.6
     }
    ],
    "main": {
     "body": [
      {
       "stat": "HPAddedRatio",
-      "usage": 77.7
+      "usage": 74.9
+     },
+     {
+      "stat": "HealRatioBase",
+      "usage": 12.1
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 69.9
+      "usage": 73
      },
      {
       "stat": "HPAddedRatio",
-      "usage": 30.1
+      "usage": 25.1
      }
     ],
     "sphere": [
      {
       "stat": "HPAddedRatio",
-      "usage": 86.7
+      "usage": 84.4
      }
     ],
     "rope": [
      {
-      "stat": "HPAddedRatio",
-      "usage": 53.1
+      "stat": "SPRatioBase",
+      "usage": 53.6
      },
      {
-      "stat": "SPRatioBase",
-      "usage": 44.9
+      "stat": "HPAddedRatio",
+      "usage": 45.3
      }
     ]
    },
    "stats": {
-    "hp": 8500,
-    "atk": 1385,
-    "defense": 1639,
-    "spd": 139.8,
+    "hp": 8343,
+    "atk": 1371,
+    "defense": 1607,
+    "spd": 145.2,
     "crit_rate": 30.8,
-    "crit_dmg": 62.9,
-    "break_effect": 12.5,
-    "effect_hit": 8.4,
+    "crit_dmg": 64.6,
+    "break_effect": 11.7,
+    "effect_hit": 8.1,
     "effect_res": 34.7,
-    "err": 121.4,
-    "heal": 2.1
+    "err": 122.8,
+    "heal": 4.4
    }
   },
   "1212": {
-   "players": 41,
+   "players": 44,
    "relics": [
     {
      "sets": [
       "122"
      ],
-     "usage": 100
+     "usage": 90.1
+    },
+    {
+     "sets": [
+      "108"
+     ],
+     "usage": 9.9
     }
    ],
    "ornaments": [
     {
      "id": "319",
-     "usage": 83.3
+     "usage": 80.2
     },
     {
      "id": "309",
-     "usage": 16.7
+     "usage": 17.1
     }
    ],
    "lightCones": [
     {
      "id": "23014",
-     "usage": 100
+     "usage": 87.1
+    },
+    {
+     "id": "23039",
+     "usage": 12.9
     }
    ],
    "main": {
     "body": [
      {
       "stat": "HPAddedRatio",
-      "usage": 88.4
+      "usage": 84.8
      }
     ],
     "feet": [
      {
       "stat": "HPAddedRatio",
-      "usage": 54.5
+      "usage": 61.4
      },
      {
       "stat": "SpeedDelta",
-      "usage": 45.5
+      "usage": 38.6
      }
     ],
     "sphere": [
      {
       "stat": "IceAddedRatio",
-      "usage": 66.7
+      "usage": 66
      },
      {
       "stat": "HPAddedRatio",
-      "usage": 33.3
+      "usage": 34
      }
     ],
     "rope": [
@@ -1068,164 +951,147 @@
     ]
    },
    "stats": {
-    "hp": 7794,
-    "atk": 1715,
-    "defense": 967,
-    "spd": 131.3,
-    "crit_rate": 46.1,
-    "crit_dmg": 194.1,
-    "break_effect": 8.7,
-    "effect_hit": 4.3,
-    "effect_res": 5.9,
+    "hp": 7820,
+    "atk": 1730,
+    "defense": 981,
+    "spd": 133.8,
+    "crit_rate": 45.3,
+    "crit_dmg": 189.9,
+    "break_effect": 6.7,
+    "effect_hit": 3.5,
+    "effect_res": 6.2,
     "err": 100,
     "heal": 0
    }
   },
   "1213": {
-   "players": 50,
+   "players": 259,
    "relics": [
-    {
-     "sets": [
-      "124"
-     ],
-     "usage": 33.3
-    },
-    {
-     "sets": [
-      "108"
-     ],
-     "usage": 25
-    },
     {
      "sets": [
       "134"
      ],
-     "usage": 14.6
+     "usage": 72.7
     },
     {
      "sets": [
       "102"
      ],
-     "usage": 14.6
+     "usage": 10.8
     },
     {
      "sets": [
-      "102",
-      "126"
+      "124"
      ],
-     "usage": 12.5
+     "usage": 5.2
     }
    ],
    "ornaments": [
     {
      "id": "324",
-     "usage": 47.9
+     "usage": 54.2
     },
     {
      "id": "309",
-     "usage": 39.6
-    },
-    {
-     "id": "318",
-     "usage": 12.5
+     "usage": 42.8
     }
    ],
    "lightCones": [
     {
      "id": "23015",
-     "usage": 85.4
+     "usage": 85.2
     },
     {
-     "id": "23044",
-     "usage": 14.6
+     "id": "24000",
+     "usage": 8.8
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalDamageBase",
-      "usage": 89.4
+      "usage": 62.6
      },
      {
       "stat": "CriticalChanceBase",
-      "usage": 10.6
+      "usage": 37.1
      }
     ],
     "feet": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 90.7
+      "usage": 94.3
      }
     ],
     "sphere": [
      {
       "stat": "ImaginaryAddedRatio",
-      "usage": 77.1
+      "usage": 76.3
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 22.9
+      "usage": 23.5
      }
     ],
     "rope": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 88.6
+      "usage": 84.7
      },
      {
       "stat": "SPRatioBase",
-      "usage": 11
+      "usage": 14.4
      }
     ]
    },
    "stats": {
-    "hp": 3519,
-    "atk": 3244,
-    "defense": 891,
-    "spd": 103.8,
-    "crit_rate": 80,
-    "crit_dmg": 201.9,
-    "break_effect": 9.1,
-    "effect_hit": 8.7,
-    "effect_res": 2.9,
-    "err": 102.2,
+    "hp": 3508,
+    "atk": 3130,
+    "defense": 899,
+    "spd": 106.8,
+    "crit_rate": 85.9,
+    "crit_dmg": 186.4,
+    "break_effect": 11.5,
+    "effect_hit": 7.6,
+    "effect_res": 7.3,
+    "err": 102.9,
     "heal": 0
    }
   },
   "1217": {
-   "players": 479,
+   "players": 546,
    "relics": [
     {
      "sets": [
       "125"
      ],
-     "usage": 60.4
+     "usage": 59.2
     },
     {
      "sets": [
       "114"
      ],
-     "usage": 13.3
+     "usage": 13.5
     },
     {
      "sets": [
       "101"
      ],
-     "usage": 8
+     "usage": 8.8
     }
    ],
    "ornaments": [
     {
-     "id": "302",
-     "usage": 24.8
+     "id": "317",
+     "usage": 27
     },
     {
      "id": "310",
-     "usage": 24.4
+     "usage": 23.9
     },
     {
-     "id": "317",
-     "usage": 24.2
+     "id": "302",
+     "usage": 23.5
     },
     {
      "id": "320",
@@ -1235,201 +1101,197 @@
    "lightCones": [
     {
      "id": "23017",
-     "usage": 43.1
+     "usage": 48
     },
     {
      "id": "21000",
-     "usage": 21.2
+     "usage": 20.9
     },
     {
      "id": "21007",
-     "usage": 18.1
+     "usage": 16.1
     }
    ],
    "main": {
     "body": [
      {
       "stat": "HealRatioBase",
-      "usage": 86.4
+      "usage": 87.3
      },
      {
       "stat": "HPAddedRatio",
-      "usage": 11.3
+      "usage": 11.8
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 95.8
+      "usage": 96.7
      }
     ],
     "sphere": [
      {
       "stat": "HPAddedRatio",
-      "usage": 94
+      "usage": 95.3
      }
     ],
     "rope": [
      {
       "stat": "SPRatioBase",
-      "usage": 94
+      "usage": 94.3
      }
     ]
    },
    "stats": {
-    "hp": 5923,
-    "atk": 1596,
-    "defense": 1217,
-    "spd": 156.9,
-    "crit_rate": 10.9,
-    "crit_dmg": 61.5,
-    "break_effect": 16.8,
-    "effect_hit": 11.4,
-    "effect_res": 39,
-    "err": 129.5,
+    "hp": 5861,
+    "atk": 1592,
+    "defense": 1202,
+    "spd": 155.1,
+    "crit_rate": 11.1,
+    "crit_dmg": 61.7,
+    "break_effect": 17,
+    "effect_hit": 11,
+    "effect_res": 39.2,
+    "err": 129.2,
     "heal": 34.6
    }
   },
   "1218": {
-   "players": 42,
+   "players": 55,
    "relics": [
     {
      "sets": [
       "116"
      ],
-     "usage": 58.1
+     "usage": 45.2
     },
     {
      "sets": [
       "110"
      ],
-     "usage": 19.6
+     "usage": 31.9
     },
     {
      "sets": [
-      "114",
-      "121"
+      "102",
+      "114"
      ],
-     "usage": 5.5
+     "usage": 5.3
     }
    ],
    "ornaments": [
     {
-     "id": "322",
-     "usage": 36.3
-    },
-    {
      "id": "308",
-     "usage": 28.3
+     "usage": 48.1
     },
     {
-     "id": "311",
-     "usage": 16.3
+     "id": "322",
+     "usage": 19.6
+    },
+    {
+     "id": "303",
+     "usage": 13.4
     },
     {
      "id": "317",
-     "usage": 11.5
+     "usage": 6.3
     }
    ],
    "lightCones": [
     {
      "id": "23029",
-     "usage": 86.3
+     "usage": 89.6
     }
    ],
    "main": {
     "body": [
      {
       "stat": "StatusProbabilityBase",
-      "usage": 89.3
+      "usage": 77.7
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 10.7
+      "usage": 19.6
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 96.4
+      "usage": 92.6
      }
     ],
     "sphere": [
      {
       "stat": "FireAddedRatio",
-      "usage": 73.9
+      "usage": 82.4
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 12.3
+      "usage": 10.4
      }
     ],
     "rope": [
      {
       "stat": "SPRatioBase",
-      "usage": 81.3
+      "usage": 83.8
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 18.5
+      "usage": 14.7
      }
     ]
    },
    "stats": {
-    "hp": 3414,
-    "atk": 2114,
-    "defense": 1202,
-    "spd": 157.2,
-    "crit_rate": 11.4,
-    "crit_dmg": 60,
-    "break_effect": 12.4,
-    "effect_hit": 163.5,
-    "effect_res": 10.3,
-    "err": 118.3,
+    "hp": 3314,
+    "atk": 2091,
+    "defense": 1199,
+    "spd": 154.1,
+    "crit_rate": 10.6,
+    "crit_dmg": 62.8,
+    "break_effect": 14.4,
+    "effect_hit": 161.4,
+    "effect_res": 11.4,
+    "err": 119,
     "heal": 0
    }
   },
   "1220": {
-   "players": 147,
+   "players": 134,
    "relics": [
     {
      "sets": [
       "110"
      ],
-     "usage": 66.2
+     "usage": 62.9
     },
     {
      "sets": [
       "120"
      ],
-     "usage": 30.7
+     "usage": 32.7
     }
    ],
    "ornaments": [
     {
      "id": "315",
-     "usage": 95.5
+     "usage": 94.6
     }
    ],
    "lightCones": [
     {
      "id": "23031",
-     "usage": 81.1
-    },
-    {
-     "id": "23016",
-     "usage": 7.2
+     "usage": 91.7
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalChanceBase",
-      "usage": 69.3
+      "usage": 66.1
      },
      {
       "stat": "CriticalDamageBase",
-      "usage": 29.9
+      "usage": 32.4
      }
     ],
     "feet": [
@@ -1439,136 +1301,59 @@
      },
      {
       "stat": "SpeedDelta",
-      "usage": 45.9
+      "usage": 44.6
      }
     ],
     "sphere": [
      {
       "stat": "WindAddedRatio",
-      "usage": 88.9
+      "usage": 89.4
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 11.1
+      "usage": 10.7
      }
     ],
     "rope": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 98.8
+      "usage": 99.4
      }
     ]
    },
    "stats": {
-    "hp": 2939,
-    "atk": 3107,
-    "defense": 1066,
-    "spd": 131.8,
-    "crit_rate": 98.7,
-    "crit_dmg": 153.8,
-    "break_effect": 8.3,
-    "effect_hit": 4.3,
-    "effect_res": 5.4,
-    "err": 100,
+    "hp": 2910,
+    "atk": 3121,
+    "defense": 1070,
+    "spd": 130.8,
+    "crit_rate": 97.9,
+    "crit_dmg": 155.9,
+    "break_effect": 10,
+    "effect_hit": 3.9,
+    "effect_res": 4.5,
+    "err": 100.1,
     "heal": 0
    }
   },
   "1222": {
-   "players": 215,
+   "players": 219,
    "relics": [
     {
      "sets": [
       "119"
      ],
-     "usage": 77
-    }
-   ],
-   "ornaments": [
-    {
-     "id": "316",
-     "usage": 85.2
-    }
-   ],
-   "lightCones": [
-    {
-     "id": "23032",
-     "usage": 47.6
+     "usage": 75.8
     },
-    {
-     "id": "21035",
-     "usage": 21.1
-    },
-    {
-     "id": "21000",
-     "usage": 8.9
-    }
-   ],
-   "main": {
-    "body": [
-     {
-      "stat": "HealRatioBase",
-      "usage": 79.2
-     },
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 17.8
-     }
-    ],
-    "feet": [
-     {
-      "stat": "SpeedDelta",
-      "usage": 97.5
-     }
-    ],
-    "sphere": [
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 89.2
-     }
-    ],
-    "rope": [
-     {
-      "stat": "SPRatioBase",
-      "usage": 61
-     },
-     {
-      "stat": "BreakDamageAddedRatioBase",
-      "usage": 36.4
-     }
-    ]
-   },
-   "stats": {
-    "hp": 3939,
-    "atk": 2498,
-    "defense": 1083,
-    "spd": 151.4,
-    "crit_rate": 10.6,
-    "crit_dmg": 62.2,
-    "break_effect": 176,
-    "effect_hit": 7.7,
-    "effect_res": 10.9,
-    "err": 114,
-    "heal": 34.6
-   }
-  },
-  "1225": {
-   "players": 676,
-   "relics": [
     {
      "sets": [
-      "119"
+      "111",
+      "114"
      ],
-     "usage": 71.8
+     "usage": 6.4
     },
     {
      "sets": [
       "110"
-     ],
-     "usage": 11.3
-    },
-    {
-     "sets": [
-      "111"
      ],
      "usage": 5
     }
@@ -1576,322 +1361,406 @@
    "ornaments": [
     {
      "id": "316",
-     "usage": 78.4
+     "usage": 84.6
+    }
+   ],
+   "lightCones": [
+    {
+     "id": "23032",
+     "usage": 51.7
     },
     {
-     "id": "317",
+     "id": "21035",
+     "usage": 17.4
+    },
+    {
+     "id": "23008",
      "usage": 8.1
+    }
+   ],
+   "main": {
+    "body": [
+     {
+      "stat": "HealRatioBase",
+      "usage": 82.6
+     },
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 16.3
+     }
+    ],
+    "feet": [
+     {
+      "stat": "SpeedDelta",
+      "usage": 98.6
+     }
+    ],
+    "sphere": [
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 88.6
+     }
+    ],
+    "rope": [
+     {
+      "stat": "SPRatioBase",
+      "usage": 64.1
+     },
+     {
+      "stat": "BreakDamageAddedRatioBase",
+      "usage": 34.3
+     }
+    ]
+   },
+   "stats": {
+    "hp": 3914,
+    "atk": 2481,
+    "defense": 1090,
+    "spd": 152.3,
+    "crit_rate": 10.6,
+    "crit_dmg": 61.6,
+    "break_effect": 175.1,
+    "effect_hit": 7.9,
+    "effect_res": 11.3,
+    "err": 114.3,
+    "heal": 34.6
+   }
+  },
+  "1225": {
+   "players": 631,
+   "relics": [
+    {
+     "sets": [
+      "119"
+     ],
+     "usage": 70.3
+    },
+    {
+     "sets": [
+      "110"
+     ],
+     "usage": 15.2
+    }
+   ],
+   "ornaments": [
+    {
+     "id": "316",
+     "usage": 73.5
     },
     {
      "id": "308",
+     "usage": 8.2
+    },
+    {
+     "id": "317",
      "usage": 6.9
+    },
+    {
+     "id": "307",
+     "usage": 5.2
     }
    ],
    "lightCones": [
     {
      "id": "23035",
-     "usage": 47.2
+     "usage": 54.8
     },
     {
      "id": "21015",
-     "usage": 30.3
+     "usage": 25.1
     },
     {
      "id": "24003",
-     "usage": 10.9
+     "usage": 9.2
     }
    ],
    "main": {
     "body": [
      {
       "stat": "StatusProbabilityBase",
-      "usage": 89.3
+      "usage": 88.5
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 99
+      "usage": 99.1
      }
     ],
     "sphere": [
      {
       "stat": "HPAddedRatio",
-      "usage": 61
+      "usage": 58.7
      },
      {
       "stat": "DefenceAddedRatio",
-      "usage": 20.6
+      "usage": 22
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 11.5
+      "usage": 11
      }
     ],
     "rope": [
      {
       "stat": "BreakDamageAddedRatioBase",
-      "usage": 51.7
+      "usage": 50.1
      },
      {
       "stat": "SPRatioBase",
-      "usage": 47
+      "usage": 49.3
      }
     ]
    },
    "stats": {
-    "hp": 3956,
-    "atk": 1603,
-    "defense": 1390,
+    "hp": 3937,
+    "atk": 1595,
+    "defense": 1420,
     "spd": 166.1,
     "crit_rate": 10.5,
-    "crit_dmg": 56.5,
-    "break_effect": 178.8,
-    "effect_hit": 67.6,
-    "effect_res": 9.1,
-    "err": 110,
-    "heal": 0
+    "crit_dmg": 59.8,
+    "break_effect": 179.4,
+    "effect_hit": 68.4,
+    "effect_res": 8.1,
+    "err": 110.4,
+    "heal": 0.1
    }
   },
   "1303": {
-   "players": 255,
+   "players": 251,
    "relics": [
     {
      "sets": [
       "118"
      ],
-     "usage": 56.9
+     "usage": 58.8
+    },
+    {
+     "sets": [
+      "114"
+     ],
+     "usage": 14.6
     },
     {
      "sets": [
       "111",
       "114"
      ],
-     "usage": 11.6
-    },
-    {
-     "sets": [
-      "114"
-     ],
-     "usage": 10.9
+     "usage": 11
     },
     {
      "sets": [
       "111"
      ],
-     "usage": 10.6
+     "usage": 8.2
     }
    ],
    "ornaments": [
     {
      "id": "308",
-     "usage": 63.7
-    },
-    {
-     "id": "307",
-     "usage": 10.5
+     "usage": 64.3
     },
     {
      "id": "317",
-     "usage": 8.7
+     "usage": 9.7
+    },
+    {
+     "id": "307",
+     "usage": 8
     }
    ],
    "lightCones": [
     {
      "id": "23019",
-     "usage": 50.4
-    },
-    {
-     "id": "21004",
-     "usage": 16.1
+     "usage": 57.6
     },
     {
      "id": "21056",
-     "usage": 14.7
+     "usage": 14.4
+    },
+    {
+     "id": "21018",
+     "usage": 13.8
     }
    ],
    "main": {
     "body": [
      {
       "stat": "HPAddedRatio",
-      "usage": 65.4
+      "usage": 65.8
      },
      {
       "stat": "DefenceAddedRatio",
-      "usage": 26.2
+      "usage": 26.4
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 82.9
-     },
-     {
-      "stat": "HPAddedRatio",
-      "usage": 10.2
+      "usage": 84.9
      }
     ],
     "sphere": [
      {
       "stat": "HPAddedRatio",
-      "usage": 56.4
+      "usage": 58.4
      },
      {
       "stat": "DefenceAddedRatio",
-      "usage": 29.2
+      "usage": 26.6
      }
     ],
     "rope": [
      {
       "stat": "SPRatioBase",
-      "usage": 81.2
+      "usage": 78.5
      },
      {
       "stat": "BreakDamageAddedRatioBase",
-      "usage": 17
+      "usage": 19.6
      }
     ]
    },
    "stats": {
-    "hp": 4363,
-    "atk": 1723,
-    "defense": 1694,
-    "spd": 148.2,
-    "crit_rate": 10.8,
+    "hp": 4388,
+    "atk": 1734,
+    "defense": 1678,
+    "spd": 148.6,
+    "crit_rate": 10.9,
     "crit_dmg": 61.7,
-    "break_effect": 186.1,
+    "break_effect": 187.3,
     "effect_hit": 11.4,
-    "effect_res": 16.8,
-    "err": 119.6,
+    "effect_res": 16.2,
+    "err": 119.2,
     "heal": 0
    }
   },
   "1304": {
-   "players": 154,
+   "players": 162,
    "relics": [
     {
      "sets": [
       "128"
      ],
-     "usage": 62.7
-    },
-    {
-     "sets": [
-      "103"
-     ],
-     "usage": 19.4
+     "usage": 46.6
     },
     {
      "sets": [
       "117"
      ],
-     "usage": 11.6
+     "usage": 20.8
+    },
+    {
+     "sets": [
+      "103"
+     ],
+     "usage": 19.9
     }
    ],
    "ornaments": [
     {
      "id": "310",
-     "usage": 49
-    },
-    {
-     "id": "317",
-     "usage": 18.8
+     "usage": 42.7
     },
     {
      "id": "306",
-     "usage": 16
+     "usage": 23
     },
     {
-     "id": "304",
-     "usage": 6.4
+     "id": "317",
+     "usage": 12
+    },
+    {
+     "id": "315",
+     "usage": 9.6
     }
    ],
    "lightCones": [
     {
      "id": "23023",
-     "usage": 76.9
+     "usage": 83.1
     },
     {
      "id": "23005",
-     "usage": 13.1
+     "usage": 10
     }
    ],
    "main": {
     "body": [
      {
       "stat": "DefenceAddedRatio",
-      "usage": 53.7
+      "usage": 55.7
      },
      {
       "stat": "CriticalDamageBase",
-      "usage": 38
+      "usage": 37.4
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 71.9
+      "usage": 66.9
      },
      {
       "stat": "DefenceAddedRatio",
-      "usage": 28.1
+      "usage": 33.1
      }
     ],
     "sphere": [
      {
       "stat": "DefenceAddedRatio",
-      "usage": 85.2
+      "usage": 87.9
      },
      {
       "stat": "ImaginaryAddedRatio",
-      "usage": 13.6
+      "usage": 12.1
      }
     ],
     "rope": [
      {
       "stat": "DefenceAddedRatio",
-      "usage": 89.4
+      "usage": 88.5
      },
      {
       "stat": "SPRatioBase",
-      "usage": 10.6
+      "usage": 11
      }
     ]
    },
    "stats": {
-    "hp": 3313,
-    "atk": 1336,
-    "defense": 4583,
-    "spd": 139.8,
-    "crit_rate": 32.9,
-    "crit_dmg": 126.6,
-    "break_effect": 11.8,
-    "effect_hit": 8.4,
-    "effect_res": 24.7,
-    "err": 102.6,
+    "hp": 3314,
+    "atk": 1347,
+    "defense": 4608,
+    "spd": 138.3,
+    "crit_rate": 31.3,
+    "crit_dmg": 126.1,
+    "break_effect": 12.5,
+    "effect_hit": 7.8,
+    "effect_res": 27.7,
+    "err": 102.7,
     "heal": 0
    }
   },
   "1306": {
-   "players": 1408,
+   "players": 1416,
    "relics": [
     {
      "sets": [
       "121"
      ],
-     "usage": 44.9
+     "usage": 42
     },
     {
      "sets": [
       "110"
      ],
-     "usage": 33.8
+     "usage": 34.9
     },
     {
      "sets": [
       "114"
      ],
-     "usage": 10.3
+     "usage": 11.1
     },
     {
      "sets": [
@@ -1904,7 +1773,7 @@
    "ornaments": [
     {
      "id": "317",
-     "usage": 43.2
+     "usage": 39.1
     },
     {
      "id": "310",
@@ -1912,32 +1781,32 @@
     },
     {
      "id": "308",
-     "usage": 21.1
+     "usage": 23.3
     },
     {
      "id": "312",
-     "usage": 7.8
+     "usage": 9
     }
    ],
    "lightCones": [
     {
      "id": "21018",
-     "usage": 54.5
+     "usage": 54
     },
     {
      "id": "23021",
-     "usage": 30.2
+     "usage": 33.7
     },
     {
      "id": "23034",
-     "usage": 9.5
+     "usage": 6.4
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalDamageBase",
-      "usage": 97.8
+      "usage": 97.7
      }
     ],
     "feet": [
@@ -1949,177 +1818,181 @@
     "sphere": [
      {
       "stat": "HPAddedRatio",
-      "usage": 53.5
+      "usage": 52.5
      },
      {
       "stat": "DefenceAddedRatio",
-      "usage": 27
+      "usage": 27.2
      }
     ],
     "rope": [
      {
       "stat": "SPRatioBase",
-      "usage": 98.6
+      "usage": 98.2
      }
     ]
    },
    "stats": {
-    "hp": 4788,
-    "atk": 1522,
-    "defense": 1172,
-    "spd": 161.1,
-    "crit_rate": 10.8,
-    "crit_dmg": 199.5,
-    "break_effect": 12.7,
-    "effect_hit": 8,
-    "effect_res": 25.7,
-    "err": 123.2,
+    "hp": 4764,
+    "atk": 1519,
+    "defense": 1208,
+    "spd": 160.8,
+    "crit_rate": 10.7,
+    "crit_dmg": 198.5,
+    "break_effect": 12.5,
+    "effect_hit": 8.2,
+    "effect_res": 25.8,
+    "err": 123.1,
     "heal": 0
    }
   },
   "1307": {
-   "players": 1006,
+   "players": 1068,
    "relics": [
     {
      "sets": [
       "116"
      ],
-     "usage": 99.4
+     "usage": 99
     }
    ],
    "ornaments": [
     {
      "id": "322",
-     "usage": 85.2
+     "usage": 83.5
     },
     {
      "id": "303",
-     "usage": 9.8
+     "usage": 11.3
     }
    ],
    "lightCones": [
     {
      "id": "23022",
-     "usage": 39.6
+     "usage": 45.8
     },
     {
      "id": "21008",
-     "usage": 32.9
+     "usage": 25.5
     },
     {
      "id": "23047",
-     "usage": 19
+     "usage": 19.8
     }
    ],
    "main": {
     "body": [
      {
       "stat": "StatusProbabilityBase",
-      "usage": 69.2
+      "usage": 68.5
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 30.8
+      "usage": 31.5
      }
     ],
     "feet": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 53
+      "usage": 50.6
      },
      {
       "stat": "SpeedDelta",
-      "usage": 47
+      "usage": 49.4
      }
     ],
     "sphere": [
      {
       "stat": "WindAddedRatio",
-      "usage": 87.2
+      "usage": 85.4
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 12.8
+      "usage": 14.6
      }
     ],
     "rope": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 98
+      "usage": 97.5
      }
     ]
    },
    "stats": {
-    "hp": 3118,
-    "atk": 3657,
-    "defense": 1079,
-    "spd": 133.7,
+    "hp": 3121,
+    "atk": 3647,
+    "defense": 1082,
+    "spd": 134,
     "crit_rate": 10.4,
-    "crit_dmg": 58.9,
-    "break_effect": 12.1,
+    "crit_dmg": 58.5,
+    "break_effect": 12.6,
     "effect_hit": 123.9,
-    "effect_res": 8.2,
+    "effect_res": 9.5,
     "err": 100.4,
     "heal": 0
    }
   },
   "1308": {
-   "players": 1196,
+   "players": 2254,
    "relics": [
-    {
-     "sets": [
-      "117"
-     ],
-     "usage": 54.4
-    },
     {
      "sets": [
       "110"
      ],
-     "usage": 41.5
+     "usage": 77.7
+    },
+    {
+     "sets": [
+      "117"
+     ],
+     "usage": 21
     }
    ],
    "ornaments": [
     {
      "id": "314",
-     "usage": 91.6
+     "usage": 90.3
+    },
+    {
+     "id": "306",
+     "usage": 5.5
     }
    ],
    "lightCones": [
     {
      "id": "23024",
-     "usage": 95.9
+     "usage": 92.5
+    },
+    {
+     "id": "21044",
+     "usage": 6
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalChanceBase",
-      "usage": 60.5
+      "usage": 68.5
      },
      {
       "stat": "CriticalDamageBase",
-      "usage": 38.4
+      "usage": 30.8
      }
     ],
     "feet": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 87.8
-     },
-     {
-      "stat": "SpeedDelta",
-      "usage": 11.8
+      "usage": 90.1
      }
     ],
     "sphere": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 69
+      "usage": 67.7
      },
      {
       "stat": "ThunderAddedRatio",
-      "usage": 30.8
+      "usage": 32
      }
     ],
     "rope": [
@@ -2130,21 +2003,21 @@
     ]
    },
    "stats": {
-    "hp": 3148,
-    "atk": 4018,
-    "defense": 957,
-    "spd": 105.6,
-    "crit_rate": 65.9,
-    "crit_dmg": 216.5,
-    "break_effect": 10.8,
-    "effect_hit": 7.2,
-    "effect_res": 6.9,
+    "hp": 3166,
+    "atk": 3997,
+    "defense": 951,
+    "spd": 106.2,
+    "crit_rate": 67.4,
+    "crit_dmg": 208.9,
+    "break_effect": 11,
+    "effect_hit": 7.3,
+    "effect_res": 7,
     "err": 100,
     "heal": 0
    }
   },
   "1309": {
-   "players": 227,
+   "players": 220,
    "relics": [
     {
      "sets": [
@@ -2158,85 +2031,81 @@
       "123",
       "102"
      ],
-     "usage": 14.1
+     "usage": 12.4
     }
    ],
    "ornaments": [
     {
      "id": "308",
-     "usage": 65.9
+     "usage": 67.7
     },
     {
      "id": "317",
-     "usage": 21
+     "usage": 18.2
     }
    ],
    "lightCones": [
     {
      "id": "23026",
-     "usage": 72.4
+     "usage": 79.2
     },
     {
      "id": "23003",
-     "usage": 12.9
+     "usage": 8.6
     },
     {
      "id": "22002",
-     "usage": 10.2
+     "usage": 6.9
     }
    ],
    "main": {
     "body": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 97.9
+      "usage": 97.8
      }
     ],
     "feet": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 95.1
+      "usage": 94.7
      }
     ],
     "sphere": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 85.2
-     },
-     {
-      "stat": "PhysicalAddedRatio",
-      "usage": 11.1
+      "usage": 86.9
      }
     ],
     "rope": [
      {
       "stat": "SPRatioBase",
-      "usage": 92.4
+      "usage": 93.2
      }
     ]
    },
    "stats": {
-    "hp": 3760,
-    "atk": 4346,
-    "defense": 1154,
-    "spd": 126.8,
-    "crit_rate": 11.7,
-    "crit_dmg": 61.9,
-    "break_effect": 13.4,
-    "effect_hit": 8.7,
-    "effect_res": 12.6,
-    "err": 123.3,
+    "hp": 3768,
+    "atk": 4326,
+    "defense": 1145,
+    "spd": 125.9,
+    "crit_rate": 12.4,
+    "crit_dmg": 63.2,
+    "break_effect": 12.9,
+    "effect_hit": 10.9,
+    "effect_res": 12.9,
+    "err": 123.4,
     "heal": 0.1
    }
   },
   "1310": {
-   "players": 2653,
+   "players": 2560,
    "relics": [
     {
      "sets": [
       "119"
      ],
-     "usage": 99.7
+     "usage": 99.9
     }
    ],
    "ornaments": [
@@ -2248,980 +2117,274 @@
    "lightCones": [
     {
      "id": "23025",
-     "usage": 77.1
+     "usage": 82.4
     },
     {
      "id": "24000",
-     "usage": 16.6
+     "usage": 12
     }
    ],
    "main": {
     "body": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 99.5
+      "usage": 99.6
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 96.2
+      "usage": 96.4
      }
     ],
     "sphere": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 98.4
+      "usage": 98.2
      }
     ],
     "rope": [
      {
       "stat": "BreakDamageAddedRatioBase",
-      "usage": 99.6
+      "usage": 99.8
      }
     ]
    },
    "stats": {
-    "hp": 2961,
-    "atk": 2529,
-    "defense": 1490,
-    "spd": 164,
+    "hp": 2960,
+    "atk": 2525,
+    "defense": 1488,
+    "spd": 164.5,
     "crit_rate": 8.2,
     "crit_dmg": 56.5,
-    "break_effect": 248,
+    "break_effect": 250.2,
     "effect_hit": 7.3,
-    "effect_res": 26.6,
+    "effect_res": 25.9,
     "err": 100,
     "heal": 0
    }
   },
   "1313": {
-   "players": 958,
+   "players": 971,
    "relics": [
     {
      "sets": [
       "121"
      ],
-     "usage": 95.2
+     "usage": 94.6
     }
    ],
    "ornaments": [
     {
      "id": "317",
-     "usage": 83.9
+     "usage": 82.4
     },
     {
      "id": "310",
-     "usage": 9.7
+     "usage": 9.6
     },
     {
      "id": "308",
-     "usage": 5.1
+     "usage": 6.4
     }
    ],
    "lightCones": [
     {
      "id": "23034",
-     "usage": 85.4
+     "usage": 86.8
     },
     {
      "id": "23003",
-     "usage": 9.8
+     "usage": 8.7
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalDamageBase",
-      "usage": 99.1
+      "usage": 99.2
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 97.9
+      "usage": 97.5
      }
     ],
     "sphere": [
      {
       "stat": "HPAddedRatio",
-      "usage": 57.2
+      "usage": 57.5
      },
      {
       "stat": "DefenceAddedRatio",
-      "usage": 26.9
+      "usage": 26.5
      }
     ],
     "rope": [
      {
       "stat": "SPRatioBase",
-      "usage": 98.6
+      "usage": 97.9
      }
     ]
    },
    "stats": {
-    "hp": 4109,
-    "atk": 1667,
-    "defense": 1492,
-    "spd": 145.5,
+    "hp": 4122,
+    "atk": 1669,
+    "defense": 1512,
+    "spd": 145.7,
     "crit_rate": 10.8,
-    "crit_dmg": 217.9,
-    "break_effect": 16.5,
-    "effect_hit": 8.5,
-    "effect_res": 33.8,
-    "err": 124.6,
+    "crit_dmg": 216.7,
+    "break_effect": 16.3,
+    "effect_hit": 8.2,
+    "effect_res": 33.7,
+    "err": 124.4,
     "heal": 0
    }
   },
   "1314": {
-   "players": 65,
+   "players": 69,
    "relics": [
     {
      "sets": [
       "124"
      ],
-     "usage": 39.7
+     "usage": 36.7
     },
     {
      "sets": [
       "115"
      ],
-     "usage": 39.3
+     "usage": 36.1
     },
     {
      "sets": [
       "108"
      ],
-     "usage": 15.6
+     "usage": 19.5
     }
    ],
    "ornaments": [
     {
      "id": "315",
-     "usage": 63.7
+     "usage": 64
     },
     {
      "id": "306",
-     "usage": 15.6
+     "usage": 13.5
     },
     {
      "id": "314",
-     "usage": 9.1
+     "usage": 8.8
     },
     {
      "id": "326",
-     "usage": 8
+     "usage": 6.1
     }
    ],
    "lightCones": [
     {
      "id": "23028",
-     "usage": 70.5
-    },
-    {
-     "id": "21034",
-     "usage": 9.1
+     "usage": 79.5
     },
     {
      "id": "24004",
-     "usage": 5
+     "usage": 5.8
+    },
+    {
+     "id": "21034",
+     "usage": 5.4
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalChanceBase",
-      "usage": 59.4
+      "usage": 56.5
      },
      {
       "stat": "CriticalDamageBase",
-      "usage": 40.6
+      "usage": 41.4
      }
     ],
     "feet": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 93
+      "usage": 93.4
      }
     ],
     "sphere": [
      {
       "stat": "QuantumAddedRatio",
-      "usage": 87.7
-     },
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 11.1
+      "usage": 86.6
      }
     ],
     "rope": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 96.1
+      "usage": 93.5
      }
     ]
    },
    "stats": {
-    "hp": 3024,
-    "atk": 3190,
-    "defense": 1170,
-    "spd": 103.4,
-    "crit_rate": 74.6,
-    "crit_dmg": 152,
-    "break_effect": 12.9,
-    "effect_hit": 4.5,
+    "hp": 3014,
+    "atk": 3181,
+    "defense": 1172,
+    "spd": 103.2,
+    "crit_rate": 73,
+    "crit_dmg": 150.9,
+    "break_effect": 11.9,
+    "effect_hit": 7.7,
     "effect_res": 18.1,
-    "err": 100.8,
+    "err": 101.3,
     "heal": 0
    }
   },
   "1315": {
-   "players": 77,
+   "players": 75,
    "relics": [
     {
      "sets": [
       "119"
      ],
-     "usage": 54.6
+     "usage": 63.4
     },
     {
      "sets": [
       "110"
      ],
-     "usage": 37.4
+     "usage": 34.6
     }
    ],
    "ornaments": [
     {
      "id": "316",
-     "usage": 63.8
+     "usage": 64.4
     },
     {
      "id": "307",
-     "usage": 33.5
+     "usage": 33.6
     }
    ],
    "lightCones": [
     {
      "id": "23027",
-     "usage": 91.7
-    },
-    {
-     "id": "21047",
-     "usage": 5.6
-    }
-   ],
-   "main": {
-    "body": [
-     {
-      "stat": "HPAddedRatio",
-      "usage": 32.5
-     },
-     {
-      "stat": "DefenceAddedRatio",
-      "usage": 31.8
-     },
-     {
-      "stat": "CriticalChanceBase",
-      "usage": 18.1
-     }
-    ],
-    "feet": [
-     {
-      "stat": "SpeedDelta",
-      "usage": 96.8
-     }
-    ],
-    "sphere": [
-     {
-      "stat": "HPAddedRatio",
-      "usage": 44.9
-     },
-     {
-      "stat": "PhysicalAddedRatio",
-      "usage": 20.8
-     },
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 12
-     }
-    ],
-    "rope": [
-     {
-      "stat": "BreakDamageAddedRatioBase",
-      "usage": 98.2
-     }
-    ]
-   },
-   "stats": {
-    "hp": 4202,
-    "atk": 2021,
-    "defense": 1253,
-    "spd": 163.5,
-    "crit_rate": 11,
-    "crit_dmg": 64.9,
-    "break_effect": 267.9,
-    "effect_hit": 7.9,
-    "effect_res": 8.4,
-    "err": 100,
-    "heal": 0.6
-   }
-  },
-  "1317": {
-   "players": 114,
-   "relics": [
-    {
-     "sets": [
-      "119"
-     ],
-     "usage": 98.5
-    }
-   ],
-   "ornaments": [
-    {
-     "id": "316",
-     "usage": 67.1
-    },
-    {
-     "id": "307",
-     "usage": 31.4
-    }
-   ],
-   "lightCones": [
-    {
-     "id": "23033",
-     "usage": 91.6
-    },
-    {
-     "id": "21045",
-     "usage": 8.4
-    }
-   ],
-   "main": {
-    "body": [
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 97.9
-     }
-    ],
-    "feet": [
-     {
-      "stat": "SpeedDelta",
-      "usage": 97.4
-     }
-    ],
-    "sphere": [
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 96.7
-     }
-    ],
-    "rope": [
-     {
-      "stat": "BreakDamageAddedRatioBase",
-      "usage": 80.1
-     },
-     {
-      "stat": "SPRatioBase",
-      "usage": 18.9
-     }
-    ]
-   },
-   "stats": {
-    "hp": 3082,
-    "atk": 3316,
-    "defense": 1158,
-    "spd": 160.8,
-    "crit_rate": 10.7,
-    "crit_dmg": 57.3,
-    "break_effect": 237.1,
-    "effect_hit": 8.5,
-    "effect_res": 6.5,
-    "err": 103.8,
-    "heal": 0
-   }
-  },
-  "1321": {
-   "players": 1063,
-   "relics": [
-    {
-     "sets": [
-      "119"
-     ],
-     "usage": 93.4
-    }
-   ],
-   "ornaments": [
-    {
-     "id": "316",
-     "usage": 92.3
-    }
-   ],
-   "lightCones": [
-    {
-     "id": "23050",
-     "usage": 79.5
-    },
-    {
-     "id": "21015",
-     "usage": 11.5
-    }
-   ],
-   "main": {
-    "body": [
-     {
-      "stat": "HPAddedRatio",
-      "usage": 58.3
-     },
-     {
-      "stat": "DefenceAddedRatio",
-      "usage": 19.3
-     },
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 12.9
-     }
-    ],
-    "feet": [
-     {
-      "stat": "SpeedDelta",
-      "usage": 99.4
-     }
-    ],
-    "sphere": [
-     {
-      "stat": "HPAddedRatio",
-      "usage": 54.2
-     },
-     {
-      "stat": "DefenceAddedRatio",
-      "usage": 26.9
-     },
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 11.7
-     }
-    ],
-    "rope": [
-     {
-      "stat": "BreakDamageAddedRatioBase",
-      "usage": 69.2
-     },
-     {
-      "stat": "SPRatioBase",
-      "usage": 30.4
-     }
-    ]
-   },
-   "stats": {
-    "hp": 4350,
-    "atk": 1789,
-    "defense": 1402,
-    "spd": 158.8,
-    "crit_rate": 10.5,
-    "crit_dmg": 61.5,
-    "break_effect": 215.7,
-    "effect_hit": 8.6,
-    "effect_res": 27.4,
-    "err": 106.3,
-    "heal": 0.1
-   }
-  },
-  "1401": {
-   "players": 561,
-   "relics": [
-    {
-     "sets": [
-      "122"
-     ],
      "usage": 97.1
     }
    ],
-   "ornaments": [
-    {
-     "id": "314",
-     "usage": 77.1
-    },
-    {
-     "id": "309",
-     "usage": 20.1
-    }
-   ],
-   "lightCones": [
-    {
-     "id": "23037",
-     "usage": 86.5
-    }
-   ],
    "main": {
     "body": [
      {
-      "stat": "CriticalChanceBase",
-      "usage": 59.2
+      "stat": "HPAddedRatio",
+      "usage": 33.7
      },
      {
-      "stat": "CriticalDamageBase",
-      "usage": 39.9
-     }
-    ],
-    "feet": [
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 77
-     },
-     {
-      "stat": "SpeedDelta",
-      "usage": 21.8
-     }
-    ],
-    "sphere": [
-     {
-      "stat": "IceAddedRatio",
-      "usage": 85.1
-     },
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 14.4
-     }
-    ],
-    "rope": [
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 96.7
-     }
-    ]
-   },
-   "stats": {
-    "hp": 3042,
-    "atk": 3374,
-    "defense": 1061,
-    "spd": 110.3,
-    "crit_rate": 84.4,
-    "crit_dmg": 158.6,
-    "break_effect": 10.3,
-    "effect_hit": 6.4,
-    "effect_res": 4.7,
-    "err": 100.5,
-    "heal": 0
-   }
-  },
-  "1402": {
-   "players": 178,
-   "relics": [
-    {
-     "sets": [
-      "123"
-     ],
-     "usage": 93.7
-    }
-   ],
-   "ornaments": [
-    {
-     "id": "318",
-     "usage": 96.6
-    }
-   ],
-   "lightCones": [
-    {
-     "id": "23036",
-     "usage": 92.3
-    }
-   ],
-   "main": {
-    "body": [
-     {
-      "stat": "CriticalChanceBase",
-      "usage": 87.4
-     },
-     {
-      "stat": "CriticalDamageBase",
-      "usage": 12.6
-     }
-    ],
-    "feet": [
-     {
-      "stat": "SpeedDelta",
-      "usage": 82.8
-     },
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 16.9
-     }
-    ],
-    "sphere": [
-     {
-      "stat": "ThunderAddedRatio",
-      "usage": 95.6
-     }
-    ],
-    "rope": [
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 67.5
-     },
-     {
-      "stat": "SPRatioBase",
-      "usage": 32.5
-     }
-    ]
-   },
-   "stats": {
-    "hp": 3228,
-    "atk": 2558,
-    "defense": 1091,
-    "spd": 151.3,
-    "crit_rate": 84.9,
-    "crit_dmg": 150.5,
-    "break_effect": 6.3,
-    "effect_hit": 5.1,
-    "effect_res": 4.4,
-    "err": 106.3,
-    "heal": 0
-   }
-  },
-  "1403": {
-   "players": 1462,
-   "relics": [
-    {
-     "sets": [
-      "124"
-     ],
-     "usage": 72.4
-    },
-    {
-     "sets": [
-      "110"
-     ],
-     "usage": 24.1
-    }
-   ],
-   "ornaments": [
-    {
-     "id": "319",
-     "usage": 64.9
-    },
-    {
-     "id": "317",
-     "usage": 15.6
-    },
-    {
-     "id": "308",
-     "usage": 14.8
-    }
-   ],
-   "lightCones": [
-    {
-     "id": "21018",
-     "usage": 73.2
-    },
-    {
-     "id": "23038",
-     "usage": 24.7
-    }
-   ],
-   "main": {
-    "body": [
-     {
-      "stat": "CriticalDamageBase",
-      "usage": 50.8
+      "stat": "DefenceAddedRatio",
+      "usage": 28.1
      },
      {
       "stat": "CriticalChanceBase",
-      "usage": 41.1
-     }
-    ],
-    "feet": [
-     {
-      "stat": "HPAddedRatio",
-      "usage": 76.6
-     },
-     {
-      "stat": "SpeedDelta",
-      "usage": 22.8
-     }
-    ],
-    "sphere": [
-     {
-      "stat": "HPAddedRatio",
-      "usage": 85.9
-     },
-     {
-      "stat": "QuantumAddedRatio",
-      "usage": 11.5
-     }
-    ],
-    "rope": [
-     {
-      "stat": "SPRatioBase",
-      "usage": 84.2
-     },
-     {
-      "stat": "HPAddedRatio",
-      "usage": 15.3
-     }
-    ]
-   },
-   "stats": {
-    "hp": 5378,
-    "atk": 1492,
-    "defense": 1334,
-    "spd": 90.9,
-    "crit_rate": 59.6,
-    "crit_dmg": 187.8,
-    "break_effect": 11.8,
-    "effect_hit": 8,
-    "effect_res": 8.2,
-    "err": 117.9,
-    "heal": 0
-   }
-  },
-  "1404": {
-   "players": 179,
-   "relics": [
-    {
-     "sets": [
-      "122"
-     ],
-     "usage": 86.5
-    },
-    {
-     "sets": [
-      "131"
-     ],
-     "usage": 12.5
-    }
-   ],
-   "ornaments": [
-    {
-     "id": "319",
-     "usage": 94.7
-    }
-   ],
-   "lightCones": [
-    {
-     "id": "23039",
-     "usage": 97.3
-    }
-   ],
-   "main": {
-    "body": [
-     {
-      "stat": "CriticalDamageBase",
-      "usage": 84.2
-     },
-     {
-      "stat": "HPAddedRatio",
-      "usage": 12.7
-     }
-    ],
-    "feet": [
-     {
-      "stat": "HPAddedRatio",
-      "usage": 68.3
-     },
-     {
-      "stat": "SpeedDelta",
-      "usage": 31.7
-     }
-    ],
-    "sphere": [
-     {
-      "stat": "ImaginaryAddedRatio",
-      "usage": 70
-     },
-     {
-      "stat": "HPAddedRatio",
-      "usage": 29.9
-     }
-    ],
-    "rope": [
-     {
-      "stat": "HPAddedRatio",
-      "usage": 99.6
-     }
-    ]
-   },
-   "stats": {
-    "hp": 8515,
-    "atk": 1371,
-    "defense": 666,
-    "spd": 117.1,
-    "crit_rate": 48.7,
-    "crit_dmg": 222.3,
-    "break_effect": 8.5,
-    "effect_hit": 4.3,
-    "effect_res": 4.5,
-    "err": 100.2,
-    "heal": 0
-   }
-  },
-  "1405": {
-   "players": 337,
-   "relics": [
-    {
-     "sets": [
-      "108"
-     ],
-     "usage": 38.1
-    },
-    {
-     "sets": [
-      "122"
-     ],
-     "usage": 27.9
-    },
-    {
-     "sets": [
-      "110"
-     ],
-     "usage": 21
-    },
-    {
-     "sets": [
-      "131"
-     ],
-     "usage": 8.8
-    }
-   ],
-   "ornaments": [
-    {
-     "id": "309",
-     "usage": 86.2
-    },
-    {
-     "id": "314",
-     "usage": 5.3
-    }
-   ],
-   "lightCones": [
-    {
-     "id": "23041",
-     "usage": 65.8
-    },
-    {
-     "id": "23037",
-     "usage": 17.3
-    },
-    {
-     "id": "22004",
-     "usage": 12.5
-    }
-   ],
-   "main": {
-    "body": [
-     {
-      "stat": "CriticalChanceBase",
-      "usage": 76.6
-     },
-     {
-      "stat": "CriticalDamageBase",
-      "usage": 22
-     }
-    ],
-    "feet": [
-     {
-      "stat": "SpeedDelta",
-      "usage": 50.4
-     },
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 49
-     }
-    ],
-    "sphere": [
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 61.4
-     },
-     {
-      "stat": "WindAddedRatio",
-      "usage": 37.9
-     }
-    ],
-    "rope": [
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 93.9
-     }
-    ]
-   },
-   "stats": {
-    "hp": 3036,
-    "atk": 3190,
-    "defense": 1193,
-    "spd": 122.3,
-    "crit_rate": 89.8,
-    "crit_dmg": 141.2,
-    "break_effect": 6.9,
-    "effect_hit": 4.1,
-    "effect_res": 5.9,
-    "err": 101.1,
-    "heal": 0
-   }
-  },
-  "1406": {
-   "players": 154,
-   "relics": [
-    {
-     "sets": [
-      "117"
-     ],
-     "usage": 47.4
-    },
-    {
-     "sets": [
-      "114",
-      "121"
-     ],
-     "usage": 11.8
-    },
-    {
-     "sets": [
-      "132"
-     ],
-     "usage": 9.6
-    },
-    {
-     "sets": [
-      "125",
-      "114"
-     ],
-     "usage": 9.1
-    }
-   ],
-   "ornaments": [
-    {
-     "id": "317",
-     "usage": 47.2
-    },
-    {
-     "id": "311",
-     "usage": 21.9
-    },
-    {
-     "id": "326",
-     "usage": 9.8
-    }
-   ],
-   "lightCones": [
-    {
-     "id": "23043",
-     "usage": 74.5
-    },
-    {
-     "id": "21015",
-     "usage": 16
-    }
-   ],
-   "main": {
-    "body": [
-     {
-      "stat": "CriticalDamageBase",
-      "usage": 67.1
-     },
-     {
-      "stat": "HPAddedRatio",
-      "usage": 11
+      "usage": 24.4
      }
     ],
     "feet": [
@@ -3232,74 +2395,778 @@
     ],
     "sphere": [
      {
-      "stat": "QuantumAddedRatio",
-      "usage": 58.6
+      "stat": "HPAddedRatio",
+      "usage": 32.2
+     },
+     {
+      "stat": "PhysicalAddedRatio",
+      "usage": 25.2
+     },
+     {
+      "stat": "DefenceAddedRatio",
+      "usage": 13.3
+     }
+    ],
+    "rope": [
+     {
+      "stat": "BreakDamageAddedRatioBase",
+      "usage": 99.6
+     }
+    ]
+   },
+   "stats": {
+    "hp": 4162,
+    "atk": 1970,
+    "defense": 1162,
+    "spd": 163.8,
+    "crit_rate": 12.9,
+    "crit_dmg": 66.6,
+    "break_effect": 277.7,
+    "effect_hit": 4.6,
+    "effect_res": 9,
+    "err": 100,
+    "heal": 0
+   }
+  },
+  "1317": {
+   "players": 115,
+   "relics": [
+    {
+     "sets": [
+      "119"
+     ],
+     "usage": 95.3
+    }
+   ],
+   "ornaments": [
+    {
+     "id": "316",
+     "usage": 63.5
+    },
+    {
+     "id": "307",
+     "usage": 36.5
+    }
+   ],
+   "lightCones": [
+    {
+     "id": "23033",
+     "usage": 97.3
+    }
+   ],
+   "main": {
+    "body": [
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 97.5
+     }
+    ],
+    "feet": [
+     {
+      "stat": "SpeedDelta",
+      "usage": 99.7
+     }
+    ],
+    "sphere": [
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 89.8
+     }
+    ],
+    "rope": [
+     {
+      "stat": "BreakDamageAddedRatioBase",
+      "usage": 87.2
+     },
+     {
+      "stat": "SPRatioBase",
+      "usage": 11.5
+     }
+    ]
+   },
+   "stats": {
+    "hp": 3035,
+    "atk": 3287,
+    "defense": 1170,
+    "spd": 159.5,
+    "crit_rate": 10.8,
+    "crit_dmg": 56.3,
+    "break_effect": 239.5,
+    "effect_hit": 8.6,
+    "effect_res": 7.9,
+    "err": 102.4,
+    "heal": 0
+   }
+  },
+  "1321": {
+   "players": 991,
+   "relics": [
+    {
+     "sets": [
+      "119"
+     ],
+     "usage": 92.8
+    },
+    {
+     "sets": [
+      "110"
+     ],
+     "usage": 6
+    }
+   ],
+   "ornaments": [
+    {
+     "id": "316",
+     "usage": 89.4
+    }
+   ],
+   "lightCones": [
+    {
+     "id": "23050",
+     "usage": 82.2
+    },
+    {
+     "id": "21015",
+     "usage": 10.5
+    }
+   ],
+   "main": {
+    "body": [
+     {
+      "stat": "HPAddedRatio",
+      "usage": 57.6
+     },
+     {
+      "stat": "DefenceAddedRatio",
+      "usage": 19.5
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 16.9
-     },
+      "usage": 13.1
+     }
+    ],
+    "feet": [
+     {
+      "stat": "SpeedDelta",
+      "usage": 99
+     }
+    ],
+    "sphere": [
      {
       "stat": "HPAddedRatio",
-      "usage": 14.7
+      "usage": 55.1
+     },
+     {
+      "stat": "DefenceAddedRatio",
+      "usage": 26.8
+     },
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 11.2
+     }
+    ],
+    "rope": [
+     {
+      "stat": "BreakDamageAddedRatioBase",
+      "usage": 68.5
+     },
+     {
+      "stat": "SPRatioBase",
+      "usage": 30.8
+     }
+    ]
+   },
+   "stats": {
+    "hp": 4356,
+    "atk": 1788,
+    "defense": 1525,
+    "spd": 159.1,
+    "crit_rate": 10.5,
+    "crit_dmg": 61.6,
+    "break_effect": 216.6,
+    "effect_hit": 8.6,
+    "effect_res": 28.2,
+    "err": 106.3,
+    "heal": 0.1
+   }
+  },
+  "1401": {
+   "players": 606,
+   "relics": [
+    {
+     "sets": [
+      "122"
+     ],
+     "usage": 97.3
+    }
+   ],
+   "ornaments": [
+    {
+     "id": "314",
+     "usage": 77.9
+    },
+    {
+     "id": "309",
+     "usage": 18.5
+    }
+   ],
+   "lightCones": [
+    {
+     "id": "23037",
+     "usage": 90.3
+    }
+   ],
+   "main": {
+    "body": [
+     {
+      "stat": "CriticalChanceBase",
+      "usage": 60.3
+     },
+     {
+      "stat": "CriticalDamageBase",
+      "usage": 38.6
+     }
+    ],
+    "feet": [
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 77.5
+     },
+     {
+      "stat": "SpeedDelta",
+      "usage": 21.5
+     }
+    ],
+    "sphere": [
+     {
+      "stat": "IceAddedRatio",
+      "usage": 87.9
+     },
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 11
      }
     ],
     "rope": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 69.9
-     },
-     {
-      "stat": "SPRatioBase",
-      "usage": 17
-     },
-     {
-      "stat": "HPAddedRatio",
-      "usage": 10.6
+      "usage": 96.4
      }
     ]
    },
    "stats": {
-    "hp": 2904,
-    "atk": 2311,
-    "defense": 1148,
-    "spd": 185.9,
-    "crit_rate": 34.4,
-    "crit_dmg": 138.9,
-    "break_effect": 11.3,
-    "effect_hit": 24.8,
-    "effect_res": 6.7,
-    "err": 105.5,
+    "hp": 3056,
+    "atk": 3368,
+    "defense": 1063,
+    "spd": 110.2,
+    "crit_rate": 84.7,
+    "crit_dmg": 158.1,
+    "break_effect": 10.9,
+    "effect_hit": 4.3,
+    "effect_res": 4.5,
+    "err": 100.5,
     "heal": 0
    }
   },
-  "1407": {
-   "players": 4666,
+  "1402": {
+   "players": 174,
+   "relics": [
+    {
+     "sets": [
+      "123"
+     ],
+     "usage": 96.7
+    }
+   ],
+   "ornaments": [
+    {
+     "id": "318",
+     "usage": 92.1
+    },
+    {
+     "id": "309",
+     "usage": 5
+    }
+   ],
+   "lightCones": [
+    {
+     "id": "23036",
+     "usage": 95.7
+    }
+   ],
+   "main": {
+    "body": [
+     {
+      "stat": "CriticalChanceBase",
+      "usage": 91.8
+     }
+    ],
+    "feet": [
+     {
+      "stat": "SpeedDelta",
+      "usage": 85.5
+     },
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 14.1
+     }
+    ],
+    "sphere": [
+     {
+      "stat": "ThunderAddedRatio",
+      "usage": 98.1
+     }
+    ],
+    "rope": [
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 65.8
+     },
+     {
+      "stat": "SPRatioBase",
+      "usage": 34.2
+     }
+    ]
+   },
+   "stats": {
+    "hp": 3209,
+    "atk": 2551,
+    "defense": 1089,
+    "spd": 152.6,
+    "crit_rate": 85.5,
+    "crit_dmg": 147.3,
+    "break_effect": 6,
+    "effect_hit": 5.1,
+    "effect_res": 4.7,
+    "err": 106.7,
+    "heal": 0
+   }
+  },
+  "1403": {
+   "players": 1597,
    "relics": [
     {
      "sets": [
       "124"
      ],
-     "usage": 99.2
+     "usage": 70.3
+    },
+    {
+     "sets": [
+      "110"
+     ],
+     "usage": 26.2
     }
    ],
    "ornaments": [
     {
      "id": "319",
-     "usage": 99.6
+     "usage": 65.6
+    },
+    {
+     "id": "308",
+     "usage": 15.9
+    },
+    {
+     "id": "317",
+     "usage": 14.6
     }
    ],
    "lightCones": [
     {
-     "id": "23040",
-     "usage": 95
+     "id": "21018",
+     "usage": 68.2
+    },
+    {
+     "id": "23038",
+     "usage": 29.6
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalDamageBase",
-      "usage": 97
+      "usage": 48.5
+     },
+     {
+      "stat": "CriticalChanceBase",
+      "usage": 43.2
+     }
+    ],
+    "feet": [
+     {
+      "stat": "HPAddedRatio",
+      "usage": 75.5
+     },
+     {
+      "stat": "SpeedDelta",
+      "usage": 24
+     }
+    ],
+    "sphere": [
+     {
+      "stat": "HPAddedRatio",
+      "usage": 86.4
+     },
+     {
+      "stat": "QuantumAddedRatio",
+      "usage": 11.5
+     }
+    ],
+    "rope": [
+     {
+      "stat": "SPRatioBase",
+      "usage": 83.3
+     },
+     {
+      "stat": "HPAddedRatio",
+      "usage": 16.3
+     }
+    ]
+   },
+   "stats": {
+    "hp": 5395,
+    "atk": 1493,
+    "defense": 1329,
+    "spd": 91.6,
+    "crit_rate": 59.8,
+    "crit_dmg": 186.3,
+    "break_effect": 12.2,
+    "effect_hit": 7.8,
+    "effect_res": 8.1,
+    "err": 117.7,
+    "heal": 0
+   }
+  },
+  "1404": {
+   "players": 205,
+   "relics": [
+    {
+     "sets": [
+      "122"
+     ],
+     "usage": 85.3
+    },
+    {
+     "sets": [
+      "131"
+     ],
+     "usage": 14
+    }
+   ],
+   "ornaments": [
+    {
+     "id": "319",
+     "usage": 97.3
+    }
+   ],
+   "lightCones": [
+    {
+     "id": "23039",
+     "usage": 98
+    }
+   ],
+   "main": {
+    "body": [
+     {
+      "stat": "CriticalDamageBase",
+      "usage": 81.2
+     },
+     {
+      "stat": "HPAddedRatio",
+      "usage": 14.6
+     }
+    ],
+    "feet": [
+     {
+      "stat": "HPAddedRatio",
+      "usage": 64.1
+     },
+     {
+      "stat": "SpeedDelta",
+      "usage": 35.8
+     }
+    ],
+    "sphere": [
+     {
+      "stat": "ImaginaryAddedRatio",
+      "usage": 66.4
+     },
+     {
+      "stat": "HPAddedRatio",
+      "usage": 33.6
+     }
+    ],
+    "rope": [
+     {
+      "stat": "HPAddedRatio",
+      "usage": 99.8
+     }
+    ]
+   },
+   "stats": {
+    "hp": 8518,
+    "atk": 1372,
+    "defense": 668,
+    "spd": 118.6,
+    "crit_rate": 47.3,
+    "crit_dmg": 224.4,
+    "break_effect": 6.2,
+    "effect_hit": 6.1,
+    "effect_res": 7.1,
+    "err": 100.1,
+    "heal": 0
+   }
+  },
+  "1405": {
+   "players": 318,
+   "relics": [
+    {
+     "sets": [
+      "108"
+     ],
+     "usage": 33.7
+    },
+    {
+     "sets": [
+      "122"
+     ],
+     "usage": 26.4
+    },
+    {
+     "sets": [
+      "110"
+     ],
+     "usage": 22.4
+    },
+    {
+     "sets": [
+      "131"
+     ],
+     "usage": 10.8
+    }
+   ],
+   "ornaments": [
+    {
+     "id": "309",
+     "usage": 83.7
+    },
+    {
+     "id": "314",
+     "usage": 7.4
+    }
+   ],
+   "lightCones": [
+    {
+     "id": "23041",
+     "usage": 71
+    },
+    {
+     "id": "23037",
+     "usage": 15.6
+    },
+    {
+     "id": "22004",
+     "usage": 9.6
+    }
+   ],
+   "main": {
+    "body": [
+     {
+      "stat": "CriticalChanceBase",
+      "usage": 77.3
+     },
+     {
+      "stat": "CriticalDamageBase",
+      "usage": 20.8
+     }
+    ],
+    "feet": [
+     {
+      "stat": "SpeedDelta",
+      "usage": 52.4
+     },
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 47.2
+     }
+    ],
+    "sphere": [
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 59.2
+     },
+     {
+      "stat": "WindAddedRatio",
+      "usage": 39.3
+     }
+    ],
+    "rope": [
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 89
+     },
+     {
+      "stat": "SPRatioBase",
+      "usage": 10.5
+     }
+    ]
+   },
+   "stats": {
+    "hp": 3033,
+    "atk": 3142,
+    "defense": 1192,
+    "spd": 122.6,
+    "crit_rate": 89.3,
+    "crit_dmg": 140.5,
+    "break_effect": 6.5,
+    "effect_hit": 4,
+    "effect_res": 6.5,
+    "err": 102.2,
+    "heal": 0
+   }
+  },
+  "1406": {
+   "players": 157,
+   "relics": [
+    {
+     "sets": [
+      "117"
+     ],
+     "usage": 56.8
+    },
+    {
+     "sets": [
+      "132"
+     ],
+     "usage": 9.1
+    },
+    {
+     "sets": [
+      "114",
+      "121"
+     ],
+     "usage": 8
+    },
+    {
+     "sets": [
+      "125",
+      "114"
+     ],
+     "usage": 7.2
+    }
+   ],
+   "ornaments": [
+    {
+     "id": "317",
+     "usage": 47.8
+    },
+    {
+     "id": "311",
+     "usage": 22.2
+    },
+    {
+     "id": "326",
+     "usage": 8
+    },
+    {
+     "id": "315",
+     "usage": 5.3
+    }
+   ],
+   "lightCones": [
+    {
+     "id": "23043",
+     "usage": 72.7
+    },
+    {
+     "id": "21015",
+     "usage": 16
+    }
+   ],
+   "main": {
+    "body": [
+     {
+      "stat": "CriticalDamageBase",
+      "usage": 66.9
+     },
+     {
+      "stat": "CriticalChanceBase",
+      "usage": 11.7
+     }
+    ],
+    "feet": [
+     {
+      "stat": "SpeedDelta",
+      "usage": 98.9
+     }
+    ],
+    "sphere": [
+     {
+      "stat": "QuantumAddedRatio",
+      "usage": 61.1
+     },
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 17.3
+     },
+     {
+      "stat": "HPAddedRatio",
+      "usage": 15.5
+     }
+    ],
+    "rope": [
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 71
+     },
+     {
+      "stat": "SPRatioBase",
+      "usage": 19.3
+     }
+    ]
+   },
+   "stats": {
+    "hp": 2876,
+    "atk": 2284,
+    "defense": 1146,
+    "spd": 185.1,
+    "crit_rate": 36.5,
+    "crit_dmg": 139,
+    "break_effect": 11.9,
+    "effect_hit": 25.6,
+    "effect_res": 7.8,
+    "err": 106.4,
+    "heal": 0.3
+   }
+  },
+  "1407": {
+   "players": 5456,
+   "relics": [
+    {
+     "sets": [
+      "124"
+     ],
+     "usage": 98.9
+    }
+   ],
+   "ornaments": [
+    {
+     "id": "319",
+     "usage": 99.7
+    }
+   ],
+   "lightCones": [
+    {
+     "id": "23040",
+     "usage": 96.5
+    }
+   ],
+   "main": {
+    "body": [
+     {
+      "stat": "CriticalDamageBase",
+      "usage": 96.8
      }
     ],
     "feet": [
@@ -3311,28 +3178,28 @@
     "sphere": [
      {
       "stat": "HPAddedRatio",
-      "usage": 80.2
+      "usage": 79.2
      },
      {
       "stat": "QuantumAddedRatio",
-      "usage": 19.6
+      "usage": 20.7
      }
     ],
     "rope": [
      {
       "stat": "HPAddedRatio",
-      "usage": 99.7
+      "usage": 99.8
      }
     ]
    },
    "stats": {
-    "hp": 9101,
-    "atk": 1543,
+    "hp": 9096,
+    "atk": 1539,
     "defense": 1020,
     "spd": 87.4,
-    "crit_rate": 63.7,
-    "crit_dmg": 206.5,
-    "break_effect": 11,
+    "crit_rate": 63.5,
+    "crit_dmg": 206.1,
+    "break_effect": 10.9,
     "effect_hit": 7.3,
     "effect_res": 7.3,
     "err": 100,
@@ -3340,58 +3207,58 @@
    }
   },
   "1408": {
-   "players": 1968,
+   "players": 1851,
    "relics": [
     {
      "sets": [
       "126"
      ],
-     "usage": 82.1
+     "usage": 80
     },
     {
      "sets": [
       "131"
      ],
-     "usage": 16.6
+     "usage": 19
     }
    ],
    "ornaments": [
     {
      "id": "321",
-     "usage": 83.9
+     "usage": 86.1
     },
     {
      "id": "309",
-     "usage": 15.6
+     "usage": 13.5
     }
    ],
    "lightCones": [
     {
      "id": "23044",
-     "usage": 97.6
+     "usage": 97.3
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalChanceBase",
-      "usage": 73.8
+      "usage": 73
      },
      {
       "stat": "CriticalDamageBase",
-      "usage": 26
+      "usage": 26.9
      }
     ],
     "feet": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 95.6
+      "usage": 96.1
      }
     ],
     "sphere": [
      {
       "stat": "PhysicalAddedRatio",
-      "usage": 94.5
+      "usage": 94.8
      }
     ],
     "rope": [
@@ -3402,43 +3269,43 @@
     ]
    },
    "stats": {
-    "hp": 3341,
-    "atk": 3023,
+    "hp": 3367,
+    "atk": 3027,
     "defense": 1249,
     "spd": 115.3,
     "crit_rate": 81,
-    "crit_dmg": 205.2,
-    "break_effect": 8.7,
+    "crit_dmg": 205.6,
+    "break_effect": 7.4,
     "effect_hit": 4.3,
-    "effect_res": 5.1,
+    "effect_res": 4.9,
     "err": 100,
     "heal": 0
    }
   },
   "1409": {
-   "players": 3489,
+   "players": 3811,
    "relics": [
     {
      "sets": [
       "125"
      ],
-     "usage": 96.9
+     "usage": 96.7
     }
    ],
    "ornaments": [
     {
      "id": "320",
-     "usage": 97.9
+     "usage": 97.6
     }
    ],
    "lightCones": [
     {
      "id": "23042",
-     "usage": 87.1
+     "usage": 88.9
     },
     {
      "id": "24005",
-     "usage": 8.4
+     "usage": 7.2
     }
    ],
    "main": {
@@ -3457,251 +3324,251 @@
     "sphere": [
      {
       "stat": "HPAddedRatio",
-      "usage": 99.1
+      "usage": 98.7
      }
     ],
     "rope": [
      {
       "stat": "SPRatioBase",
-      "usage": 92.4
+      "usage": 91.4
      }
     ]
    },
    "stats": {
-    "hp": 4972,
-    "atk": 1358,
-    "defense": 1353,
-    "spd": 208.9,
+    "hp": 5001,
+    "atk": 1360,
+    "defense": 1349,
+    "spd": 208.6,
     "crit_rate": 10.5,
-    "crit_dmg": 87.9,
-    "break_effect": 12.2,
+    "crit_dmg": 87.6,
+    "break_effect": 12.1,
     "effect_hit": 7.8,
-    "effect_res": 33,
-    "err": 118,
+    "effect_res": 32.9,
+    "err": 117.8,
     "heal": 34.6
    }
   },
   "1410": {
-   "players": 1595,
+   "players": 1670,
    "relics": [
     {
      "sets": [
       "116"
-     ],
-     "usage": 99.7
-    }
-   ],
-   "ornaments": [
-    {
-     "id": "322",
-     "usage": 98.8
-    }
-   ],
-   "lightCones": [
-    {
-     "id": "23047",
-     "usage": 59.1
-    },
-    {
-     "id": "21008",
-     "usage": 17.8
-    },
-    {
-     "id": "23022",
-     "usage": 15.8
-    }
-   ],
-   "main": {
-    "body": [
-     {
-      "stat": "StatusProbabilityBase",
-      "usage": 71.6
-     },
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 28.4
-     }
-    ],
-    "feet": [
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 68.7
-     },
-     {
-      "stat": "SpeedDelta",
-      "usage": 31.3
-     }
-    ],
-    "sphere": [
-     {
-      "stat": "PhysicalAddedRatio",
-      "usage": 83.8
-     },
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 16.1
-     }
-    ],
-    "rope": [
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 83.9
-     },
-     {
-      "stat": "SPRatioBase",
-      "usage": 16.1
-     }
-    ]
-   },
-   "stats": {
-    "hp": 3208,
-    "atk": 3509,
-    "defense": 1093,
-    "spd": 143.7,
-    "crit_rate": 9.2,
-    "crit_dmg": 60.4,
-    "break_effect": 12.1,
-    "effect_hit": 124.1,
-    "effect_res": 7.8,
-    "err": 103.1,
-    "heal": 0
-   }
-  },
-  "1412": {
-   "players": 588,
-   "relics": [
-    {
-     "sets": [
-      "121"
-     ],
-     "usage": 91.1
-    },
-    {
-     "sets": [
-      "110"
-     ],
-     "usage": 5.7
-    }
-   ],
-   "ornaments": [
-    {
-     "id": "317",
-     "usage": 78.5
-    },
-    {
-     "id": "308",
-     "usage": 18.5
-    }
-   ],
-   "lightCones": [
-    {
-     "id": "23048",
-     "usage": 38.1
-    },
-    {
-     "id": "22005",
-     "usage": 28.3
-    },
-    {
-     "id": "21018",
-     "usage": 21.8
-    }
-   ],
-   "main": {
-    "body": [
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 96.8
-     }
-    ],
-    "feet": [
-     {
-      "stat": "SpeedDelta",
-      "usage": 64.7
-     },
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 35.3
-     }
-    ],
-    "sphere": [
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 96.1
-     }
-    ],
-    "rope": [
-     {
-      "stat": "SPRatioBase",
-      "usage": 56.5
-     },
-     {
-      "stat": "AttackAddedRatio",
-      "usage": 43.1
-     }
-    ]
-   },
-   "stats": {
-    "hp": 3670,
-    "atk": 4023,
-    "defense": 1120,
-    "spd": 146.2,
-    "crit_rate": 10.8,
-    "crit_dmg": 75,
-    "break_effect": 12.4,
-    "effect_hit": 8.1,
-    "effect_res": 12,
-    "err": 115.9,
-    "heal": 0
-   }
-  },
-  "1413": {
-   "players": 3771,
-   "relics": [
-    {
-     "sets": [
-      "127"
      ],
      "usage": 99.5
     }
    ],
    "ornaments": [
     {
+     "id": "322",
+     "usage": 98.4
+    }
+   ],
+   "lightCones": [
+    {
+     "id": "23047",
+     "usage": 60.3
+    },
+    {
+     "id": "23022",
+     "usage": 17.8
+    },
+    {
+     "id": "21008",
+     "usage": 14.4
+    }
+   ],
+   "main": {
+    "body": [
+     {
+      "stat": "StatusProbabilityBase",
+      "usage": 73.6
+     },
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 26.4
+     }
+    ],
+    "feet": [
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 64.7
+     },
+     {
+      "stat": "SpeedDelta",
+      "usage": 35.3
+     }
+    ],
+    "sphere": [
+     {
+      "stat": "PhysicalAddedRatio",
+      "usage": 81.9
+     },
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 17.9
+     }
+    ],
+    "rope": [
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 82
+     },
+     {
+      "stat": "SPRatioBase",
+      "usage": 17.9
+     }
+    ]
+   },
+   "stats": {
+    "hp": 3202,
+    "atk": 3472,
+    "defense": 1093,
+    "spd": 144.9,
+    "crit_rate": 9.4,
+    "crit_dmg": 60,
+    "break_effect": 11.7,
+    "effect_hit": 123.9,
+    "effect_res": 7.8,
+    "err": 103.5,
+    "heal": 0
+   }
+  },
+  "1412": {
+   "players": 518,
+   "relics": [
+    {
+     "sets": [
+      "121"
+     ],
+     "usage": 90.4
+    },
+    {
+     "sets": [
+      "110"
+     ],
+     "usage": 5.3
+    }
+   ],
+   "ornaments": [
+    {
+     "id": "317",
+     "usage": 77.2
+    },
+    {
+     "id": "308",
+     "usage": 20.2
+    }
+   ],
+   "lightCones": [
+    {
+     "id": "23048",
+     "usage": 46.7
+    },
+    {
+     "id": "22005",
+     "usage": 22
+    },
+    {
+     "id": "21018",
+     "usage": 19.9
+    }
+   ],
+   "main": {
+    "body": [
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 97.2
+     }
+    ],
+    "feet": [
+     {
+      "stat": "SpeedDelta",
+      "usage": 65.6
+     },
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 34.4
+     }
+    ],
+    "sphere": [
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 95.6
+     }
+    ],
+    "rope": [
+     {
+      "stat": "SPRatioBase",
+      "usage": 55.5
+     },
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 44
+     }
+    ]
+   },
+   "stats": {
+    "hp": 3661,
+    "atk": 4029,
+    "defense": 1105,
+    "spd": 146.7,
+    "crit_rate": 10.8,
+    "crit_dmg": 76.8,
+    "break_effect": 12.9,
+    "effect_hit": 8.2,
+    "effect_res": 12,
+    "err": 115.8,
+    "heal": 0
+   }
+  },
+  "1413": {
+   "players": 4112,
+   "relics": [
+    {
+     "sets": [
+      "127"
+     ],
+     "usage": 99.4
+    }
+   ],
+   "ornaments": [
+    {
      "id": "319",
-     "usage": 96.8
+     "usage": 96.2
     }
    ],
    "lightCones": [
     {
      "id": "23049",
-     "usage": 78.4
+     "usage": 80.7
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalDamageBase",
-      "usage": 97.1
+      "usage": 96.9
      }
     ],
     "feet": [
      {
       "stat": "HPAddedRatio",
-      "usage": 73.3
+      "usage": 71.9
      },
      {
       "stat": "SpeedDelta",
-      "usage": 26.7
+      "usage": 28
      }
     ],
     "sphere": [
      {
       "stat": "IceAddedRatio",
-      "usage": 60
+      "usage": 60.2
      },
      {
       "stat": "HPAddedRatio",
-      "usage": 39.9
+      "usage": 39.6
      }
     ],
     "rope": [
@@ -3711,17 +3578,17 @@
      },
      {
       "stat": "SPRatioBase",
-      "usage": 10.8
+      "usage": 10.7
      }
     ]
    },
    "stats": {
-    "hp": 7376,
-    "atk": 1558,
-    "defense": 1183,
-    "spd": 108.1,
-    "crit_rate": 64.9,
-    "crit_dmg": 203.8,
+    "hp": 7348,
+    "atk": 1561,
+    "defense": 1184,
+    "spd": 108.3,
+    "crit_rate": 64.8,
+    "crit_dmg": 203.1,
     "break_effect": 11,
     "effect_hit": 7.3,
     "effect_res": 7.3,
@@ -3730,56 +3597,56 @@
    }
   },
   "1414": {
-   "players": 1088,
+   "players": 1107,
    "relics": [
     {
      "sets": [
       "128"
      ],
-     "usage": 94.5
+     "usage": 93.2
     }
    ],
    "ornaments": [
     {
      "id": "317",
-     "usage": 93.6
+     "usage": 92.5
     }
    ],
    "lightCones": [
     {
      "id": "23051",
-     "usage": 39.6
+     "usage": 46.2
     },
     {
      "id": "21053",
-     "usage": 11.3
+     "usage": 10.7
     },
     {
      "id": "23002",
-     "usage": 6.2
+     "usage": 5.3
     }
    ],
    "main": {
     "body": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 97.8
+      "usage": 98.2
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 86.2
+      "usage": 85.2
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 13.8
+      "usage": 14.7
      }
     ],
     "sphere": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 97.7
+      "usage": 98.4
      }
     ],
     "rope": [
@@ -3789,89 +3656,89 @@
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 18.2
+      "usage": 18.1
      }
     ]
    },
    "stats": {
-    "hp": 3188,
-    "atk": 3909,
-    "defense": 1763,
-    "spd": 151.4,
-    "crit_rate": 11.3,
+    "hp": 3182,
+    "atk": 3912,
+    "defense": 1770,
+    "spd": 150.4,
+    "crit_rate": 11.2,
     "crit_dmg": 63,
-    "break_effect": 14.4,
+    "break_effect": 15.5,
     "effect_hit": 8.2,
-    "effect_res": 11.2,
+    "effect_res": 11.4,
     "err": 120.7,
-    "heal": 0.1
+    "heal": 0.2
    }
   },
   "1415": {
-   "players": 4007,
+   "players": 4364,
    "relics": [
     {
      "sets": [
       "127"
      ],
-     "usage": 77.8
+     "usage": 79.6
     },
     {
      "sets": [
       "114",
       "121"
      ],
-     "usage": 7.3
+     "usage": 6.4
     },
     {
      "sets": [
       "125",
       "114"
      ],
-     "usage": 6.7
+     "usage": 5.9
     }
    ],
    "ornaments": [
     {
      "id": "323",
-     "usage": 77
+     "usage": 78
     },
     {
      "id": "308",
-     "usage": 17.2
+     "usage": 15.5
     }
    ],
    "lightCones": [
     {
      "id": "23052",
-     "usage": 59.8
+     "usage": 66.2
     },
     {
      "id": "24005",
-     "usage": 32.7
+     "usage": 27.4
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalDamageBase",
-      "usage": 83.1
+      "usage": 83.4
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 99.7
+      "usage": 99.6
      }
     ],
     "sphere": [
      {
       "stat": "HPAddedRatio",
-      "usage": 62.8
+      "usage": 63.4
      },
      {
       "stat": "IceAddedRatio",
-      "usage": 35.3
+      "usage": 34.9
      }
     ],
     "rope": [
@@ -3882,172 +3749,172 @@
     ]
    },
    "stats": {
-    "hp": 6039,
-    "atk": 1412,
-    "defense": 1194,
-    "spd": 184.4,
-    "crit_rate": 42.1,
-    "crit_dmg": 181.4,
-    "break_effect": 11.5,
-    "effect_hit": 7.5,
-    "effect_res": 7.3,
-    "err": 100.9,
+    "hp": 6036,
+    "atk": 1416,
+    "defense": 1190,
+    "spd": 184,
+    "crit_rate": 42.3,
+    "crit_dmg": 181.6,
+    "break_effect": 11.2,
+    "effect_hit": 7.7,
+    "effect_res": 7.7,
+    "err": 100.8,
     "heal": 0
    }
   },
   "1501": {
-   "players": 3062,
+   "players": 2995,
    "relics": [
     {
      "sets": [
       "129"
      ],
-     "usage": 98.4
+     "usage": 96.1
     }
    ],
    "ornaments": [
     {
      "id": "324",
-     "usage": 88.7
+     "usage": 86.1
     },
     {
      "id": "325",
-     "usage": 7.7
+     "usage": 7.9
     }
    ],
    "lightCones": [
     {
      "id": "23053",
-     "usage": 69.3
+     "usage": 75.2
     },
     {
      "id": "21064",
-     "usage": 18.3
+     "usage": 13.5
     },
     {
      "id": "21065",
-     "usage": 8.7
+     "usage": 6.3
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalChanceBase",
-      "usage": 93.8
+      "usage": 93.6
      }
     ],
     "feet": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 54.6
+      "usage": 58
      },
      {
       "stat": "SpeedDelta",
-      "usage": 45.1
+      "usage": 41.8
      }
     ],
     "sphere": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 96.9
+      "usage": 96.3
      }
     ],
     "rope": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 63.1
+      "usage": 63.8
      },
      {
       "stat": "SPRatioBase",
-      "usage": 36.2
+      "usage": 35.5
      }
     ]
    },
    "stats": {
-    "hp": 3068,
-    "atk": 2958,
-    "defense": 1055,
-    "spd": 125.9,
-    "crit_rate": 83.8,
-    "crit_dmg": 207.2,
+    "hp": 3052,
+    "atk": 2967,
+    "defense": 1057,
+    "spd": 125.4,
+    "crit_rate": 83.7,
+    "crit_dmg": 207.1,
     "break_effect": 11,
     "effect_hit": 7.3,
     "effect_res": 7.3,
-    "err": 107.1,
+    "err": 107,
     "heal": 0
    }
   },
   "1502": {
-   "players": 4069,
+   "players": 4274,
    "relics": [
     {
      "sets": [
       "130"
      ],
-     "usage": 98
+     "usage": 97.6
     }
    ],
    "ornaments": [
     {
      "id": "317",
-     "usage": 67.1
+     "usage": 60.9
     },
     {
      "id": "308",
-     "usage": 29.6
+     "usage": 35.4
     }
    ],
    "lightCones": [
     {
      "id": "23054",
-     "usage": 60.3
+     "usage": 64.2
     },
     {
      "id": "21064",
-     "usage": 36.4
+     "usage": 32.2
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalChanceBase",
-      "usage": 68
+      "usage": 66.9
      },
      {
       "stat": "CriticalDamageBase",
-      "usage": 28.6
+      "usage": 29.5
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 99.9
+      "usage": 99.8
      }
     ],
     "sphere": [
      {
       "stat": "HPAddedRatio",
-      "usage": 59
+      "usage": 59.2
      },
      {
       "stat": "DefenceAddedRatio",
-      "usage": 20.8
+      "usage": 21.1
      }
     ],
     "rope": [
      {
       "stat": "SPRatioBase",
-      "usage": 99
+      "usage": 98.8
      }
     ]
    },
    "stats": {
-    "hp": 3859,
-    "atk": 1502,
-    "defense": 1393,
-    "spd": 186,
-    "crit_rate": 65.2,
-    "crit_dmg": 109.3,
+    "hp": 3860,
+    "atk": 1500,
+    "defense": 1392,
+    "spd": 186.3,
+    "crit_rate": 65.5,
+    "crit_dmg": 109.6,
     "break_effect": 11.7,
     "effect_hit": 7.8,
     "effect_res": 7.8,
@@ -4056,99 +3923,99 @@
    }
   },
   "1503": {
-   "players": 2475,
+   "players": 2684,
    "relics": [
     {
      "sets": [
       "133"
      ],
-     "usage": 75
+     "usage": 72.9
     },
     {
      "sets": [
       "110"
      ],
-     "usage": 17.8
+     "usage": 21.2
     }
    ],
    "ornaments": [
     {
      "id": "308",
-     "usage": 81.8
+     "usage": 83.4
     },
     {
      "id": "310",
-     "usage": 12.7
+     "usage": 11.1
     }
    ],
    "lightCones": [
     {
      "id": "21064",
-     "usage": 72.9
+     "usage": 69.3
     },
     {
      "id": "23055",
-     "usage": 22
+     "usage": 24
     }
    ],
    "main": {
     "body": [
      {
       "stat": "HealRatioBase",
-      "usage": 63.5
+      "usage": 64.6
      },
      {
       "stat": "DefenceAddedRatio",
-      "usage": 35.7
+      "usage": 34.5
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 99
+      "usage": 99.1
      }
     ],
     "sphere": [
      {
       "stat": "DefenceAddedRatio",
-      "usage": 97.9
+      "usage": 98
      }
     ],
     "rope": [
      {
       "stat": "SPRatioBase",
-      "usage": 97.4
+      "usage": 96.9
      }
     ]
    },
    "stats": {
-    "hp": 3226,
-    "atk": 1455,
-    "defense": 3153,
-    "spd": 165.2,
+    "hp": 3232,
+    "atk": 1461,
+    "defense": 3111,
+    "spd": 166.3,
     "crit_rate": 10.8,
     "crit_dmg": 61.7,
-    "break_effect": 16,
-    "effect_hit": 8.4,
-    "effect_res": 22.1,
-    "err": 123.3,
-    "heal": 22
+    "break_effect": 12.3,
+    "effect_hit": 8.2,
+    "effect_res": 21.9,
+    "err": 123.2,
+    "heal": 22.3
    }
   },
   "1504": {
-   "players": 1413,
+   "players": 1421,
    "relics": [
     {
      "sets": [
       "115"
      ],
-     "usage": 87.7
+     "usage": 79.8
     },
     {
      "sets": [
       "110"
      ],
-     "usage": 8.1
+     "usage": 15.5
     }
    ],
    "ornaments": [
@@ -4158,77 +4025,77 @@
     },
     {
      "id": "315",
-     "usage": 23.7
+     "usage": 22.3
     }
    ],
    "lightCones": [
     {
      "id": "23056",
-     "usage": 48
+     "usage": 50.5
     },
     {
      "id": "23016",
-     "usage": 26
+     "usage": 25.6
     },
     {
      "id": "24001",
-     "usage": 15
+     "usage": 13.9
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalChanceBase",
-      "usage": 92.3
+      "usage": 91.5
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 59.6
+      "usage": 60.5
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 40.1
+      "usage": 39.1
      }
     ],
     "sphere": [
      {
       "stat": "ThunderAddedRatio",
-      "usage": 64.8
+      "usage": 65.5
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 32.2
+      "usage": 31.6
      }
     ],
     "rope": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 86.2
+      "usage": 84.3
      },
      {
       "stat": "SPRatioBase",
-      "usage": 12.5
+      "usage": 14.3
      }
     ]
    },
    "stats": {
     "hp": 2691,
-    "atk": 3121,
-    "defense": 1029,
-    "spd": 129,
-    "crit_rate": 90.7,
-    "crit_dmg": 164.7,
-    "break_effect": 11.3,
+    "atk": 3099,
+    "defense": 1031,
+    "spd": 129.6,
+    "crit_rate": 90.4,
+    "crit_dmg": 164.1,
+    "break_effect": 11,
     "effect_hit": 7.3,
     "effect_res": 7.3,
-    "err": 102.5,
+    "err": 102.9,
     "heal": 0
    }
   },
   "1505": {
-   "players": 2371,
+   "players": 2511,
    "relics": [
     {
      "sets": [
@@ -4246,104 +4113,100 @@
    "lightCones": [
     {
      "id": "23058",
-     "usage": 79.2
+     "usage": 78.5
     },
     {
      "id": "21064",
-     "usage": 8.5
+     "usage": 7
     },
     {
      "id": "21065",
-     "usage": 5.6
+     "usage": 5.8
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalDamageBase",
-      "usage": 93
+      "usage": 92.7
      }
     ],
     "feet": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 55.7
+      "usage": 55.6
      },
      {
       "stat": "SpeedDelta",
-      "usage": 31
+      "usage": 32.4
      }
     ],
     "sphere": [
      {
       "stat": "PhysicalAddedRatio",
-      "usage": 45
+      "usage": 45.3
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 35.6
+      "usage": 36.2
      },
      {
       "stat": "HPAddedRatio",
-      "usage": 10.5
+      "usage": 10.1
      }
     ],
     "rope": [
      {
       "stat": "SPRatioBase",
-      "usage": 96
+      "usage": 95.4
      }
     ]
    },
    "stats": {
-    "hp": 2994,
-    "atk": 2518,
-    "defense": 1064,
-    "spd": 121.5,
+    "hp": 2983,
+    "atk": 2519,
+    "defense": 1059,
+    "spd": 123.2,
     "crit_rate": 64.6,
-    "crit_dmg": 265.9,
-    "break_effect": 10.7,
-    "effect_hit": 6.9,
-    "effect_res": 7.3,
-    "err": 118.7,
+    "crit_dmg": 260.8,
+    "break_effect": 10.9,
+    "effect_hit": 7.1,
+    "effect_res": 6.6,
+    "err": 118.5,
     "heal": 0
    }
   },
   "1506": {
-   "players": 5666,
+   "players": 6156,
    "relics": [
     {
      "sets": [
       "129"
      ],
-     "usage": 99.6
+     "usage": 99.5
     }
    ],
    "ornaments": [
     {
      "id": "325",
-     "usage": 99.9
+     "usage": 99.8
     }
    ],
    "lightCones": [
     {
      "id": "23057",
-     "usage": 88.6
-    },
-    {
-     "id": "21064",
-     "usage": 7
+     "usage": 91.3
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalChanceBase",
-      "usage": 83.2
+      "usage": 83.1
      },
      {
       "stat": "CriticalDamageBase",
-      "usage": 16.7
+      "usage": 16.8
      }
     ],
     "feet": [
@@ -4355,533 +4218,457 @@
     "sphere": [
      {
       "stat": "HPAddedRatio",
-      "usage": 49.6
+      "usage": 50.5
      },
      {
       "stat": "DefenceAddedRatio",
-      "usage": 29.3
+      "usage": 28.8
      }
     ],
     "rope": [
      {
       "stat": "HPAddedRatio",
-      "usage": 51.4
+      "usage": 51.5
      },
      {
       "stat": "DefenceAddedRatio",
-      "usage": 33.9
+      "usage": 34
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 11.2
+      "usage": 10.9
      }
     ]
    },
    "stats": {
-    "hp": 4101,
-    "atk": 1351,
-    "defense": 1734,
+    "hp": 4112,
+    "atk": 1352,
+    "defense": 1732,
     "spd": 195.7,
-    "crit_rate": 80.1,
-    "crit_dmg": 138.5,
+    "crit_rate": 80.2,
+    "crit_dmg": 138.9,
     "break_effect": 10.4,
-    "effect_hit": 4.3,
-    "effect_res": 6.9,
+    "effect_hit": 5.6,
+    "effect_res": 6.3,
     "err": 100.2,
     "heal": 0
    }
   },
   "1507": {
-   "players": 2806,
+   "players": 3008,
    "relics": [
     {
      "sets": [
       "132"
      ],
-     "usage": 77.7
+     "usage": 70.5
     },
     {
      "sets": [
       "110"
      ],
-     "usage": 19.9
+     "usage": 27.3
     }
    ],
    "ornaments": [
     {
-     "id": "319",
-     "usage": 51.4
+     "id": "308",
+     "usage": 48
     },
     {
-     "id": "308",
-     "usage": 43.3
+     "id": "319",
+     "usage": 47
     }
    ],
    "lightCones": [
     {
-     "id": "23059",
-     "usage": 37.3
+     "id": "22000",
+     "usage": 38.6
     },
     {
-     "id": "22000",
-     "usage": 36.3
+     "id": "23059",
+     "usage": 37.2
     },
     {
      "id": "21015",
-     "usage": 8.5
+     "usage": 8
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalChanceBase",
-      "usage": 83.2
+      "usage": 82.4
      },
      {
       "stat": "CriticalDamageBase",
-      "usage": 14.8
+      "usage": 15.1
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 91
+      "usage": 91.2
      }
     ],
     "sphere": [
      {
       "stat": "HPAddedRatio",
-      "usage": 82.7
+      "usage": 82.4
      },
      {
       "stat": "FireAddedRatio",
-      "usage": 16.9
+      "usage": 17.2
      }
     ],
     "rope": [
      {
       "stat": "SPRatioBase",
-      "usage": 65.9
+      "usage": 68.3
      },
      {
       "stat": "HPAddedRatio",
-      "usage": 33.8
+      "usage": 31.3
      }
     ]
    },
    "stats": {
-    "hp": 6362,
-    "atk": 1478,
-    "defense": 1047,
-    "spd": 144.1,
-    "crit_rate": 76.5,
-    "crit_dmg": 124.5,
-    "break_effect": 10.9,
-    "effect_hit": 18.4,
-    "effect_res": 7.2,
-    "err": 115,
-    "heal": 0
+    "hp": 6236,
+    "atk": 1475,
+    "defense": 1040,
+    "spd": 145.2,
+    "crit_rate": 75.7,
+    "crit_dmg": 122.8,
+    "break_effect": 11,
+    "effect_hit": 21.6,
+    "effect_res": 7.3,
+    "err": 115.7,
+    "heal": 0.1
    }
   },
   "1508": {
-   "players": 932,
+   "players": 843,
    "relics": [
     {
      "sets": [
       "108"
      ],
-     "usage": 63.8
+     "usage": 63.5
     },
     {
      "sets": [
       "122"
      ],
-     "usage": 13.8
+     "usage": 14
     },
     {
      "sets": [
       "110"
      ],
-     "usage": 8.9
+     "usage": 9.2
     }
    ],
    "ornaments": [
     {
      "id": "324",
-     "usage": 35.1
+     "usage": 35.8
     },
     {
      "id": "312",
-     "usage": 26.9
+     "usage": 25.3
     },
     {
      "id": "317",
-     "usage": 14.6
+     "usage": 14.7
     },
     {
      "id": "326",
-     "usage": 13.3
+     "usage": 12.4
     }
    ],
    "lightCones": [
     {
      "id": "23061",
-     "usage": 52
+     "usage": 57.4
     },
     {
      "id": "24004",
-     "usage": 19.2
+     "usage": 16.4
     },
     {
      "id": "23037",
-     "usage": 11.6
+     "usage": 9.8
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalChanceBase",
-      "usage": 88.3
+      "usage": 87.5
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 86.9
+      "usage": 86
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 12.7
+      "usage": 13.6
      }
     ],
     "sphere": [
      {
       "stat": "QuantumAddedRatio",
-      "usage": 74.2
+      "usage": 75.8
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 18.7
+      "usage": 17.9
      }
     ],
     "rope": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 50.3
+      "usage": 51.8
      },
      {
       "stat": "SPRatioBase",
-      "usage": 48.5
+      "usage": 46.9
      }
     ]
    },
    "stats": {
-    "hp": 2901,
-    "atk": 2659,
-    "defense": 1120,
-    "spd": 139.2,
-    "crit_rate": 84.2,
-    "crit_dmg": 155.6,
-    "break_effect": 11.1,
-    "effect_hit": 7.8,
-    "effect_res": 7.4,
-    "err": 111.3,
+    "hp": 2891,
+    "atk": 2664,
+    "defense": 1119,
+    "spd": 138.7,
+    "crit_rate": 84.3,
+    "crit_dmg": 157.6,
+    "break_effect": 11.2,
+    "effect_hit": 7.6,
+    "effect_res": 7.6,
+    "err": 110.8,
     "heal": 0
    }
   },
   "1509": {
-   "players": 633,
+   "players": 593,
    "relics": [
     {
      "sets": [
       "122"
      ],
-     "usage": 85.6
+     "usage": 83.4
+    },
+    {
+     "sets": [
+      "110"
+     ],
+     "usage": 5.9
     }
    ],
    "ornaments": [
     {
      "id": "328",
-     "usage": 82.9
+     "usage": 82.6
     },
     {
      "id": "314",
-     "usage": 7.4
+     "usage": 6.8
     }
    ],
    "lightCones": [
     {
      "id": "23062",
-     "usage": 66.1
+     "usage": 71.6
     },
     {
      "id": "24000",
-     "usage": 20.6
+     "usage": 17.1
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalChanceBase",
-      "usage": 85
+      "usage": 84.5
      },
      {
       "stat": "CriticalDamageBase",
-      "usage": 14.4
+      "usage": 14.7
      }
     ],
     "feet": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 76.7
+      "usage": 78.4
      },
      {
       "stat": "SpeedDelta",
-      "usage": 23.2
+      "usage": 20.9
      }
     ],
     "sphere": [
      {
       "stat": "ThunderAddedRatio",
-      "usage": 86.3
+      "usage": 87.4
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 12.4
+      "usage": 11.4
      }
     ],
     "rope": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 89.1
+      "usage": 89
      },
      {
       "stat": "SPRatioBase",
-      "usage": 10.4
+      "usage": 10.6
      }
     ]
    },
    "stats": {
-    "hp": 3075,
-    "atk": 3430,
-    "defense": 1111,
+    "hp": 3103,
+    "atk": 3486,
+    "defense": 1115,
     "spd": 104,
-    "crit_rate": 96.6,
-    "crit_dmg": 135.3,
-    "break_effect": 11.2,
-    "effect_hit": 5.6,
+    "crit_rate": 97.1,
+    "crit_dmg": 134.2,
+    "break_effect": 11.1,
+    "effect_hit": 5.7,
     "effect_res": 7.3,
     "err": 110.1,
     "heal": 0
    }
   },
   "1510": {
-   "players": 2418,
+   "players": 2373,
    "relics": [
     {
      "sets": [
       "131"
      ],
-     "usage": 97.9
+     "usage": 98.2
     }
    ],
    "ornaments": [
     {
      "id": "327",
-     "usage": 94.7
+     "usage": 95.3
     }
    ],
    "lightCones": [
     {
      "id": "23060",
-     "usage": 80.8
+     "usage": 81.1
     },
     {
      "id": "23037",
-     "usage": 7.9
+     "usage": 6.9
     },
     {
      "id": "23000",
-     "usage": 5.9
+     "usage": 5.8
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalChanceBase",
-      "usage": 81.8
+      "usage": 81.4
      },
      {
       "stat": "CriticalDamageBase",
-      "usage": 18
+      "usage": 18.4
      }
     ],
     "feet": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 88.5
+      "usage": 88.7
      },
      {
       "stat": "SpeedDelta",
-      "usage": 11.3
+      "usage": 11.2
      }
     ],
     "sphere": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 60.8
+      "usage": 59.5
      },
      {
       "stat": "FireAddedRatio",
-      "usage": 39
+      "usage": 40.5
      }
     ],
     "rope": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 84.8
+      "usage": 84.5
      },
      {
       "stat": "SPRatioBase",
-      "usage": 15.1
+      "usage": 15.5
      }
     ]
    },
    "stats": {
-    "hp": 2973,
-    "atk": 4012,
-    "defense": 1161,
+    "hp": 2974,
+    "atk": 3998,
+    "defense": 1158,
     "spd": 102.9,
-    "crit_rate": 86.9,
-    "crit_dmg": 140.4,
-    "break_effect": 11,
+    "crit_rate": 87,
+    "crit_dmg": 140.8,
+    "break_effect": 10.9,
     "effect_hit": 7.3,
     "effect_res": 7.3,
-    "err": 102.9,
+    "err": 103,
     "heal": 0
    }
   },
-  "1512": {
-   "players": 2295,
+  "1511": {
+   "players": 3738,
    "relics": [
     {
      "sets": [
-      "127"
+      "133"
      ],
-     "usage": 96.9
+     "usage": 96.6
     }
    ],
    "ornaments": [
     {
-     "id": "323",
-     "usage": 79.9
-    },
-    {
-     "id": "308",
-     "usage": 14.8
+     "id": "329",
+     "usage": 96.7
     }
    ],
    "lightCones": [
     {
-     "id": "24005",
-     "usage": 34.8
-    },
-    {
-     "id": "23063",
-     "usage": 27.2
-    },
-    {
-     "id": "21054",
-     "usage": 25.7
-    }
-   ],
-   "main": {
-    "body": [
-     {
-      "stat": "HPAddedRatio",
-      "usage": 73.9
-     },
-     {
-      "stat": "CriticalDamageBase",
-      "usage": 24.3
-     }
-    ],
-    "feet": [
-     {
-      "stat": "SpeedDelta",
-      "usage": 92.7
-     }
-    ],
-    "sphere": [
-     {
-      "stat": "HPAddedRatio",
-      "usage": 94.1
-     }
-    ],
-    "rope": [
-     {
-      "stat": "SPRatioBase",
-      "usage": 87.2
-     },
-     {
-      "stat": "HPAddedRatio",
-      "usage": 12.6
-     }
-    ]
-   },
-   "stats": {
-    "hp": 6381,
-    "atk": 1654,
-    "defense": 1056,
-    "spd": 160.9,
-    "crit_rate": 44.3,
-    "crit_dmg": 104.5,
-    "break_effect": 11.7,
-    "effect_hit": 7.8,
-    "effect_res": 7.8,
-    "err": 118,
-    "heal": 0
-   }
-  },
-  "1513": {
-   "players": 1285,
-   "relics": [
-    {
-     "sets": [
-      "129"
-     ],
-     "usage": 96.9
-    }
-   ],
-   "ornaments": [
-    {
-     "id": "325",
-     "usage": 99.6
-    }
-   ],
-   "lightCones": [
-    {
-     "id": "23064",
-     "usage": 45.5
-    },
-    {
-     "id": "21065",
-     "usage": 25.4
+     "id": "23065",
+     "usage": 45.2
     },
     {
      "id": "21064",
-     "usage": 19.2
+     "usage": 42.3
+    },
+    {
+     "id": "22007",
+     "usage": 5.7
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalChanceBase",
-      "usage": 79.8
+      "usage": 83.5
      },
      {
       "stat": "CriticalDamageBase",
-      "usage": 20.2
+      "usage": 15.9
      }
     ],
     "feet": [
@@ -4892,36 +4679,200 @@
     ],
     "sphere": [
      {
-      "stat": "QuantumAddedRatio",
-      "usage": 35.8
+      "stat": "HPAddedRatio",
+      "usage": 51.9
      },
+     {
+      "stat": "DefenceAddedRatio",
+      "usage": 35.6
+     }
+    ],
+    "rope": [
      {
       "stat": "HPAddedRatio",
-      "usage": 28
+      "usage": 50.9
      },
      {
-      "stat": "AttackAddedRatio",
-      "usage": 13.4
+      "stat": "DefenceAddedRatio",
+      "usage": 41.5
+     }
+    ]
+   },
+   "stats": {
+    "hp": 3815,
+    "atk": 1763,
+    "defense": 1559,
+    "spd": 165.2,
+    "crit_rate": 72.9,
+    "crit_dmg": 153.7,
+    "break_effect": 11.7,
+    "effect_hit": 7.8,
+    "effect_res": 8.2,
+    "err": 100.3,
+    "heal": 0
+   }
+  },
+  "1512": {
+   "players": 2138,
+   "relics": [
+    {
+     "sets": [
+      "127"
+     ],
+     "usage": 96.8
+    }
+   ],
+   "ornaments": [
+    {
+     "id": "323",
+     "usage": 77.8
+    },
+    {
+     "id": "308",
+     "usage": 16.7
+    }
+   ],
+   "lightCones": [
+    {
+     "id": "24005",
+     "usage": 33.8
+    },
+    {
+     "id": "23063",
+     "usage": 31.6
+    },
+    {
+     "id": "21054",
+     "usage": 23.4
+    }
+   ],
+   "main": {
+    "body": [
+     {
+      "stat": "HPAddedRatio",
+      "usage": 76.8
+     },
+     {
+      "stat": "CriticalDamageBase",
+      "usage": 21.5
+     }
+    ],
+    "feet": [
+     {
+      "stat": "SpeedDelta",
+      "usage": 91.8
+     }
+    ],
+    "sphere": [
+     {
+      "stat": "HPAddedRatio",
+      "usage": 94.4
      }
     ],
     "rope": [
      {
       "stat": "SPRatioBase",
-      "usage": 94
+      "usage": 87.5
+     },
+     {
+      "stat": "HPAddedRatio",
+      "usage": 12.3
      }
     ]
    },
    "stats": {
-    "hp": 3174,
-    "atk": 1561,
-    "defense": 1261,
-    "spd": 163.1,
-    "crit_rate": 96.9,
-    "crit_dmg": 143.2,
-    "break_effect": 10.4,
-    "effect_hit": 7.2,
-    "effect_res": 7.3,
-    "err": 118.3,
+    "hp": 6403,
+    "atk": 1651,
+    "defense": 1046,
+    "spd": 161.1,
+    "crit_rate": 43.9,
+    "crit_dmg": 102.8,
+    "break_effect": 11.7,
+    "effect_hit": 7.8,
+    "effect_res": 7.8,
+    "err": 118.1,
+    "heal": 0
+   }
+  },
+  "1513": {
+   "players": 1276,
+   "relics": [
+    {
+     "sets": [
+      "129"
+     ],
+     "usage": 96.2
+    }
+   ],
+   "ornaments": [
+    {
+     "id": "325",
+     "usage": 99.5
+    }
+   ],
+   "lightCones": [
+    {
+     "id": "23064",
+     "usage": 52.1
+    },
+    {
+     "id": "21065",
+     "usage": 22.3
+    },
+    {
+     "id": "21064",
+     "usage": 16.2
+    }
+   ],
+   "main": {
+    "body": [
+     {
+      "stat": "CriticalChanceBase",
+      "usage": 79.8
+     },
+     {
+      "stat": "CriticalDamageBase",
+      "usage": 20
+     }
+    ],
+    "feet": [
+     {
+      "stat": "SpeedDelta",
+      "usage": 99.9
+     }
+    ],
+    "sphere": [
+     {
+      "stat": "QuantumAddedRatio",
+      "usage": 36.6
+     },
+     {
+      "stat": "HPAddedRatio",
+      "usage": 28.4
+     },
+     {
+      "stat": "AttackAddedRatio",
+      "usage": 13.2
+     }
+    ],
+    "rope": [
+     {
+      "stat": "SPRatioBase",
+      "usage": 94.4
+     }
+    ]
+   },
+   "stats": {
+    "hp": 3249,
+    "atk": 1560,
+    "defense": 1258,
+    "spd": 163.8,
+    "crit_rate": 97.1,
+    "crit_dmg": 144.4,
+    "break_effect": 9.5,
+    "effect_hit": 6.4,
+    "effect_res": 6.9,
+    "err": 118.4,
     "heal": 0
    }
   },
@@ -4932,136 +4883,140 @@
      "sets": [
       "118"
      ],
-     "usage": 80.5
+     "usage": 76.9
     },
     {
      "sets": [
       "110"
      ],
-     "usage": 11.5
+     "usage": 14.5
     }
    ],
    "ornaments": [
     {
-     "id": "307",
-     "usage": 34.8
+     "id": "308",
+     "usage": 35.7
     },
     {
-     "id": "308",
-     "usage": 34
+     "id": "307",
+     "usage": 33
     },
     {
      "id": "316",
-     "usage": 21.7
+     "usage": 22.2
     }
    ],
    "lightCones": [
     {
      "id": "21018",
-     "usage": 81.6
+     "usage": 78.9
     },
     {
      "id": "21004",
      "usage": 8.1
+    },
+    {
+     "id": "21056",
+     "usage": 6.2
     }
    ],
    "main": {
     "body": [
      {
       "stat": "HPAddedRatio",
-      "usage": 45.2
+      "usage": 49.5
      },
      {
       "stat": "DefenceAddedRatio",
-      "usage": 44.1
+      "usage": 45.1
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 98.3
+      "usage": 98.5
      }
     ],
     "sphere": [
      {
       "stat": "HPAddedRatio",
-      "usage": 53.1
+      "usage": 53.5
      },
      {
       "stat": "DefenceAddedRatio",
-      "usage": 29.4
+      "usage": 30.9
      }
     ],
     "rope": [
      {
       "stat": "SPRatioBase",
-      "usage": 52.2
+      "usage": 48.7
      },
      {
       "stat": "BreakDamageAddedRatioBase",
-      "usage": 46.1
+      "usage": 48.3
      }
     ]
    },
    "stats": {
-    "hp": 3960,
-    "atk": 1433,
-    "defense": 1776,
-    "spd": 154.8,
-    "crit_rate": 10.1,
-    "crit_dmg": 61.1,
-    "break_effect": 157.7,
-    "effect_hit": 7.6,
-    "effect_res": 19.5,
-    "err": 112.2,
+    "hp": 3980,
+    "atk": 1414,
+    "defense": 1777,
+    "spd": 157.7,
+    "crit_rate": 10.9,
+    "crit_dmg": 61.2,
+    "break_effect": 155.3,
+    "effect_hit": 7.8,
+    "effect_res": 19,
+    "err": 111.6,
     "heal": 0
    }
   },
   "8007": {
-   "players": 148,
+   "players": 200,
    "relics": [
     {
      "sets": [
       "127"
      ],
-     "usage": 34.5
+     "usage": 34.1
     },
     {
      "sets": [
       "123"
      ],
-     "usage": 20.6
+     "usage": 21.4
     },
     {
      "sets": [
       "114",
       "121"
      ],
-     "usage": 19.8
+     "usage": 19.7
     },
     {
      "sets": [
       "110"
      ],
-     "usage": 10.9
+     "usage": 11.1
     }
    ],
    "ornaments": [
     {
      "id": "317",
-     "usage": 39.2
+     "usage": 39.6
     },
     {
      "id": "308",
-     "usage": 25.8
+     "usage": 25.6
     },
     {
      "id": "323",
-     "usage": 15
+     "usage": 14.5
     },
     {
      "id": "310",
-     "usage": 7
+     "usage": 6.6
     }
    ],
    "lightCones": [
@@ -5071,165 +5026,161 @@
     },
     {
      "id": "24005",
-     "usage": 13.2
+     "usage": 13.1
     },
     {
      "id": "21050",
-     "usage": 8.4
+     "usage": 8.1
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalDamageBase",
-      "usage": 93.4
+      "usage": 93.9
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 99.3
+      "usage": 99
      }
     ],
     "sphere": [
      {
       "stat": "HPAddedRatio",
-      "usage": 39.5
+      "usage": 41.9
      },
      {
       "stat": "IceAddedRatio",
-      "usage": 29.4
+      "usage": 29.9
      },
      {
       "stat": "AttackAddedRatio",
-      "usage": 10.8
+      "usage": 14.3
      }
     ],
     "rope": [
      {
       "stat": "SPRatioBase",
-      "usage": 92.4
+      "usage": 93.8
      }
     ]
    },
    "stats": {
-    "hp": 3583,
-    "atk": 1791,
-    "defense": 1247,
-    "spd": 156.6,
-    "crit_rate": 17.9,
-    "crit_dmg": 216.4,
-    "break_effect": 12.3,
-    "effect_hit": 9.8,
-    "effect_res": 12.7,
+    "hp": 3652,
+    "atk": 1804,
+    "defense": 1271,
+    "spd": 155.5,
+    "crit_rate": 17.1,
+    "crit_dmg": 219.3,
+    "break_effect": 14.5,
+    "effect_hit": 9.2,
+    "effect_res": 11.8,
     "err": 121.6,
-    "heal": 0.1
+    "heal": 0
    }
   },
   "8009": {
-   "players": 469,
+   "players": 317,
    "relics": [
     {
      "sets": [
       "130"
      ],
-     "usage": 43.5
+     "usage": 50
     },
     {
      "sets": [
       "110"
      ],
-     "usage": 16
+     "usage": 13.1
     },
     {
      "sets": [
       "133"
      ],
-     "usage": 14.4
+     "usage": 11.6
     },
     {
      "sets": [
       "121"
      ],
-     "usage": 11.1
+     "usage": 7.7
     },
     {
      "sets": [
       "114"
      ],
-     "usage": 6.9
+     "usage": 5.6
     }
    ],
    "ornaments": [
     {
-     "id": "308",
-     "usage": 44.5
+     "id": "317",
+     "usage": 46.1
     },
     {
-     "id": "317",
-     "usage": 44.3
+     "id": "308",
+     "usage": 39.3
     }
    ],
    "lightCones": [
     {
      "id": "24006",
-     "usage": 88
+     "usage": 80.1
     },
     {
      "id": "21064",
-     "usage": 7.7
+     "usage": 9.1
     }
    ],
    "main": {
     "body": [
      {
       "stat": "CriticalChanceBase",
-      "usage": 63.1
+      "usage": 61
      },
      {
       "stat": "CriticalDamageBase",
-      "usage": 18
+      "usage": 21.4
      }
     ],
     "feet": [
      {
       "stat": "SpeedDelta",
-      "usage": 98.2
+      "usage": 96.5
      }
     ],
     "sphere": [
      {
       "stat": "AttackAddedRatio",
-      "usage": 51.6
+      "usage": 55
      },
      {
       "stat": "HPAddedRatio",
-      "usage": 27.2
-     },
-     {
-      "stat": "DefenceAddedRatio",
-      "usage": 10.4
+      "usage": 24.8
      }
     ],
     "rope": [
      {
       "stat": "SPRatioBase",
-      "usage": 94.1
+      "usage": 90.3
      }
     ]
    },
    "stats": {
-    "hp": 3251,
-    "atk": 2436,
-    "defense": 1301,
-    "spd": 160.8,
-    "crit_rate": 53.1,
-    "crit_dmg": 110.2,
-    "break_effect": 13,
-    "effect_hit": 8.2,
-    "effect_res": 8.6,
-    "err": 122.6,
-    "heal": 0.2
+    "hp": 3285,
+    "atk": 2421,
+    "defense": 1272,
+    "spd": 160.4,
+    "crit_rate": 53.2,
+    "crit_dmg": 112.8,
+    "break_effect": 16.4,
+    "effect_hit": 7.9,
+    "effect_res": 8.7,
+    "err": 121.8,
+    "heal": 0.3
    }
   }
  }
